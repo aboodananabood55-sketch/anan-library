@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-01T07:36:29+00:00",
+ "updated": "2026-12-01T10:52:40+00:00",
  "items": [
+  {
+   "tag": "Family medicine",
+   "title": "DOACs and Brain Bleeds: A Closer Look After Head Injury",
+   "source": "Medscape",
+   "date": "2026-12-01T05:48:25-05:00",
+   "link": "https://www.medscape.com/viewarticle/doacs-and-brain-bleeds-closer-look-after-head-injury-2026a1001ace?src=rss",
+   "summary": "DOACs may not carry the same risk for traumatic brain bleeding as older anticoagulants, new data suggest, but one expert cautions against changing practice prematurely. Medscape Medical News"
+  },
   {
    "tag": "Jordan",
    "title": "Jordan Evacuates 39th Group of Gaza Patients for Treatment...",
@@ -8,14 +16,6 @@
    "date": "2026-12-01T04:57:59+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa2FBUjV3a2h2Rk1hSGRGVEdiWV9RYjJDeHMyeFNpdk9xcFN5TXV1QTRSeW5KRlNNNTlscnlFR3lkVnBLU3daWGwwQXlsRUgzS3NiYjlKelY2Vm1ocFdldjZDN3hDUWNXdDZMR1FtOVJyUFJ3VllXU0dFZWlQTXdWWC1SYndfdEVaM0ptOURqTm5TYmtnM1pFWTUxeVBGVFNTbmJ4Z3J2d0xobE0?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Deucravacitinib Meets One of Two Primary Endpoints for SLE",
-   "source": "Medscape",
-   "date": "2026-12-01T01:20:37-05:00",
-   "link": "https://www.medscape.com/viewarticle/deucravacitinib-meets-one-two-primary-endpoints-phase-3-sle-2026a1001aap?src=rss",
-   "summary": "Two phase 3 trials reveal generally positive efficacy and safety findings for deucravacitinib in adults with SLE, even as the drug meets just one of the trials’ two primary endpoints. Medscape Medical News"
   },
   {
    "tag": "Middle East",
@@ -35,6 +35,54 @@
   },
   {
    "tag": "Drug safety",
+   "title": "No New Safety Risks Emerge For 5 Years With Ritlecitinib in AA",
+   "source": "The American Journal of Managed Care",
+   "date": "2026-11-30T16:07:23+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUEwZktudm1ZVThmdDk0aURreG9zMy1nVDFXTzMyZ0gyVmg5bWROMVRLdWxuN1NfdzI4Mjlsb0lXTWxJd24tQWFhQ2N3eDJfdHJJUHMwVFdpQnZSYmhrR2hBR1k2a284ZVJTZmJaMG9qYnpvYnhON3ZjTEdNYURja0RnaVlBbDNGenMzbUdoSElpZw?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "WHO",
+   "title": "WHO now recommends hearing aids as part of dementia prevention",
+   "source": "BurlingtonToday.com",
+   "date": "2026-11-29T12:09:13+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0dTb1E0RzFQWld3X29ndmpiVzZWWTJZQjZRdnBDSk5FMGFNWWNjWVRwMHRKYmpZMHE4WVE0dUxKeWVBVjI4MjVncC12T0VEUnY5WEJfb3VSTkJnUGRqVzJMVW5YLWJaczdycDVqOVdjV3NEWFZlUHRXLU9pdFJncVVIanpSczBCM0xkYmtkQnJMX3NWNkg3WVBCLUhxTm5jcVFaejlVWQ?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Levofloxacin Leads Against Severe Legionella",
+   "source": "Medscape",
+   "date": "2026-12-01T05:45:59-05:00",
+   "link": "https://www.medscape.com/viewarticle/levofloxacin-leads-against-ards-legionella-2026a1001aco?src=rss",
+   "summary": "The fluoroquinolone outperforms azithromycin on several disease outcomes. Medscape Medical News"
+  },
+  {
+   "tag": "Jordan",
+   "title": "Doctors Without Borders Marks 20 Years of Reconstructive Surgery Hospital in Amman - The Jordan News Agency",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-30T17:14:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjJra01kdzEzR1lDRUVmWXYtdmV2WGtTM2twS2NoMk5FZ1RfQ1pBdjdaTW1kZHVtVkFCZXVhbGN4MVp4WFZVMHlVTnk4R2NMeS1NZHhlb3VZWVhyWk0xaUJRRUVnbnFncGpUMjB4aG4tR1o3SF9ZWmFVX0g3NGFteFJzbU0tUm9RU3BjOTBqVl9NLVQ3TXJTSFRfMDRSMXdGeVk4LTJIMUwtSjVMbWt1LQ?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Middle East",
+   "title": "Want to perform Hajj in 2027? Medical fitness certificate, vaccinations mandatory for Kuwait pilgrims",
+   "source": "Arab Times Kuwait News",
+   "date": "2026-11-30T22:10:11+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFFYRGFkdU1WTHlSV1hNZFIwWWhIWUVhd3JJem95REhZSDNaa2xXMFRXNF9aRHMtOW9QN3ZDanQyaW5fSjBNQ0Z4Qk9rdU5YX1hXUnk3dFYzZU9udmxVZXNIVUFYTUp4VlBERFkwZUxuYV9POWJLQ1BSR0hXa2FodEZXTlpfTDZzUWNXYWdKOTBOX1RBUGlldlNHeC15d1pFcHVaTjhkbW41TnE5VXJQTHAxTWJhRTVnYjlaY2tnSFZRem9oLWFrS251WHJXa1dUVF8w?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "Lipid Risk and the 2026 ACC/AHA Guideline: Key Changes and PREVENT",
+   "source": "Patient Care Online",
+   "date": "2026-11-30T19:48:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSXFkWEJ1MXhGTFY2UHk3SmY3NmNwM012TnVvZUQ4czlnN0k1ZFpYc2pCeXg1TXNmWVpRMExIXy15VGFBaFFyU3MybDc2NmFVRUlDTENHLWxWSnlnQjRfZFJzNGVfUXNSdVE4NzF2LTREeGR2QUxjaS1iZGZxdDRFcU9rcE9Cd3pmS2Q5MC1OOXhZZlFCUXpwcUs3RzVoU2VJTnZvaE5pOA?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Drug safety",
    "title": "Workout supplement recalled after FDA finds substance linked to high blood pressure, various heart risks",
    "source": "Cardiovascular Business",
    "date": "2026-11-30T14:56:43+00:00",
@@ -50,35 +98,35 @@
    "summary": ""
   },
   {
+   "tag": "Family medicine",
+   "title": "Is Resistance Training the Better Exercise for Depression?",
+   "source": "Medscape",
+   "date": "2026-12-01T05:40:39-05:00",
+   "link": "https://www.medscape.com/viewarticle/resistance-training-better-exercise-depression-2026a1001aao?src=rss",
+   "summary": "A large meta-analysis suggests resistance training offers greater relief from depressive symptoms than aerobic exercise, particularly in individuals with mental illness. Medscape Medical News"
+  },
+  {
    "tag": "Jordan",
-   "title": "Doctors Without Borders Marks 20 Years of Reconstructive Surgery Hospital in Amman - The Jordan News Agency",
+   "title": "Monthly Medication Pickup Service Extended to Al-Bashir, Prince Hamzah Hospitals - The Jordan News Agency",
    "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-30T17:14:22+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjJra01kdzEzR1lDRUVmWXYtdmV2WGtTM2twS2NoMk5FZ1RfQ1pBdjdaTW1kZHVtVkFCZXVhbGN4MVp4WFZVMHlVTnk4R2NMeS1NZHhlb3VZWVhyWk0xaUJRRUVnbnFncGpUMjB4aG4tR1o3SF9ZWmFVX0g3NGFteFJzbU0tUm9RU3BjOTBqVl9NLVQ3TXJTSFRfMDRSMXdGeVk4LTJIMUwtSjVMbWt1LQ?oc=5",
+   "date": "2026-11-30T07:32:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYlRWMHVIcUxTSzVhX0xWekMtdUMwbWNWdlJHcjU5dG5Zdy1CbUc3c2MwWThEaGMxRGd6Y052NUJYT0JuYmNiazhkTm9uTWdUOXVrR19WZUQ2bDdXVjY4dnRPemVEcVFiSnpoYWZEUHhQY0RycFR2MGxYMVpDbVdoWVlHcXB3dDdJNlU1N1dVbWdfd3Y3WjljM0N4aWREdndqRXRVZU5yX3U3ZVZq?oc=5",
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "Can BP-Lowering Treatment Benefit Low-Risk CV Patients?",
-   "source": "Medscape",
-   "date": "2026-12-01T01:17:24-05:00",
-   "link": "https://www.medscape.com/viewarticle/can-bp-lowering-treatment-benefit-low-risk-cv-patients-2026a1001aan?src=rss",
-   "summary": "People at the lowest risk for cardiovascular events may benefit from blood pressure-lowering treatment as it is associated with risk reduction across the risk spectrum. Medscape Medical News"
-  },
-  {
    "tag": "Middle East",
-   "title": "Want to perform Hajj in 2027? Medical fitness certificate, vaccinations mandatory for Kuwait pilgrims",
-   "source": "Arab Times Kuwait News",
-   "date": "2026-11-30T22:10:11+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFFYRGFkdU1WTHlSV1hNZFIwWWhIWUVhd3JJem95REhZSDNaa2xXMFRXNF9aRHMtOW9QN3ZDanQyaW5fSjBNQ0Z4Qk9rdU5YX1hXUnk3dFYzZU9udmxVZXNIVUFYTUp4VlBERFkwZUxuYV9POWJLQ1BSR0hXa2FodEZXTlpfTDZzUWNXYWdKOTBOX1RBUGlldlNHeC15d1pFcHVaTjhkbW41TnE5VXJQTHAxTWJhRTVnYjlaY2tnSFZRem9oLWFrS251WHJXa1dUVF8w?oc=5",
+   "title": "Kuwait announces 2027 Hajj health requirements, lists medical conditions that could prevent travel",
+   "source": "Gulf News",
+   "date": "2026-11-30T18:01:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVGQxRVVFX004eThWTHJvS3lpZUR1Ym1pVEhLV3liWWJ1aVRCemp5X2xZVmN4N1lRbmwxelVaUDRJYWt0Z19qeDR4S1M2Y25Nc0JtVU1DMTcwSUhCTEdqVHNwZzV6MVF4ZjJPSEE5dTJrcjJYQS1Ha1J5THNuVTdmd2hTRU5WNnZQdUZJMzNyM0JYeGtkNGlPVlMzNDZMUmlpVE5YQnZ1QzNlZGdGRzgydzV2YVF5MFFycmtWM28yYlM1X1RfM0tRanpfS3RNVUxNdU5kQy1QQ1FKOEdRcUY0azVn0gH3AUFVX3lxTE9ySHNFUzkzM0lENU9iTTFyekxHQnU3RVNJOHlLMzY2SGxZV21TQTBrRUFtUjVDaENwRE5GcVg3Rjc2UzFtN25tOUNDZGJ1VjU2VmtpVkV0SjBkNUFHNzZFWVN1M01mMVpEYmlPUExCOEZXaXFVNVZlY1dxYzJydTZGWmQzdUt0VVpPRHctRmpLcUVYZE0zMjhNeFpzQTNZdmFJOEN5bnpJaFhLTUtCMnRxNHF5RmRubWV1cXlPR2wtY1VrWEVtVkJweVhucHJ6bFQxNU9jN3dDVW53T0dUcXV2TXFvMHFlaDNIZXZ2SW93azJ2SXNJX00?oc=5",
    "summary": ""
   },
   {
    "tag": "Guidelines",
-   "title": "Oncology PulsePoint: 2026 ASH ITP Guideline Updates Emphasize Earlier Therapy and Individualized Care",
-   "source": "Pharmacy Times",
-   "date": "2026-11-30T22:43:48+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREhwamJ4QVFFTWFBVnY5dzlLT3RWNDV1ekVYOFp3MXVaRTJDejNwSmFxblhRTnlOdFNMRWFqRFR5NVpxQkR3eDZPTkJOQmhBdXd6eWwzSmtuWFNqUFVWT1ZUNzlXZjBSY2JBN1RMNGlHYkZLMVZVWkpuSHhWcFJ0Vk9MV3hqTDNfeC1ZQlFLLUU1R3poOGUyOFZoXzVOSnAwaGtyWVFBQklMNVdGMldqTEJPaTRTSklqeVV5QW1BaVlFRnRRTzdQMGd4eEVnWnow?oc=5",
+   "title": "What you need to know about the new prostate cancer screening guidelines",
+   "source": "KERA News Breakthroughs",
+   "date": "2026-11-30T11:01:12+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObHo5N2JDYlNtSFhJYjNOT2I0a3lRdU1WWG5KNi1jNmUzU3RUbEg1WmhHRnJYTnlFQnRYeTFDRkRWQloxNElPNzB0TXdnS0gyUUs2bjZQWkFqQTdCcTlaNnhwMFNRNkpaNWJRamsybjVONzZoLVlDeXZpNVJDVWNsSXpBeXVZRGxUWmplTkFuWTBVdjlLX2tKalo0dUxFLTZYVU5hRVg5ck8wYzJBa1hFZnk5VTNDM0tvMndxMVhiYzJfZ3lTLU1HM1FRdjdUZw?oc=5",
    "summary": ""
   },
   {
@@ -91,51 +139,19 @@
   },
   {
    "tag": "WHO",
-   "title": "As Ebola cases near 10,700, WHO recommends adding 2 Bundibugyo vaccines to clinical trial",
-   "source": "CIDRAP",
-   "date": "2026-11-05T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGhiOXFrOU9KTVBjeEdwT1hLZjItR3dKNFNVeER2Q1Qyc1ZLTmNmelNfcTVGWHFnR0plcS1ib0M4VHFwb3RwUGxTNmh3VzhoUjJNY256MU1NcDFnbHBoaFpDZWFXV05DRjdzRWNsUUUzakx2c0NmN0JDNUxuaWd5VVdlTjQ4eDVRaV9YUDlrUUtuM3pKS1JkSGtneGZuTmJCOVJhSUZPV2dKMkdpRk0xUVRXUnk?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Monthly Medication Pickup Service Extended to Al-Bashir, Prince Hamzah Hospitals - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-30T07:32:35+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYlRWMHVIcUxTSzVhX0xWekMtdUMwbWNWdlJHcjU5dG5Zdy1CbUc3c2MwWThEaGMxRGd6Y052NUJYT0JuYmNiazhkTm9uTWdUOXVrR19WZUQ2bDdXVjY4dnRPemVEcVFiSnpoYWZEUHhQY0RycFR2MGxYMVpDbVdoWVlHcXB3dDdJNlU1N1dVbWdfd3Y3WjljM0N4aWREdndqRXRVZU5yX3U3ZVZq?oc=5",
+   "title": "Updated WHO Criteria Raise German Youth Physical Activity Prevalence to 32 Percent",
+   "source": "Bioengineer.org",
+   "date": "2026-11-21T04:07:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEozZEVZT0xqd0xYTUdsVDE5N0t2YTBTRXVDZk4yRy01QzZJOTdDVXlxdWF5OUJaQ1NmREJIVURnZ2hEellsT0N4Vkcxb0Vmd3diaXc4VWRvcHo1SWhLVkRkZEVpYklnY21Ka0VkM3pSR1V3UUFBd3FFaUhPOUxnWVJDT005QnlOaGxPS3JxVWJnbGNadl80N0l1V1ExWXlQSEJaeHJORTV0QUk?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "SGLT2 Drugs Aren’t Linked to Excess Risk in Frail Patients",
+   "title": "Fit Athletes, Hidden Risks: What Clinicians Should Know",
    "source": "Medscape",
-   "date": "2026-11-30T23:30:21-05:00",
-   "link": "https://www.medscape.com/viewarticle/sglt2-drugs-arent-linked-excess-risk-patients-frailty-2026a1001aal?src=rss",
-   "summary": "SGLT2 inhibitors don’t appear to cause more adverse events than DPP-4 inhibitors in patients with frailty in long-term care. Medscape News Canada"
-  },
-  {
-   "tag": "Middle East",
-   "title": "Kuwait announces 2027 Hajj health requirements, lists medical conditions that could prevent travel",
-   "source": "Gulf News",
-   "date": "2026-11-30T18:01:35+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVGQxRVVFX004eThWTHJvS3lpZUR1Ym1pVEhLV3liWWJ1aVRCemp5X2xZVmN4N1lRbmwxelVaUDRJYWt0Z19qeDR4S1M2Y25Nc0JtVU1DMTcwSUhCTEdqVHNwZzV6MVF4ZjJPSEE5dTJrcjJYQS1Ha1J5THNuVTdmd2hTRU5WNnZQdUZJMzNyM0JYeGtkNGlPVlMzNDZMUmlpVE5YQnZ1QzNlZGdGRzgydzV2YVF5MFFycmtWM28yYlM1X1RfM0tRanpfS3RNVUxNdU5kQy1QQ1FKOEdRcUY0azVn0gH3AUFVX3lxTE9ySHNFUzkzM0lENU9iTTFyekxHQnU3RVNJOHlLMzY2SGxZV21TQTBrRUFtUjVDaENwRE5GcVg3Rjc2UzFtN25tOUNDZGJ1VjU2VmtpVkV0SjBkNUFHNzZFWVN1M01mMVpEYmlPUExCOEZXaXFVNVZlY1dxYzJydTZGWmQzdUt0VVpPRHctRmpLcUVYZE0zMjhNeFpzQTNZdmFJOEN5bnpJaFhLTUtCMnRxNHF5RmRubWV1cXlPR2wtY1VrWEVtVkJweVhucHJ6bFQxNU9jN3dDVW53T0dUcXV2TXFvMHFlaDNIZXZ2SW93azJ2SXNJX00?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Lipid Risk and the 2026 ACC/AHA Guideline: Key Changes and PREVENT",
-   "source": "Patient Care Online",
-   "date": "2026-11-30T19:48:08+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSXFkWEJ1MXhGTFY2UHk3SmY3NmNwM012TnVvZUQ4czlnN0k1ZFpYc2pCeXg1TXNmWVpRMExIXy15VGFBaFFyU3MybDc2NmFVRUlDTENHLWxWSnlnQjRfZFJzNGVfUXNSdVE4NzF2LTREeGR2QUxjaS1iZGZxdDRFcU9rcE9Cd3pmS2Q5MC1OOXhZZlFCUXpwcUs3RzVoU2VJTnZvaE5pOA?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Drug safety",
-   "title": "FDA Issues Warning Over Popular Weight-Loss Drugs Ozempic and Mounjaro, Cites Risk of Vision Loss",
-   "source": "Connect Gujarat -",
-   "date": "2026-11-30T09:39:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLUpBdlFOVm56b29idHJaSnVsT2stX2Q3cFpNeVJVX2ZENW9EendKY3Z5dDg1Y0ZMaEtrXzR5V3RGSmVjQWVHNWNnRnBkMzB5c3dTVkVlWS1CVWVSRGZjaU9WbEFUaW9uTUM5aGJDMkNXTDJDNWZLd1FUaVMwaEI5cG9rSVF1cWFncXpUYk5lenJJNVZfdnRFTEpmVkM5S2hpbEZ5OGpmVEdwQkNKeGw3V0lXelBhX0xkdU1xTGFkYWhEZw?oc=5",
-   "summary": ""
+   "date": "2026-12-01T05:08:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/fit-athletes-hidden-risks-what-clinicians-should-know-2026a1001a1d?src=rss",
+   "summary": "Menstrual changes, stress fractures, and delayed recovery can signal inadequate energy intake, even when an athlete’s weight and BMI appear normal. Medscape News Europe"
   },
   {
    "tag": "Jordan",
@@ -144,14 +160,6 @@
    "date": "2026-11-29T11:26:34+00:00",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcjZnbFAySnB1OVBTVVRORl9pN04zdVpVVFJqdlFHRkctRHdjc2xiVXc3Xy02MGZ4TFNHTHpIMTVpcXNVbXk5RXZNeWNpLWhwQXI0VjlMa2VWWWVSZUtoWXVidXJFbVg4NC1JQ09RNWg3c0Vncm9ERm1sODN6eE9zVWJpM1hQdVpDN2JXX2NibVQyc1Q0Tjkxd19jbHRQZTBDZUVoVnZfQmk5X3RtTUROcExKWFY3RTNVdlE2OFhSQy1RbjQ?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Doctors Struggle to Save Babies After Vitamin K Refusal",
-   "source": "Medscape",
-   "date": "2026-11-30T21:38:23-05:00",
-   "link": "https://www.medscape.com/s/viewarticle/doctors-struggle-save-babies-after-parents-refuse-vitamin-k-2026a1001aak?src=rss",
-   "summary": "Nationally, the rate of newborns who do not receive intramuscular vitamin K has more than doubled, rising from 3.1% of newborns in 2017 to 6.8% in 2025. KFF Health News"
   },
   {
    "tag": "Middle East",
@@ -163,11 +171,27 @@
   },
   {
    "tag": "Guidelines",
-   "title": "Primary Care Workers in Lebanon Face Structural Barriers Implementing Maternal Mental Health Guidelines",
+   "title": "Updated Guidelines Increase Hypertension Classification in Palestinian Community Study",
    "source": "Bioengineer.org",
-   "date": "2026-11-30T14:39:16+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbjlrZUlBYkNDSFo3OUNJZkhmQU1VdnJ3bmdEVTN1ZkF6VExjZnkxc3Z1OXM3R2lDNWhkYlpBel9KTEJjQmV5dXoxTkl2SHhFamNkUko1WWFjZ0lReWhfMl9uN1pUTE9fbTRhdVl0SHYwN2lOUGRyY2VGTmdpRFV5NmJrcGlJOHE4aG91UW42cDdPN0dGLXVwU1hTV1NCY3I0dTRNRmNxdHJMSUUyb2dweXhxT2tJd1JUYlE4VG55b05LMXBVdTZn?oc=5",
+   "date": "2026-11-30T09:59:09+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa2dnWVZrb1BQYXNKWnlQTHZmekxNeWNjNXpJQm1Xc2oxY3FPSjF2bG1vZG1UaFhkSGs1N1kydnVKT3ZmYWRLN3dXdHNYSndhSmdYeUozSUJ6enluODNZaGpqT0g1Qk1MZlFqWDRxVFBXaG9IbnEzdkJQZTd0aVdjYmM1a3V0b0hoU1B0SVhYdkliaGlXNWFWRV9haWdSX05FYnJUWXdTdmVyeHBJb0h5Qw?oc=5",
    "summary": ""
+  },
+  {
+   "tag": "WHO",
+   "title": "Air Pollution Hits 66 Times WHO Limit",
+   "source": "Sarawak Tribune",
+   "date": "2026-11-12T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MV0o3eE94Q3l3bzNNdkE5SVZEMVZnNUNzT01QTDRCaXVQR3BxSjNON25remZvRm9rejRQZmpuMVhndWF0a29LWHRuRENpVy1oMkVWUVQ0T3RQYUZCM0ZuN09tXzlIaW50NXpfVHJEeVN6QzJ5VUFWOA?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Heart Valve-Related Deaths Rise After Decades of Decline",
+   "source": "Medscape",
+   "date": "2026-12-01T05:03:31-05:00",
+   "link": "https://www.medscape.com/viewarticle/valvular-heart-disease-death-rates-climb-two-key-populations-2026a1001acg?src=rss",
+   "summary": "Heart valve-related deaths were on the decline for two decades. Now, they’re on the rise, right as the American population ages at a rapid rate. They’re disproportionately affecting certain groups. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -178,12 +202,44 @@
    "summary": ""
   },
   {
+   "tag": "Middle East",
+   "title": "WHO supports UAE and Qatar strengthen national preparedness through all-hazards health risk assessments",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-11-30T13:51:30+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTy1xdGZsTnltTVVlOE5JZDdnYW5FUUdhQ1l2VTNDbUNZM1luNkUzeUxlLUlURmlidlFHaHdvamZWcWlrNEVUd3hSTGJqNjlTQnZia3JuaDl1aTctTmJ6YmRoeVVmZWlrV0k5T2lVdF9PaU5na2FPS1RJeWpCaG02czZfaExkYVVBdkpMdEUwM0p1SGtkN1BPS0FmNEZWM25KVnk4RE9uOUhHcG1mR0JIRnlwZnBmZF8tWTZQWkxzXzVzdl9ISHlhdENqTjVRVExMU1lha00yaHBpa2lZ?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "Hong Kong sets clinical guidelines on heart risk and treatment",
+   "source": "South China Morning Post",
+   "date": "2026-11-30T08:57:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFpRUWRYMmlDVGRRb25Xc3FrVmtpeHVKM1Z1b2s2X2VwT1c5bU1NcEtTSmlTbUVhNlZtX3hMRng2eDJrclFCTE9IMnJidmw1OGpwUFNCSVlRNFZ3OHZMQVdEbW1xaEhuUlRLRFhYVTNNWk5vbzJGam9mWWd6TXRtU1ZTaTY0dTI1N3M2aUsxaS11YlVudlpia3pTWGJsdVgyWnREVUF0OWNFcGE4UkF1ZkZubGNySGxITXAzcXVHOF9xZmpYenJoYldXZmY5ajViaEFIZk9GXzVhV090UDhv0gHfAUFVX3lxTE9UR1JQY3VjejFVTWhQY2dqWlFuWWRUajlCOWJxVkdvRURweGhoNDR5RmhVeWxpeGRGaEVfNzFYbWlTS1ZsWlhQVnEydGxxLVFqQ1l0RF9iRjNsMktTR2p1bUotZTF4ZWpXVU5HVnhfUGQxN18zUUc5STQtN1ZBbWQ3Yjg1MUZsT0xUdmRKRTRQbU1TTUc2d0NaOEFPWml6WldJcFlpRGNOejUyZlZ1dXRScXNNM0hUcm43QnRYZ0JsV1BmN3ZxdWZtRGFFdEZVaHRzSTVMZzV4dFYzSHBpWDA?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "WHO",
+   "title": "As Ebola cases near 10,700, WHO recommends adding 2 Bundibugyo vaccines to clinical trial",
+   "source": "CIDRAP",
+   "date": "2026-11-05T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGhiOXFrOU9KTVBjeEdwT1hLZjItR3dKNFNVeER2Q1Qyc1ZLTmNmelNfcTVGWHFnR0plcS1ib0M4VHFwb3RwUGxTNmh3VzhoUjJNY256MU1NcDFnbHBoaFpDZWFXV05DRjdzRWNsUUUzakx2c0NmN0JDNUxuaWd5VVdlTjQ4eDVRaV9YUDlrUUtuM3pKS1JkSGtneGZuTmJCOVJhSUZPV2dKMkdpRk0xUVRXUnk?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Family medicine",
-   "title": "MHRA Approves Monoclonal Antibody for Multiple Myeloma",
+   "title": "Is Fear of the Unknown Fueling Anxiety in Young Adults?",
    "source": "Medscape",
-   "date": "2026-11-30T15:59:17-05:00",
-   "link": "https://www.medscape.com/viewarticle/mhra-approves-monoclonal-antibody-multiple-myeloma-2026a1001a9u?src=rss",
-   "summary": "Linvoseltamab, a bispecific antibody, can be used alone in adults whose myeloma has progressed after at least three previous treatments. Medscape News UK"
+   "date": "2026-12-01T04:37:48-05:00",
+   "link": "https://www.medscape.com/viewarticle/fear-unknown-fueling-anxiety-young-adults-2026a1001abq?src=rss",
+   "summary": "New data showing an increase in intolerance of uncertainty among young adults suggest that rising anxiety may be driven by more than greater mental health awareness. Medscape Medical News"
+  },
+  {
+   "tag": "Jordan",
+   "title": "JFDA Busts Online Network Smuggling Unlicensed Medications in Amman",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-26T12:54:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3dFQ3QyclFXYUF4a25mTld2SU0tbEJtNTdCWUpfb2tKZFc1UzlNSERNdXVWTjhaS2JXVlM1QkpuRDhabzI0YjN6b3FOb1VGS3JRTXFLU1pNanJFUFZ3ZFhLVDlnc051ckZlWHh2MWJDUG5pZFdvZklGSWI2TnVlS2tyazhOMFpEZkFtV1pKOWhGXzc5NWZEOFZPbXN3M2RwS2R6WThiQWZkdUFoeEdpVnlrdkttMHlBWkE?oc=5",
+   "summary": ""
   },
   {
    "tag": "Middle East",
@@ -195,42 +251,10 @@
   },
   {
    "tag": "Guidelines",
-   "title": "From energy drinks to ultra-processed foods: What’s changed in kids’ dietary guidelines?",
-   "source": "New Zealand Doctor",
-   "date": "2026-11-30T11:55:03+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWZHQnkwQ2Q5WFJsTDg1MEVBN3c5QVRWMF9McnRWTENKMnpfaU9RRS1SdmR1cTdTNnlNU2xBVi10a1VvVm0xVGFoR290a0ZBNVl6ZnJxTGc0RHJadEY2bE1OMmtVV3BhODlhNnc5U2ZmQjJ2UmpiTk1yV0VXWC1rUTVsbHQxWmNkc09SYi1GQWRhaGxLUGxLSWg0TUxaQVpNbXhFRFFMa21GWFQ4Y0U2eUlqUFRsSk0?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "JFDA Busts Online Network Smuggling Unlicensed Medications in Amman",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-26T12:54:32+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3dFQ3QyclFXYUF4a25mTld2SU0tbEJtNTdCWUpfb2tKZFc1UzlNSERNdXVWTjhaS2JXVlM1QkpuRDhabzI0YjN6b3FOb1VGS3JRTXFLU1pNanJFUFZ3ZFhLVDlnc051ckZlWHh2MWJDUG5pZFdvZklGSWI2TnVlS2tyazhOMFpEZkFtV1pKOWhGXzc5NWZEOFZPbXN3M2RwS2R6WThiQWZkdUFoeEdpVnlrdkttMHlBWkE?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "FDA Clears AI Retinal Software to Assess Cardiovascular Risk",
-   "source": "Medscape",
-   "date": "2026-11-30T15:40:55-05:00",
-   "link": "https://www.medscape.com/viewarticle/fda-clears-ai-retinal-software-assess-cardiovascular-risk-2026a1001aa0?src=rss",
-   "summary": "The FDA cleared an AI tool that analyzes retinal images to estimate a patient's 10-year atherosclerotic cardiovascular disease event risk. Medscape Medical News"
-  },
-  {
-   "tag": "Middle East",
-   "title": "Keeping health facilities safe in a changing climate: Egypt and Tunisia learn from each other",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-11-29T13:43:46+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUgxQjQ1VmFwYWl6UHFBTWdqUlFBV0NhY0Rmd254Y0gxZVVncUxnM1FNLUp3QkRsNzI4c2gzMDFqNHFrb1R0WnRFRmhFN2NkOUxhUzVFTjdWQjl6cl9RV2N5RlhSLXZ4N2pmdVY2TzI2V2ZmSkhvdVR0RDJPandVb09UUVc2TmZPZk9zT2lYTFVMMVE1bkwzdDJsbTdMZFFwcDNmZnNvLWZ2dnVUYVh2Mk4wdGVQcGt1OENxVVhJbDFrd25nZThMRW5ZSzZPVnJ6WFhF?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "What you need to know about the new prostate cancer screening guidelines",
-   "source": "KERA News Breakthroughs",
-   "date": "2026-11-30T11:01:12+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObHo5N2JDYlNtSFhJYjNOT2I0a3lRdU1WWG5KNi1jNmUzU3RUbEg1WmhHRnJYTnlFQnRYeTFDRkRWQloxNElPNzB0TXdnS0gyUUs2bjZQWkFqQTdCcTlaNnhwMFNRNkpaNWJRamsybjVONzZoLVlDeXZpNVJDVWNsSXpBeXVZRGxUWmplTkFuWTBVdjlLX2tKalo0dUxFLTZYVU5hRVg5ck8wYzJBa1hFZnk5VTNDM0tvMndxMVhiYzJfZ3lTLU1HM1FRdjdUZw?oc=5",
+   "title": "6 National Academies primary care recommendations health system leaders should know",
+   "source": "Chief Healthcare Executive",
+   "date": "2026-11-30T05:40:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcy1md19jLXFYc05qWGNwZU55cW1UYXpSeWEwVVpNTlhkQzNBNjhOZldxQXZQdVRmVnVSV0M2UVlDV1EtSWE1UGVhYzlkUVoxRUQ3dWtHS1lidjkwd183dVhUWGdLSWVzU1VEdUVib1h2NURPUkp3NHFJdVNQaVZ1Q1k5d09EMnZkNTd4UDdBVWVocl92V01HdXBVQ0NLdFlCeG11Y21ZamRGS2daRmtrYnZpMUhtTmJMbjF4Z3BFN3RDSFhyRW05YQ?oc=5",
    "summary": ""
   }
  ]
