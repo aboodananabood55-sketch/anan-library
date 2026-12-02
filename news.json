@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T09:51:17+00:00",
+ "updated": "2026-12-02T12:29:32+00:00",
  "items": [
+  {
+   "tag": "Jordan",
+   "title": "Health Access and Utilization Survey (HAUS) 2026 among \"Syrian refugees living in host communities\" - Jordan (October 2026)",
+   "source": "ReliefWeb",
+   "date": "2026-12-02T12:03:09+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdndycEhYbUFTRFdNVFBrbkRDRmpYZ0dvUFlBbi1aclZZalF0ei1vN3BjNi04cG1CZE16S0NQbTdzNVRZNnlkZjg5ZUxpRVRZT3JFSnloNVBRR1ZnTm84MHNqWWw5YWNoa19QeGhWLVVGQVBzSThqa1BCNGlRNDhFdUJDU1daWEJmYVduM2RoSzBlYkNZMTJSZE1vYTFxN3ZGd1FReWNVSWNjNTNlNjd3ZXZ3Z2pTcFZHNXJLTjdrVVRyV1pNeENNWFpYN09IUWZVcTFza1ExdkdPVnhCOXFibHNR?oc=5",
+   "summary": ""
+  },
   {
    "tag": "Drug safety",
    "title": "DRAP Issues Warning About Popular Diabetes and Weight-Loss Drugs",
@@ -11,19 +19,11 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Residency: Where Life Goes to Wait",
+   "title": "Are Long-Term Conditions Tied to Abnormal Blood Test Result?",
    "source": "Medscape",
-   "date": "2026-12-02T04:21:05-05:00",
-   "link": "https://www.medscape.com/viewarticle/residency-where-life-goes-wait-2026a1001ah7?src=rss",
-   "summary": "Residency can feel like life halted. Friends in finance make six figures, marry, and start a family; residents are often in limbo because of long hours and low pay. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "New HIV guidelines prioritize patient choice in prevention",
-   "source": "Chain Drug Review",
-   "date": "2026-12-01T20:58:17+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmhCTFVVNkQtV1dtRHh6YkI3ZjZHR0tRZl9sN3BsXzdLd2FfNU15dHd4OWExY3NDejltbWpnRmdOdjdIRjR3U3JKTUlwOElmcENfNWZrSTVja3N2bGd6a0JQUEVITHdoazdNRUEyTWMxTV9JdHBIdDhENmQtZkVwb09DQl9lRmNqT3NMek1wa20?oc=5",
-   "summary": ""
+   "date": "2026-12-02T07:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/are-long-term-conditions-linked-abnormal-blood-test-results-2026a1001a6q?src=rss",
+   "summary": "Patients with hypertension, T2D, or chronic kidney disease have a higher risk for abnormal blood test results than individuals without them; the gap narrows after adjusting for testing frequency. Medscape News UK"
   },
   {
    "tag": "WHO",
@@ -31,6 +31,14 @@
    "source": "McGill University",
    "date": "2026-12-01T20:32:29+00:00",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQVhLZzQyRmdjVkpOakxocFI5OGVKZ3ppdC1HZXFKbTNsRC1aYXdMMVh0T2xCX3owcWhlNlpmVkhNNkk1SnVSYTBjX2F1MGZ2dzNZU0xxV1M0a3lSV2s5NHBiQkhYUVlocVRCdHE1Rm93aWFUWEZTVW0yWWM0YWhINEJOVmkyNVJfemtLMTlzcDNmYjl2NEtBcjdMR2VIa0dwcW9vcHlRUmpFSEh5d0hQc0tFUzl6ckVvYWplRVJQYjl6aUJQVkQ0OU1oejd0NmM?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "NCCN launches AI chat features for digitized oncology clinical guidelines",
+   "source": "News-Medical",
+   "date": "2026-12-01T19:13:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVlVKX1RSOFZsSUNLcS0yYTVNQU0yeV9vSUxlZVNGdTJEQzlkZ0dSbmpzOVFRSUpucFRkV3BhSURveTl1ZXpEVTlJb0FDZVc4Sk5SV1dkdS02am9yWGhCYXJfWmV5WXp2dVVsNXU5X2p5Qk8tQ3NXUjBEeE81WHZUbnRydldsWENQWDNFZE05ZEREeGtaSmsxeXZ3dkdxQjdWYnRLTGpoczhVSHpwR045eFQ4YlQ5UktNaEd2cDJB?oc=5",
    "summary": ""
   },
   {
@@ -51,27 +59,19 @@
   },
   {
    "tag": "Drug safety",
-   "title": "November 2026 retina recap: GLP-1 NAION warning and a $3.3B bispecific bet | Eye Care Network - Modern Retina",
-   "source": "Ophthalmology Times",
-   "date": "2026-12-01T11:06:56+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNekhfNFJKRFBuTC1FNEpxWmJybmFwSzN0WE9aLUY3bzlNdkJNaWk3UU9mVUdVSjd5b0UxQWJjR1VYYl8yTEdiNm5tSDRXTU55dzc1LW9lWlVEWkRDdDA3MmdUZEdWREUzNEFRMmI2TWREVy1vY1lDM3dDM0sxNzBfUm9KM0ZLV1g2T05acVoycmZWX2w5UU94aEw1YnRoVHVIMUtjeE9RN0lGLVFBWVFsbFdLcHpCTWlKbUNPV2p0WQ?oc=5",
+   "title": "FDA Orders Vision Loss Risk Warnings on GLP-1 Weight Loss Drugs",
+   "source": "Dosya Haber",
+   "date": "2026-12-02T09:09:25+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajVVQ19CbFdRMzdpOUdxcG9GLTFjb0lMbGhZZ3JNUDhrQUZUeWUzQ1BNVm5KaU4tbXpWcVc1a0lwSUVjTU9VMlVCU0pvWHc3Szh5RElic1RUb1FNMGR3RktOc1huaWRXTnplUlMxXzdHZGRYTldWSXdYV2RiLU1feW1mWUFDYjVzVzdKcG1YYWY4d0RvcnltM0Nzbi02NGk5RFY0WmE0Mm5tQQ?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "FDA Approves Bacfenssi to Curb SSIs After Colorectal Surgery",
+   "title": "Chylothorax Recurrence Rare, but Respiratory Care Use Common",
    "source": "Medscape",
-   "date": "2026-12-02T03:57:58-05:00",
-   "link": "https://www.medscape.com/viewarticle/fda-approves-bacfenssi-reduce-surgical-site-infections-after-2026a1001ah6?src=rss",
-   "summary": "The treatment is an extended-release paste, used in addition to perioperative standard of care, that helps prevent surgical site infections after colorectal surgery. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "NCCN launches AI chat features for digitized oncology clinical guidelines",
-   "source": "News-Medical",
-   "date": "2026-12-01T19:13:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVlVKX1RSOFZsSUNLcS0yYTVNQU0yeV9vSUxlZVNGdTJEQzlkZ0dSbmpzOVFRSUpucFRkV3BhSURveTl1ZXpEVTlJb0FDZVc4Sk5SV1dkdS02am9yWGhCYXJfWmV5WXp2dVVsNXU5X2p5Qk8tQ3NXUjBEeE81WHZUbnRydldsWENQWDNFZE05ZEREeGtaSmsxeXZ3dkdxQjdWYnRLTGpoczhVSHpwR045eFQ4YlQ5UktNaEd2cDJB?oc=5",
-   "summary": ""
+   "date": "2026-12-02T07:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/chylothorax-recurrence-uncommon-during-early-childhood-2026a1001a6z?src=rss",
+   "summary": "Chylothorax recurrence is uncommon during early childhood among children who survive congenital chylothorax, but many require inhaled medication or hospital readmission. Medscape News UK"
   },
   {
    "tag": "WHO",
@@ -79,6 +79,14 @@
    "source": "BurlingtonToday.com",
    "date": "2026-11-29T12:09:13+00:00",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0dTb1E0RzFQWld3X29ndmpiVzZWWTJZQjZRdnBDSk5FMGFNWWNjWVRwMHRKYmpZMHE4WVE0dUxKeWVBVjI4MjVncC12T0VEUnY5WEJfb3VSTkJnUGRqVzJMVW5YLWJaczdycDVqOVdjV3NEWFZlUHRXLU9pdFJncVVIanpSczBCM0xkYmtkQnJMX3NWNkg3WVBCLUhxTm5jcVFaejlVWQ?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "New Expert Panel Calls for Re-Evaluation of Vitamin D Guidelines, Citing Gaps in Scientific Evidence | Newswise",
+   "source": "Newswise",
+   "date": "2026-11-30T23:05:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeVJRRUp4bFVhMVJXYmZncFNFdkhSTmxlZTFRaUxiWnJkcmt0bzJvemJmTDFXbnY3aVlRMm5IQnNobDgwMWxNZWU1NW5zS1JCVm8tM2NoMHg5QkdTajQ4dFRTVmFZQ3RVeEcxbGdhVHc3d1o3UHY3dDFkR0ZMbVN6Y2pjTVRsZW5MS0VHN3NWVmFPa0ZMN19zZ2RNLUZRUVYzS0xKdXdGRjNpaU5jTEFOTlZ2dkFjQTZ4VmFHZS01VGRkRHRLZm4xVUNwdGxUQdIBzgFBVV95cUxOeVJRRUp4bFVhMVJXYmZncFNFdkhSTmxlZTFRaUxiWnJkcmt0bzJvemJmTDFXbnY3aVlRMm5IQnNobDgwMWxNZWU1NW5zS1JCVm8tM2NoMHg5QkdTajQ4dFRTVmFZQ3RVeEcxbGdhVHc3d1o3UHY3dDFkR0ZMbVN6Y2pjTVRsZW5MS0VHN3NWVmFPa0ZMN19zZ2RNLUZRUVYzS0xKdXdGRjNpaU5jTEFOTlZ2dkFjQTZ4VmFHZS01VGRkRHRLZm4xVUNwdGxUQQ?oc=5",
    "summary": ""
   },
   {
@@ -99,27 +107,19 @@
   },
   {
    "tag": "Drug safety",
-   "title": "No New Safety Risks Emerge For 5 Years With Ritlecitinib in AA",
-   "source": "The American Journal of Managed Care",
-   "date": "2026-11-30T16:07:23+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUEwZktudm1ZVThmdDk0aURreG9zMy1nVDFXTzMyZ0gyVmg5bWROMVRLdWxuN1NfdzI4Mjlsb0lXTWxJd24tQWFhQ2N3eDJfdHJJUHMwVFdpQnZSYmhrR2hBR1k2a284ZVJTZmJaMG9qYnpvYnhON3ZjTEdNYURja0RnaVlBbDNGenMzbUdoSElpZw?oc=5",
+   "title": "November 2026 retina recap: GLP-1 NAION warning and a $3.3B bispecific bet | Eye Care Network - Modern Retina",
+   "source": "Ophthalmology Times",
+   "date": "2026-12-01T11:06:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNekhfNFJKRFBuTC1FNEpxWmJybmFwSzN0WE9aLUY3bzlNdkJNaWk3UU9mVUdVSjd5b0UxQWJjR1VYYl8yTEdiNm5tSDRXTU55dzc1LW9lWlVEWkRDdDA3MmdUZEdWREUzNEFRMmI2TWREVy1vY1lDM3dDM0sxNzBfUm9KM0ZLV1g2T05acVoycmZWX2w5UU94aEw1YnRoVHVIMUtjeE9RN0lGLVFBWVFsbFdLcHpCTWlKbUNPV2p0WQ?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Self-Reported Diabetes in Canada Up 81% Over 22 Years",
+   "title": "Thrombectomy Use Rises in Stroke, but Mortality Stays Stable",
    "source": "Medscape",
-   "date": "2026-12-02T03:39:02-05:00",
-   "link": "https://www.medscape.com/viewarticle/self-reported-diabetes-canada-81-over-22-years-2026a1001ah0?src=rss",
-   "summary": "Higher prevalence rates are seen in males, older patients, and those with less education or income. Medscape News Canada"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "WHO's Type 1 Diabetes Guidelines: What Is Essential Care?",
-   "source": "Diabetes In Control",
-   "date": "2026-12-01T14:03:24+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczRPbk1YZEdrcjZxbHNySzNkY3NEWGtUcm1zb0NOdGRvUXBxZjg1NUVpSzE0WXI1NzlhajNCNnRuWWRLUnkxcXJlX3l0Q0ZqbWdiTkk1cnQtX3FnWWNUMGRtV1N2eTRVNEtIRkVuNzMzOW9DQXY0bmFWZHRjS0FjN1BDN0d1ZXc?oc=5",
-   "summary": ""
+   "date": "2026-12-02T07:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/thrombectomy-use-nearly-doubles-adults-stroke-hospital-2026a1001a7s?src=rss",
+   "summary": "Despite a near doubling in the use of mechanical thrombectomy between 2016 and 2022, in-hospital mortality among young adults with ischaemic stroke remained stable. Medscape News UK"
   },
   {
    "tag": "WHO",
@@ -127,6 +127,14 @@
    "source": "World Health Organization (WHO)",
    "date": "2026-11-27T16:32:18+00:00",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "Oncology PulsePoint: 2026 ASH ITP Guideline Updates Emphasize Earlier Therapy and Individualized Care",
+   "source": "Pharmacy Times",
+   "date": "2026-11-30T22:43:48+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREhwamJ4QVFFTWFBVnY5dzlLT3RWNDV1ekVYOFp3MXVaRTJDejNwSmFxblhRTnlOdFNMRWFqRFR5NVpxQkR3eDZPTkJOQmhBdXd6eWwzSmtuWFNqUFVWT1ZUNzlXZjBSY2JBN1RMNGlHYkZLMVZVWkpuSHhWcFJ0Vk9MV3hqTDNfeC1ZQlFLLUU1R3poOGUyOFZoXzVOSnAwaGtyWVFBQklMNVdGMldqTEJPaTRTSklqeVV5QW1BaVlFRnRRTzdQMGd4eEVnWnow?oc=5",
    "summary": ""
   },
   {
@@ -139,27 +147,19 @@
   },
   {
    "tag": "Jordan",
-   "title": "Jordan Announces Health Centres for 2027 Hajj Medical Certificates",
-   "source": "Jordan News",
-   "date": "2026-11-19T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakc5Z1MxV3VYektQaHgyTDV6QjRUZnprTVh4cFBOb240ZERQcWE2Ml8tUXFFTzVMOGpPMWtTdjk5cnA2bGZuNlVwMHBra0RqUFJtaFlURE14b215Rk9icFJOeUdUOHo0TUtCdWVvMUNRVnZJZ1Z5eHR6cDVBdWRIV01CS3BIZjY3VDA0SDZCZXk4MDc1dFNZcXp3dC1XQjVjeG9wYVRxX0xxRkN1QnZWSnpQUndZdw?oc=5",
+   "title": "Parliamentary finance committee reviews 2027 health budget, hospital expansions - The Jordan News Agency",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-28T17:39:52+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDBiRzJUc3RUNDdHcFpKUldWUElKSlVVYk8tSVFYQ29oa0VXLVZjUjZmbjBpZ0tJM1lsaGN6WTRJMFE2X0JaNHZHTWxGcTRSSlhrT0dlUy1oVEZ5YVVqNGxwamUtYk42UWM0d1N2NUtJRjktRWRzTHpENXM3T0xDV3Y5S1FZQS12SzlDTlJORGVaNTZKUmZzazEwOEdoMTVlamVxMXk0UHRpcjg?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Who Can Skip Long-Term MRI for Vestibular Schwannoma?",
+   "title": "Perimenopause: Are GPs Missing the Diagnosis?",
    "source": "Medscape",
-   "date": "2026-12-02T02:47:17-05:00",
-   "link": "https://www.medscape.com/viewarticle/who-can-skip-long-term-mri-vestibular-schwannoma-2026a1001agp?src=rss",
-   "summary": "A predictive model can help identify low-risk patients with vestibular schwannoma who could forgo routine long-term MRI surveillance. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "New Expert Panel Calls for Re-Evaluation of Vitamin D Guidelines, Citing Gaps in Scientific Evidence | Newswise",
-   "source": "Newswise",
-   "date": "2026-11-30T23:05:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeVJRRUp4bFVhMVJXYmZncFNFdkhSTmxlZTFRaUxiWnJkcmt0bzJvemJmTDFXbnY3aVlRMm5IQnNobDgwMWxNZWU1NW5zS1JCVm8tM2NoMHg5QkdTajQ4dFRTVmFZQ3RVeEcxbGdhVHc3d1o3UHY3dDFkR0ZMbVN6Y2pjTVRsZW5MS0VHN3NWVmFPa0ZMN19zZ2RNLUZRUVYzS0xKdXdGRjNpaU5jTEFOTlZ2dkFjQTZ4VmFHZS01VGRkRHRLZm4xVUNwdGxUQdIBzgFBVV95cUxOeVJRRUp4bFVhMVJXYmZncFNFdkhSTmxlZTFRaUxiWnJkcmt0bzJvemJmTDFXbnY3aVlRMm5IQnNobDgwMWxNZWU1NW5zS1JCVm8tM2NoMHg5QkdTajQ4dFRTVmFZQ3RVeEcxbGdhVHc3d1o3UHY3dDFkR0ZMbVN6Y2pjTVRsZW5MS0VHN3NWVmFPa0ZMN19zZ2RNLUZRUVYzS0xKdXdGRjNpaU5jTEFOTlZ2dkFjQTZ4VmFHZS01VGRkRHRLZm4xVUNwdGxUQQ?oc=5",
-   "summary": ""
+   "date": "2026-12-02T06:37:47-05:00",
+   "link": "https://www.medscape.com/viewarticle/perimenopause-are-gps-missing-diagnosis-2026a1001ahr?src=rss",
+   "summary": "Across Europe, gaps in clinical training, limited consultation time, and uneven access to specialist services are leaving many women without the support they need. Medscape News Europe"
   },
   {
    "tag": "WHO",
@@ -167,6 +167,14 @@
    "source": "MLQ.ai",
    "date": "2026-11-26T11:44:13+00:00",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU2dsaTZlMzNuajdYQ3lBLUVQRGt3M2haMU5BNTF4SXZMSFJxOXVUZWFEbWZ0TGJGSXVmX1ZPSkZydXlnLU1qRG16YW5FTU1wZnhFR3pTc3VudzVuVjczaU9hY1VFeW1DSmpMUGtGOHhqWHdZM2ROa2JfYnVsRUp0M1lpd3FYTktXODhfa2lMeWdEdkdQNllTd1ZVbw?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "Lipid Risk and the 2026 ACC/AHA Guideline: Key Changes and PREVENT",
+   "source": "Patient Care Online",
+   "date": "2026-11-30T19:48:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSXFkWEJ1MXhGTFY2UHk3SmY3NmNwM012TnVvZUQ4czlnN0k1ZFpYc2pCeXg1TXNmWVpRMExIXy15VGFBaFFyU3MybDc2NmFVRUlDTENHLWxWSnlnQjRfZFJzNGVfUXNSdVE4NzF2LTREeGR2QUxjaS1iZGZxdDRFcU9rcE9Cd3pmS2Q5MC1OOXhZZlFCUXpwcUs3RzVoU2VJTnZvaE5pOA?oc=5",
    "summary": ""
   },
   {
@@ -179,27 +187,19 @@
   },
   {
    "tag": "Jordan",
-   "title": "Ministry of Health Expands Vaccine Storage Capacity to Protect Children Across Jordan",
-   "source": "unicef",
-   "date": "2026-11-08T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb21uX1kzdTFZbEtZWGVyTGdXM3FtYl9VQ0VvMjMyLXdIVkRQZndBbXZWbURITUpfZmFibXJockVFV3pZQVFGSmZzRFRnT19XTk5qZFlMLU9uUlB3cmR4VjJ0QXJwVlpsaDY1M2FLbTJaZTBnWUFDYVRXTkI2YTBTZERKZlFtWFlxMzdoV05IRlNCLWt1ZFN1dEhuUzNCVjBfMmQzNG42UTVEeXZqZzVqaWwzRU5pZFpUelBDT3JDaHlUQQ?oc=5",
+   "title": "JFDA Busts Online Network Smuggling Unlicensed Medications in Amman",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-26T13:21:13+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSXhLTjJxUE53OElFdUJPa3ZCU0JjQlhxLUJtR2xpcXQxR29TcU83cmgyNFpZaF9pdGRBRlI0TUdQQVBaSndIRzBBa3d6bEtLUmpxaWotUGJmQjM0X2xqV3FtdDFGODJfYURhVFI3TTNPX2Q2Skx6RXhGVFJzMWJkdGhqcjNoeTdVeWxaak92M2dMZi1qUmhXbWdmaHFjOFB5RTNaVW5Eb0pDMERrNGZoNmZzajI?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "New B-Cell-Targeting Drug Boosts Lupus Response in Phase 2",
+   "title": "Where Does the Ketogenic Diet Fit?",
    "source": "Medscape",
-   "date": "2026-12-02T02:45:38-05:00",
-   "link": "https://www.medscape.com/viewarticle/new-b-cell-targeting-drug-boosts-lupus-response-shows-phase-2026a1001agk?src=rss",
-   "summary": "Just over half of patients with lupus on the novel drug obinutuzumab-beta show a reduction in disease activity at 12 weeks compared with a third of those on placebo, a phase 2 trial shows. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Oncology PulsePoint: 2026 ASH ITP Guideline Updates Emphasize Earlier Therapy and Individualized Care",
-   "source": "Pharmacy Times",
-   "date": "2026-11-30T22:43:48+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREhwamJ4QVFFTWFBVnY5dzlLT3RWNDV1ekVYOFp3MXVaRTJDejNwSmFxblhRTnlOdFNMRWFqRFR5NVpxQkR3eDZPTkJOQmhBdXd6eWwzSmtuWFNqUFVWT1ZUNzlXZjBSY2JBN1RMNGlHYkZLMVZVWkpuSHhWcFJ0Vk9MV3hqTDNfeC1ZQlFLLUU1R3poOGUyOFZoXzVOSnAwaGtyWVFBQklMNVdGMldqTEJPaTRTSklqeVV5QW1BaVlFRnRRTzdQMGd4eEVnWnow?oc=5",
-   "summary": ""
+   "date": "2026-12-02T06:07:34-05:00",
+   "link": "https://www.medscape.com/viewarticle/where-does-ketogenic-diet-fit-2026a1001age?src=rss",
+   "summary": "Evidence for ketogenic diets varies by setting: The approach has an established role in some childhood epilepsies, but its value in cancer care and sports remains uncertain. Medscape News Europe"
   },
   {
    "tag": "WHO",
@@ -207,6 +207,14 @@
    "source": "Bioengineer.org",
    "date": "2026-11-21T04:07:01+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEozZEVZT0xqd0xYTUdsVDE5N0t2YTBTRXVDZk4yRy01QzZJOTdDVXlxdWF5OUJaQ1NmREJIVURnZ2hEellsT0N4Vkcxb0Vmd3diaXc4VWRvcHo1SWhLVkRkZEVpYklnY21Ka0VkM3pSR1V3UUFBd3FFaUhPOUxnWVJDT005QnlOaGxPS3JxVWJnbGNadl80N0l1V1ExWXlQSEJaeHJORTV0QUk?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "Primary Care Workers in Lebanon Face Structural Barriers Implementing Maternal Mental Health Guidelines",
+   "source": "Bioengineer.org",
+   "date": "2026-11-30T14:39:16+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbjlrZUlBYkNDSFo3OUNJZkhmQU1VdnJ3bmdEVTN1ZkF6VExjZnkxc3Z1OXM3R2lDNWhkYlpBel9KTEJjQmV5dXoxTkl2SHhFamNkUko1WWFjZ0lReWhfMl9uN1pUTE9fbTRhdVl0SHYwN2lOUGRyY2VGTmdpRFV5NmJrcGlJOHE4aG91UW42cDdPN0dGLXVwU1hTV1NCY3I0dTRNRmNxdHJMSUUyb2dweXhxT2tJd1JUYlE4VG55b05LMXBVdTZn?oc=5",
    "summary": ""
   },
   {
@@ -219,27 +227,19 @@
   },
   {
    "tag": "Jordan",
-   "title": "Jordan Adds Vaccine Cold Storage With S. Korean Support - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-08T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUFRFdTFJYk5lRTM5V1cyLS1DcUc2OEJGMjRjQnBCbnluM0ZoQXA3YmNqNjZjZjJZT0N3bHk4YnpRdjhJckFHSUloTjJ3S3pLWEFQQk5xSENKYlZkZFY3UmFxMXJISXEtdWFKTW9aVmRlSEpRT2NvUXo1bnpjdFhjLURjV2p1a2wtTERF?oc=5",
+   "title": "Jordan Announces Health Centres for 2027 Hajj Medical Certificates",
+   "source": "Jordan News",
+   "date": "2026-11-19T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakc5Z1MxV3VYektQaHgyTDV6QjRUZnprTVh4cFBOb240ZERQcWE2Ml8tUXFFTzVMOGpPMWtTdjk5cnA2bGZuNlVwMHBra0RqUFJtaFlURE14b215Rk9icFJOeUdUOHo0TUtCdWVvMUNRVnZJZ1Z5eHR6cDVBdWRIV01CS3BIZjY3VDA0SDZCZXk4MDc1dFNZcXp3dC1XQjVjeG9wYVRxX0xxRkN1QnZWSnpQUndZdw?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Anticoagulants May Not Cut Recurrence vs Aspirin After ESUS",
+   "title": "Homebound, Frail Older Adults May Face Harms From Unmet Care",
    "source": "Medscape",
-   "date": "2026-12-02T02:30:28-05:00",
-   "link": "https://www.medscape.com/viewarticle/anticoagulants-may-not-lower-recurrence-vs-aspirin-after-2026a1001ago?src=rss",
-   "summary": "Direct-acting oral anticoagulants are not tied to lower recurrence vs aspirin after embolic stroke of undetermined source, a meta-analysis shows. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "What you need to know about the new prostate cancer screening guidelines",
-   "source": "KERA News Breakthroughs",
-   "date": "2026-11-30T11:01:12+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObHo5N2JDYlNtSFhJYjNOT2I0a3lRdU1WWG5KNi1jNmUzU3RUbEg1WmhHRnJYTnlFQnRYeTFDRkRWQloxNElPNzB0TXdnS0gyUUs2bjZQWkFqQTdCcTlaNnhwMFNRNkpaNWJRamsybjVONzZoLVlDeXZpNVJDVWNsSXpBeXVZRGxUWmplTkFuWTBVdjlLX2tKalo0dUxFLTZYVU5hRVg5ck8wYzJBa1hFZnk5VTNDM0tvMndxMVhiYzJfZ3lTLU1HM1FRdjdUZw?oc=5",
-   "summary": ""
+   "date": "2026-12-02T05:30:51-05:00",
+   "link": "https://www.medscape.com/viewarticle/homebound-status-frailty-older-adults-linked-harms-unmet-2026a1001ahk?src=rss",
+   "summary": "Homebound status and frailty among older adults are associated with higher risk for adverse consequences from unmet needs of care, such as going without bathing. Medscape Medical News"
   },
   {
    "tag": "WHO",
@@ -250,19 +250,19 @@
    "summary": ""
   },
   {
+   "tag": "Guidelines",
+   "title": "What you need to know about the new prostate cancer screening guidelines",
+   "source": "KERA News Breakthroughs",
+   "date": "2026-11-30T11:01:12+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObHo5N2JDYlNtSFhJYjNOT2I0a3lRdU1WWG5KNi1jNmUzU3RUbEg1WmhHRnJYTnlFQnRYeTFDRkRWQloxNElPNzB0TXdnS0gyUUs2bjZQWkFqQTdCcTlaNnhwMFNRNkpaNWJRamsybjVONzZoLVlDeXZpNVJDVWNsSXpBeXVZRGxUWmplTkFuWTBVdjlLX2tKalo0dUxFLTZYVU5hRVg5ck8wYzJBa1hFZnk5VTNDM0tvMndxMVhiYzJfZ3lTLU1HM1FRdjdUZw?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Middle East",
    "title": "Keeping health facilities safe in a changing climate: Egypt and Tunisia learn from each other",
    "source": "World Health Organization (WHO)",
    "date": "2026-11-29T13:43:46+00:00",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUgxQjQ1VmFwYWl6UHFBTWdqUlFBV0NhY0Rmd254Y0gxZVVncUxnM1FNLUp3QkRsNzI4c2gzMDFqNHFrb1R0WnRFRmhFN2NkOUxhUzVFTjdWQjl6cl9RV2N5RlhSLXZ4N2pmdVY2TzI2V2ZmSkhvdVR0RDJPandVb09UUVc2TmZPZk9zT2lYTFVMMVE1bkwzdDJsbTdMZFFwcDNmZnNvLWZ2dnVUYVh2Mk4wdGVQcGt1OENxVVhJbDFrd25nZThMRW5ZSzZPVnJ6WFhF?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Finding hope through care: Gaza’s children on the path to recovery at the Jordan Red Crescent Hospital",
-   "source": "IFRC",
-   "date": "2026-11-04T14:57:37+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNG1YZDY3dVF4X29rNklPUU1aN3hqQkxyV0UzdzNwLVpnbU1lbXhJbTNVUTV6aExpWVRRZHJHYVAxM0hkak9hbEpGd0d5dlBQZmgzNExFQzBvQ252Zmp4MWdIWnp5bmpkd3BnSHpGMS1PQzdMcUhXYlp5Mkl3T0k0SHdqWENLOFVSMnRqaXZTSm5fMmIwbllfMzJHQTkzVVpKbTNkNXlBTFoyUjBSRmQydV93?oc=5",
    "summary": ""
   }
  ]
