@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-03T20:24:04+00:00",
+ "updated": "2026-12-03T22:57:49+00:00",
  "items": [
   {
-   "tag": "Family medicine",
-   "title": "FDA Approves Higher-Dose Ozempic Pill for Type 2 Diabetes",
-   "source": "Medscape",
-   "date": "2026-12-03T13:56:10-05:00",
-   "link": "https://www.medscape.com/viewarticle/fda-approves-higher-dose-oral-semaglutide-t2d-and-2026a1001ar8?src=rss",
-   "summary": "The 25-mg pill is approved to improve blood glucose control in adults with type 2 diabetes and reduce cardiovascular risk in those at high risk. Medscape Medical News"
+   "tag": "Guidelines",
+   "title": "New professional guidelines offer better ways to treat chronic hives",
+   "source": "Medical Xpress",
+   "date": "2026-12-03T20:20:06+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSlRiMFRBQ2l2Nks1c1BpU19SbU9zODByQkpTMjQwaC0ySXhQcWJiMHBCUERqM2NwRkU1M3IydUw2bmN1TmJmTU5IcWdrcTByS1hUUXp4ZDAyY2xzWUpUSm9TRzZHU1E0cjZFWV9IdmVPVTlqM1dvY25FcW9ZUnpXYlJYV3pBMm05VjM4RmtUdw?oc=5",
+   "summary": ""
   },
   {
-   "tag": "Guidelines",
-   "title": "New guidelines promote responsible use of antibiotics",
-   "source": "Kenya News Agency",
-   "date": "2026-12-03T13:31:40+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOREdXM2RpeDZreTZ0NHBORG9NU3ExdW14cFR0R1lzRFlyZFFNYUxVTWEzYlN2Y1ZMcDk5OFZZSzhuZW5KSGxoRWVTam94dlo2SjFka3R3Ti1EM1pGRVMxN01RTmFjSTFtRk1kSTlSNy1VRG1LRGpEeXVNMGtpZUp1dlM5UWw3cmFJM2c?oc=5",
-   "summary": ""
+   "tag": "Family medicine",
+   "title": "Flu Patients in Hospital Double as Season Starts Early",
+   "source": "Medscape",
+   "date": "2026-12-03T17:04:00-05:00",
+   "link": "https://www.medscape.com/s/viewarticle/flu-patients-hospital-double-season-starts-early-2026a1001as7?src=rss",
+   "summary": "Flu patients in hospital averaged 3834 a day last week, up from 1717 in 2025, in a season that began about 3 weeks early. Press Association"
   },
   {
    "tag": "Drug safety",
@@ -43,27 +43,27 @@
   },
   {
    "tag": "WHO",
-   "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-11-27T16:32:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
+   "title": "Patients in Indian clinic were well served by standard WHO-recommended HIV treatment, McGill study finds",
+   "source": "McGill University",
+   "date": "2026-12-01T20:32:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQVhLZzQyRmdjVkpOakxocFI5OGVKZ3ppdC1HZXFKbTNsRC1aYXdMMVh0T2xCX3owcWhlNlpmVkhNNkk1SnVSYTBjX2F1MGZ2dzNZU0xxV1M0a3lSV2s5NHBiQkhYUVlocVRCdHE1Rm93aWFUWEZTVW0yWWM0YWhINEJOVmkyNVJfemtLMTlzcDNmYjl2NEtBcjdMR2VIa0dwcW9vcHlRUmpFSEh5d0hQc0tFUzl6ckVvYWplRVJQYjl6aUJQVkQ0OU1oejd0NmM?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "New guidelines promote responsible use of antibiotics",
+   "source": "Kenya News Agency",
+   "date": "2026-12-03T13:31:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOREdXM2RpeDZreTZ0NHBORG9NU3ExdW14cFR0R1lzRFlyZFFNYUxVTWEzYlN2Y1ZMcDk5OFZZSzhuZW5KSGxoRWVTam94dlo2SjFka3R3Ti1EM1pGRVMxN01RTmFjSTFtRk1kSTlSNy1VRG1LRGpEeXVNMGtpZUp1dlM5UWw3cmFJM2c?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "NICE Draft Guidance Backs GLP-1 Agonist for MASH",
+   "title": "FDA Approves Tirabrutinib for Primary CNS Lymphoma",
    "source": "Medscape",
-   "date": "2026-12-03T11:24:36-05:00",
-   "link": "https://www.medscape.com/viewarticle/nice-draft-guidance-backs-glp-1-agonist-mash-2026a1001apq?src=rss",
-   "summary": "NICE says around 64,000 people could receive semaglutide in the first year if final guidance confirms the draft recommendation. Medscape News UK"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "NCCN Adds AI Search to Its Cancer Treatment Guidelines",
-   "source": "Pharmacy Times",
-   "date": "2026-12-02T20:08:47+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWDltU0VoUHlrRmc3VVVUN3ctZllrU0dtMTBwR2VZTS1WeVpTc3V0dDlIZTlPN29PV09iSUlCN1VFMzVVQTcxX0hDMVhmTXozQW1GRzl1bjY5dnMyWHAwMVNNcS1pd1NRRDNpMTNfOEdMVVZsZktTei1EY1dEb3Fhdm44UFlXd2MyRzNRd0N5THZycEE?oc=5",
-   "summary": ""
+   "date": "2026-12-03T16:01:56-05:00",
+   "link": "https://www.medscape.com/viewarticle/fda-approves-tirabrutinib-primary-central-nervous-system-2026a1001as4?src=rss",
+   "summary": "The second-generation BTK inhibitor is the first medicine in the US formally approved for primary central nervous system lymphoma. Medscape Medical News"
   },
   {
    "tag": "Drug safety",
@@ -75,10 +75,10 @@
   },
   {
    "tag": "Middle East",
-   "title": "Ministry Of Health Saudi Arabia",
-   "source": "وزارة الصحة السعودية",
-   "date": "2026-12-01T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalRqa0dYNVNnclh3WEY5emN3d1JMOWE0WGZRRWZoVnJ1ZTB2ZmZfWlkyTm0zd3RCeXdGdXk4MVBFbFRhdW9FbEl0anNRM19ueVpFaFNIdm95Xzgtd0steWVwb1BNTjFneFRvM1hmOEZNNnZDODh4TkRLamhhUUlHekVfd1h4Vm1iMXhKdFBTcXdUM2pyWVRta3BxSE40NkhX?oc=5",
+   "title": "Health Ministry: Five Children and Woman Injured in Taiz",
+   "source": "وكالة سبأ",
+   "date": "2026-12-01T19:11:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jMnRROUZrUGlweFRIT0NHdWdkUnR2VlRYODNURnkzRENIOXZxRkNhRkpadkxxSmFRa19KUXpGVWx2TWZJX3IxbEYxbFFFQUk?oc=5",
    "summary": ""
   },
   {
@@ -90,20 +90,28 @@
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "Vaping Tied to Thicker Choroid in Adults",
-   "source": "Medscape",
-   "date": "2026-12-03T11:15:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/vaping-tied-thicker-choroid-adults-2026a1001alw?src=rss",
-   "summary": "Adults who used only e-cigarettes had a thicker choroid than conventional smokers in a South Korean survey, despite having smoked fewer conventional cigarettes over their lifetimes. Medscape Medical News"
+   "tag": "WHO",
+   "title": "WHO now recommends hearing aids as part of dementia prevention",
+   "source": "BurlingtonToday.com",
+   "date": "2026-11-29T12:09:13+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0dTb1E0RzFQWld3X29ndmpiVzZWWTJZQjZRdnBDSk5FMGFNWWNjWVRwMHRKYmpZMHE4WVE0dUxKeWVBVjI4MjVncC12T0VEUnY5WEJfb3VSTkJnUGRqVzJMVW5YLWJaczdycDVqOVdjV3NEWFZlUHRXLU9pdFJncVVIanpSczBCM0xkYmtkQnJMX3NWNkg3WVBCLUhxTm5jcVFaejlVWQ?oc=5",
+   "summary": ""
   },
   {
    "tag": "Guidelines",
-   "title": "Asia-Pacific Panel Releases First Guideline on Weekly Pediatric Growth Hormone",
-   "source": "Bioengineer.org",
-   "date": "2026-12-02T12:45:59+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmllTHBwWVVOVXRLZU1SSDhySjVyY2RUTmVQMjlxeU5wT3ZHTVJTYnBsQVhBNVoyZHFlY0dlZ1cxN0tNaGRBc0I4U2l0MnBlYnlhWnFzeERQd05yNWRGaDlTeUl1cDlTZnpza0dDSW5GZTl5WTczN1Z1SFplZXZNdXB0aW1TeTQ4QVVHRk9IOHVUaDJGaW5Ucm44bUZvUW5YR2kwalR3?oc=5",
+   "title": "NCCN Adds AI Search to Its Cancer Treatment Guidelines",
+   "source": "Pharmacy Times",
+   "date": "2026-12-02T20:08:47+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWDltU0VoUHlrRmc3VVVUN3ctZllrU0dtMTBwR2VZTS1WeVpTc3V0dDlIZTlPN29PV09iSUlCN1VFMzVVQTcxX0hDMVhmTXozQW1GRzl1bjY5dnMyWHAwMVNNcS1pd1NRRDNpMTNfOEdMVVZsZktTei1EY1dEb3Fhdm44UFlXd2MyRzNRd0N5THZycEE?oc=5",
    "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "FDA Approves Higher-Dose Ozempic Pill for Type 2 Diabetes",
+   "source": "Medscape",
+   "date": "2026-12-03T13:56:10-05:00",
+   "link": "https://www.medscape.com/viewarticle/fda-approves-higher-dose-oral-semaglutide-t2d-and-2026a1001ar8?src=rss",
+   "summary": "The 25-mg pill is approved to improve blood glucose control in adults with type 2 diabetes and reduce cardiovascular risk in those at high risk. Medscape Medical News"
   },
   {
    "tag": "Drug safety",
@@ -115,10 +123,50 @@
   },
   {
    "tag": "Middle East",
-   "title": "Sudan's Health Minister commends Qatar's support to health sector in Sudan",
-   "source": "The Peninsula Qatar",
-   "date": "2026-11-30T14:49:28+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQXJSSXpvTXhhRGVmRzdiUVA2QjF1bW9pRjF0NjA3V3dLbWFDa25NZVM5Yy1hSXNVaFdZOXZFVUg4NXA3NHdvUl95SXRxbW5pZWlOV1FuQnZtZTdPUVYzNmFuYlRtb2l6ckY1X3BON3N1bGh6Q1o0TzZEVkNBbUlzTzJJRlMwcGVCWVBYeGtBdW9YdmhGN1h5Mlp1VGVNbWFtNmxETkZmamw4enFndk03cV9lTUFfOWdhZVhST1lB?oc=5",
+   "title": "What Are The New Health Rules Set By Kuwait For Hajj Pilgrimage 2027?",
+   "source": "Curly Tales",
+   "date": "2026-12-01T10:10:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU3FNWmtxNWxHWnhuaUFWZk9ReWNaa0ljNEdrVUpBSFAxaUFPbG5ZTUR2Q1NURk4yQU55VlUxMlZCZm9NMzc5U0FqZnZCVGpoZkxYVldpZzZWU2dWSjdBWmU1MmF6MUdLd0xSYVE2YlNqZTN6RlFCSXloOXRBWmdGc3NUTnh1UGtVMGlTQ2xySkh5Y1A4dnREaWNCcDluRlNETElIdVl3MzR2UmQ20gGyAUFVX3lxTE1LaGRjaUd6NFhxanhTbUhkOVNMS0E5RXRMOTlXNV83eWxiV2tJM1EtZVNKWEZ1bTNfZXF6ekk2cVhLSGthV2dhTWVDQVNna3d5ZlU2R2xYSnlTNXkxRUVpZUgtZXRfcUZTT0s5eG50b2VRVjR1VXdaMWlCUXF0V2dKVE03emJ1RnpPT3dHNEQtMms0Q3M2bWVJRndYdmNVMG5hTzBLVzl2bDREOExHemJSN3c?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Jordan",
+   "title": "Monthly Medication Pickup Service Extended to Al-Bashir, Prince Hamzah Hospitals - The Jordan News Agency",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-30T07:32:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYlRWMHVIcUxTSzVhX0xWekMtdUMwbWNWdlJHcjU5dG5Zdy1CbUc3c2MwWThEaGMxRGd6Y052NUJYT0JuYmNiazhkTm9uTWdUOXVrR19WZUQ2bDdXVjY4dnRPemVEcVFiSnpoYWZEUHhQY0RycFR2MGxYMVpDbVdoWVlHcXB3dDdJNlU1N1dVbWdfd3Y3WjljM0N4aWREdndqRXRVZU5yX3U3ZVZq?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "WHO",
+   "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-11-27T16:32:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "What Brazilian Cardiology Guidelines Reveal",
+   "source": "Medscape",
+   "date": "2026-12-02T07:18:43+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2VuM0xnc3BSbEpySVF3eEU4Y0Z6WUVfeklzdFdQaHB4SHdZVVBhcmxVSVFyMHdNNW0yN2VjMGpXVzVxcGNXMV82SzNwdFhxUXpwVjQ4SldPd25CWmVJU2dkbTJ3dDVFSUo2ZU02akpjdm9Ybl9RT0lMOHd2RUJHT1JUZ1M2djJxV3RCTy1SSWNuU2RzSXc?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "NICE Draft Guidance Backs GLP-1 Agonist for MASH",
+   "source": "Medscape",
+   "date": "2026-12-03T11:24:36-05:00",
+   "link": "https://www.medscape.com/viewarticle/nice-draft-guidance-backs-glp-1-agonist-mash-2026a1001apq?src=rss",
+   "summary": "NICE says around 64,000 people could receive semaglutide in the first year if final guidance confirms the draft recommendation. Medscape News UK"
+  },
+  {
+   "tag": "Middle East",
+   "title": "Ministry Of Health Saudi Arabia",
+   "source": "وزارة الصحة السعودية",
+   "date": "2026-12-01T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalRqa0dYNVNnclh3WEY5emN3d1JMOWE0WGZRRWZoVnJ1ZTB2ZmZfWlkyTm0zd3RCeXdGdXk4MVBFbFRhdW9FbEl0anNRM19ueVpFaFNIdm95Xzgtd0steWVwb1BNTjFneFRvM1hmOEZNNnZDODh4TkRLamhhUUlHekVfd1h4Vm1iMXhKdFBTcXdUM2pyWVRta3BxSE40NkhX?oc=5",
    "summary": ""
   },
   {
@@ -130,46 +178,6 @@
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "Frozen Gloves, Socks Reduce Docetaxel-Induced Nail Toxicity",
-   "source": "Medscape",
-   "date": "2026-12-03T11:01:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/frozen-gloves-and-socks-reduce-docetaxel-induced-nail-2026a1001amf?src=rss",
-   "summary": "Researchers evaluate whether frozen gloves and socks worn during docetaxel infusions reduce nail damage in women with early breast cancer. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "What Brazilian Cardiology Guidelines Reveal",
-   "source": "Medscape",
-   "date": "2026-12-02T07:18:43+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2VuM0xnc3BSbEpySVF3eEU4Y0Z6WUVfeklzdFdQaHB4SHdZVVBhcmxVSVFyMHdNNW0yN2VjMGpXVzVxcGNXMV82SzNwdFhxUXpwVjQ4SldPd25CWmVJU2dkbTJ3dDVFSUo2ZU02akpjdm9Ybl9RT0lMOHd2RUJHT1JUZ1M2djJxV3RCTy1SSWNuU2RzSXc?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Middle East",
-   "title": "Keeping health facilities safe in a changing climate: Egypt and Tunisia learn from each other",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-11-29T13:43:46+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUgxQjQ1VmFwYWl6UHFBTWdqUlFBV0NhY0Rmd254Y0gxZVVncUxnM1FNLUp3QkRsNzI4c2gzMDFqNHFrb1R0WnRFRmhFN2NkOUxhUzVFTjdWQjl6cl9RV2N5RlhSLXZ4N2pmdVY2TzI2V2ZmSkhvdVR0RDJPandVb09UUVc2TmZPZk9zT2lYTFVMMVE1bkwzdDJsbTdMZFFwcDNmZnNvLWZ2dnVUYVh2Mk4wdGVQcGt1OENxVVhJbDFrd25nZThMRW5ZSzZPVnJ6WFhF?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Princess Rajwa to Open Youth Health Forum Sunday at Dead Sea - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-21T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWY5VGdHd2htVmZYTm5KV1czNHNjeGZXc0xwTlRZVmlDSmtxVjJrR1cyRXdWeGxWc1RUN2llcEg3T1lYMGUwNEt5ZTVzQXk1ZnJJYzBsVXc5YWtFVFRrdzBLTzBKaTlfSGkzVGxwZnNpVUlMb1VlaW1UX0tFWnZJNVN0Nl9GdUZGYWwyZXBBQ1k1ckk?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Hemolysis Tied to Higher Potassium Levels in Neonatal Blood",
-   "source": "Medscape",
-   "date": "2026-12-03T08:48:32-05:00",
-   "link": "https://www.medscape.com/viewarticle/hemolysis-tied-higher-potassium-concentrations-neonatal-2026a1001apt?src=rss",
-   "summary": "In neonatal whole-blood samples, hemolysis is associated with elevated potassium concentrations and occurs most frequently in capillary samples. Medscape Medical News"
-  },
-  {
    "tag": "Guidelines",
    "title": "Deprescribing criteria required in European chronic disease guidelines, review suggests",
    "source": "Hospital Pharmacy Europe",
@@ -178,28 +186,28 @@
    "summary": ""
   },
   {
+   "tag": "Family medicine",
+   "title": "Vaping Tied to Thicker Choroid in Adults",
+   "source": "Medscape",
+   "date": "2026-12-03T11:15:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/vaping-tied-thicker-choroid-adults-2026a1001alw?src=rss",
+   "summary": "Adults who used only e-cigarettes had a thicker choroid than conventional smokers in a South Korean survey, despite having smoked fewer conventional cigarettes over their lifetimes. Medscape Medical News"
+  },
+  {
    "tag": "Middle East",
-   "title": "Syria seeks to expand wastewater surveillance to detect infectious diseases",
-   "source": "سانا",
-   "date": "2026-11-27T18:48:32+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBOZXlUQThpWFpWa1NqTEFuX0tnZnhpWnBwYkZxNEVPcVhLVTVKN3JFZmVYbExkbldkcjhLNHhEejRRQ2RoTFoyX1Jn?oc=5",
+   "title": "Sudan's Health Minister commends Qatar's support to health sector in Sudan",
+   "source": "The Peninsula Qatar",
+   "date": "2026-11-30T14:49:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQXJSSXpvTXhhRGVmRzdiUVA2QjF1bW9pRjF0NjA3V3dLbWFDa25NZVM5Yy1hSXNVaFdZOXZFVUg4NXA3NHdvUl95SXRxbW5pZWlOV1FuQnZtZTdPUVYzNmFuYlRtb2l6ckY1X3BON3N1bGh6Q1o0TzZEVkNBbUlzTzJJRlMwcGVCWVBYeGtBdW9YdmhGN1h5Mlp1VGVNbWFtNmxETkZmamw4enFndk03cV9lTUFfOWdhZVhST1lB?oc=5",
    "summary": ""
   },
   {
    "tag": "Jordan",
-   "title": "Jordan Announces Health Centres for 2027 Hajj Medical Certificates",
-   "source": "Jordan News",
-   "date": "2026-11-19T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakc5Z1MxV3VYektQaHgyTDV6QjRUZnprTVh4cFBOb240ZERQcWE2Ml8tUXFFTzVMOGpPMWtTdjk5cnA2bGZuNlVwMHBra0RqUFJtaFlURE14b215Rk9icFJOeUdUOHo0TUtCdWVvMUNRVnZJZ1Z5eHR6cDVBdWRIV01CS3BIZjY3VDA0SDZCZXk4MDc1dFNZcXp3dC1XQjVjeG9wYVRxX0xxRkN1QnZWSnpQUndZdw?oc=5",
+   "title": "Drug Regulator Warns Against Routine Use of Combination Injections for Colds, Flu - The Jordan News Agency",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-21T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWjZYRTNTTmE3Mkw3bm1wSHlrN2FDMjItMDFYaDd3LXAzeWJmbjY3VGdqY0FlLUZwcmp2NTBlSndZOGZmN0Y5UjFwUk9BM1FlV2todDVjem5PTlA2QkozQVN3YkhMMDM4TEVqcmd1a1NFYTY4eUl6ejdqNzdUREYzZHFBX09fYVdfc1pFY09XWWJ3b1RrV0c2c0d3MndtekE4UXpkN1JJZ3pjZVhWTlE?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Popular Antidepressant Eases Chest Pain in Treated Achalasia",
-   "source": "Medscape",
-   "date": "2026-12-03T07:56:35-05:00",
-   "link": "https://www.medscape.com/viewarticle/popular-antidepressant-eases-chest-pain-treated-achalasia-2026a1001apm?src=rss",
-   "summary": "An antidepressant eases the unexplained chest pain that lingers in some patients with achalasia even after treatment, a clinical trial finds. Medscape Medical News"
   },
   {
    "tag": "Guidelines",
@@ -210,19 +218,27 @@
    "summary": ""
   },
   {
+   "tag": "Family medicine",
+   "title": "Frozen Gloves, Socks Reduce Docetaxel-Induced Nail Toxicity",
+   "source": "Medscape",
+   "date": "2026-12-03T11:01:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/frozen-gloves-and-socks-reduce-docetaxel-induced-nail-2026a1001amf?src=rss",
+   "summary": "Researchers evaluate whether frozen gloves and socks worn during docetaxel infusions reduce nail damage in women with early breast cancer. Medscape Medical News"
+  },
+  {
    "tag": "Middle East",
-   "title": "Countries endorse the multi-communicable disease elimination approach towards a disease-free Eastern Mediterranean Region",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-11-19T14:46:19+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcmpEQ3NnQmxpbG1TbTJ3dWEwU2hlZkZUek11SV9jazRhQ3VRczg3TW92TkV4Q1owajNMd0QxUnVPZ0M3SkQzcHNKWlU1bDFialNid2g3eVVzNmVCalhiekFFdWNueDludXd4cDRvSVpBTVJocEhoV3VrbURvTFlLa1ZsUm01NTlVekc1M2VLV3R5cGUwWnVIZVp1OHptQVpsblh0UlhrMWU3dFNRV25ORG5OSHVjbGJMWTliS2d4bWs0aU14OUgwNW1GYVZPUWhmTms5Y2o0N0Y3SDRzckFwU0lOT1FaS1JQS1dZWnlrcXNVOHJh?oc=5",
+   "title": "Qatar’s health sector ranks first in the Arab world, 18th globally | Gulf Times",
+   "source": "Gulf Times",
+   "date": "2026-11-29T21:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUVp1YTM3a2JyaWEzYmlYcFZMcmZxVmFycXloTzNCLVF0TXVyQ3NjalZ1Sm5kT2pPZlZ5RlBtbnhQSEV0WlctR08tQVNfQzFvZUhLcjhKaXl1a3h3a3ZMTWdrRUZKbmVoZ05maGZLRkZPZnRUQ2tfdUZaNTRETEJtTEV2RnlZQTJCcm92UF93c0Vmb3VLVkhjeGdjSjl3Y0hZTVphNUZqZERnTGxQcF9YWGNR0gG3AUFVX3lxTE4xeUdBVjFiVW1BVlFtM244S2ZNT042aXl6bEMxbUZObFk0TWU4Z3Z1Y0w2TlFSdDVzWXdVQklVVzJjeUtCblFiMXFqc0VYbmRzd2xfMlhDeVV0WmducDg1MEZSVTRDS2Q4SlFjdzI5X0JyRVBzc2VUUl80NEQwSGQ5d0tjZFhlS3I2SUpiNk1RX29DaTRGSU5IbmdxNkRfU0R5aHlDVjlSOHMyd0hRUm5ldTdrNjBBOA?oc=5",
    "summary": ""
   },
   {
    "tag": "Jordan",
-   "title": "Ministry of Health Expands Vaccine Storage Capacity to Protect Children Across Jordan",
-   "source": "UNICEF",
-   "date": "2026-11-08T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb21uX1kzdTFZbEtZWGVyTGdXM3FtYl9VQ0VvMjMyLXdIVkRQZndBbXZWbURITUpfZmFibXJockVFV3pZQVFGSmZzRFRnT19XTk5qZFlMLU9uUlB3cmR4VjJ0QXJwVlpsaDY1M2FLbTJaZTBnWUFDYVRXTkI2YTBTZERKZlFtWFlxMzdoV05IRlNCLWt1ZFN1dEhuUzNCVjBfMmQzNG42UTVEeXZqZzVqaWwzRU5pZFpUelBDT3JDaHlUQQ?oc=5",
+   "title": "Jordan Announces Health Centres for 2027 Hajj Medical Certificates",
+   "source": "Jordan News",
+   "date": "2026-11-19T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakc5Z1MxV3VYektQaHgyTDV6QjRUZnprTVh4cFBOb240ZERQcWE2Ml8tUXFFTzVMOGpPMWtTdjk5cnA2bGZuNlVwMHBra0RqUFJtaFlURE14b215Rk9icFJOeUdUOHo0TUtCdWVvMUNRVnZJZ1Z5eHR6cDVBdWRIV01CS3BIZjY3VDA0SDZCZXk4MDc1dFNZcXp3dC1XQjVjeG9wYVRxX0xxRkN1QnZWSnpQUndZdw?oc=5",
    "summary": ""
   }
  ]
