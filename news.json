@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03T03:52:03+00:00",
+ "updated": "2026-12-03T06:42:07+00:00",
  "items": [
   {
    "tag": "Family medicine",
-   "title": "FDA Psychiatry Digest: November 2026",
+   "title": "Cryoablation Tested Against Surgery in Early Breast Cancer",
    "source": "Medscape",
-   "date": "2026-12-02T22:18:15-05:00",
-   "link": "https://www.medscape.com/viewarticle/fda-psychiatry-digest-november-2026-2026a1001al1?src=rss",
-   "summary": "A monthly snapshot of FDA activity involving therapies used in the prevention, diagnosis, and treatment of psychiatric conditions. Medscape Medical News"
+   "date": "2026-12-03T01:37:45-05:00",
+   "link": "https://www.medscape.com/viewarticle/cryoablation-tested-against-surgery-early-breast-cancer-2026a1001al8?src=rss",
+   "summary": "A new randomized controlled trial compares outpatient cryoablation with standard surgery in early breast cancer. Medscape Medical News"
   },
   {
    "tag": "Drug safety",
@@ -18,19 +18,19 @@
    "summary": ""
   },
   {
-   "tag": "Guidelines",
-   "title": "Asia-Pacific Panel Releases First Guideline on Weekly Pediatric Growth Hormone",
-   "source": "Bioengineer.org",
-   "date": "2026-12-02T12:45:59+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmllTHBwWVVOVXRLZU1SSDhySjVyY2RUTmVQMjlxeU5wT3ZHTVJTYnBsQVhBNVoyZHFlY0dlZ1cxN0tNaGRBc0I4U2l0MnBlYnlhWnFzeERQd05yNWRGaDlTeUl1cDlTZnpza0dDSW5GZTl5WTczN1Z1SFplZXZNdXB0aW1TeTQ4QVVHRk9IOHVUaDJGaW5Ucm44bUZvUW5YR2kwalR3?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "Jordan",
    "title": "Health access and utilization survey (HAUS 2026) among “Non-Syrian refugees” - Jordan (October 2026)",
    "source": "ReliefWeb",
    "date": "2026-12-02T12:03:29+00:00",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS0RJWENvZ0llVmVTbjYteC1RUEZWaEl2YVk5dkE0ZUQ5blZnaDNsRG9odVlMTUxlUEFmMktFWEdVclYxV2dYcXF5b3UzR19PRHNmQWw2NGFCcjVEeGo2V0pGZTVSYk9ad2NMNlN6eHVDQkk4eGlTNXlLUFRGaXBQSFQ0LVBNaWpmRFlmVlZBQWw0VlJHU2ZJTnR0RmMtcDlfV1VmeFdzcTkzMEk1LS1TNUlMOXVmb2pYMFkyaWZnSV9IczBxUzNr?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "NCCN launches AI chat features for digitized oncology clinical guidelines",
+   "source": "News-Medical",
+   "date": "2026-12-01T19:13:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVlVKX1RSOFZsSUNLcS0yYTVNQU0yeV9vSUxlZVNGdTJEQzlkZ0dSbmpzOVFRSUpucFRkV3BhSURveTl1ZXpEVTlJb0FDZVc4Sk5SV1dkdS02am9yWGhCYXJfWmV5WXp2dVVsNXU5X2p5Qk8tQ3NXUjBEeE81WHZUbnRydldsWENQWDNFZE05ZEREeGtaSmsxeXZ3dkdxQjdWYnRLTGpoczhVSHpwR045eFQ4YlQ5UktNaEd2cDJB?oc=5",
    "summary": ""
   },
   {
@@ -43,19 +43,19 @@
   },
   {
    "tag": "WHO",
-   "title": "WHO now recommends hearing aids as part of dementia prevention",
-   "source": "BurlingtonToday.com",
-   "date": "2026-11-29T12:09:13+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0dTb1E0RzFQWld3X29ndmpiVzZWWTJZQjZRdnBDSk5FMGFNWWNjWVRwMHRKYmpZMHE4WVE0dUxKeWVBVjI4MjVncC12T0VEUnY5WEJfb3VSTkJnUGRqVzJMVW5YLWJaczdycDVqOVdjV3NEWFZlUHRXLU9pdFJncVVIanpSczBCM0xkYmtkQnJMX3NWNkg3WVBCLUhxTm5jcVFaejlVWQ?oc=5",
+   "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-11-27T16:32:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "The New Role of Hospital Engineering",
+   "title": "Is AI Brain Rot Real in Medicine? (You May Not Want to Know)",
    "source": "Medscape",
-   "date": "2026-12-02T21:36:49-05:00",
-   "link": "https://www.medscape.com/viewarticle/new-role-hospital-engineering-2026a1001al0?src=rss",
-   "summary": "At a hospital in Bilbao, Spain, engineers renovate a central sterile services department while 14 operating rooms remain open — a vivid example of change without stopping care. Medscape News Europe"
+   "date": "2026-12-03T01:28:31-05:00",
+   "link": "https://www.medscape.com/viewarticle/ai-brain-rot-real-medicine-you-may-not-want-know-2026a1001al9?src=rss",
+   "summary": "As we devolved from handwriting to typing to using AI, research shows the newer the tech, the more disconnected our brains become. This includes medical learning. Medscape Medical News"
   },
   {
    "tag": "Drug safety",
@@ -63,14 +63,6 @@
    "source": "MedShadow Foundation",
    "date": "2026-11-25T19:22:09+00:00",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXN2VHNpX0Q4ZmNGT2RNb0UtSWowd2pFck1icUZuMUFQVl94c010TmFlR3UxZ1ppdDRtemhaaVd4emFuNEVFRU9SaGlKSk9SYlB6aVFXLTB2dWJXakRiU2VzQ1BGQ0FnOXlYNlA1THpTN3FlMjQwb1pnM1JrTkwwT2RGU3ZINjByd1h5YW1yZGVkdE5Cdi1CWWFER1FYQkZwRzRyWjN6azNOaU1BQ3NXNmYyaU05RGtZdVRwaFpwbHdPb00?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "What Brazilian Cardiology Guidelines Reveal",
-   "source": "Medscape",
-   "date": "2026-12-02T07:18:43+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2VuM0xnc3BSbEpySVF3eEU4Y0Z6WUVfeklzdFdQaHB4SHdZVVBhcmxVSVFyMHdNNW0yN2VjMGpXVzVxcGNXMV82SzNwdFhxUXpwVjQ4SldPd25CWmVJU2dkbTJ3dDVFSUo2ZU02akpjdm9Ybl9RT0lMOHd2RUJHT1JUZ1M2djJxV3RCTy1SSWNuU2RzSXc?oc=5",
    "summary": ""
   },
   {
@@ -82,6 +74,14 @@
    "summary": ""
   },
   {
+   "tag": "Guidelines",
+   "title": "Oncology PulsePoint: 2026 ASH ITP Guideline Updates Emphasize Earlier Therapy and Individualized Care",
+   "source": "Pharmacy Times",
+   "date": "2026-11-30T22:43:48+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREhwamJ4QVFFTWFBVnY5dzlLT3RWNDV1ekVYOFp3MXVaRTJDejNwSmFxblhRTnlOdFNMRWFqRFR5NVpxQkR3eDZPTkJOQmhBdXd6eWwzSmtuWFNqUFVWT1ZUNzlXZjBSY2JBN1RMNGlHYkZLMVZVWkpuSHhWcFJ0Vk9MV3hqTDNfeC1ZQlFLLUU1R3poOGUyOFZoXzVOSnAwaGtyWVFBQklMNVdGMldqTEJPaTRTSklqeVV5QW1BaVlFRnRRTzdQMGd4eEVnWnow?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Middle East",
    "title": "Kuwait announces 2027 Hajj health requirements, lists medical conditions that could prevent travel",
    "source": "Gulf News",
@@ -90,20 +90,12 @@
    "summary": ""
   },
   {
-   "tag": "WHO",
-   "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-11-27T16:32:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "Family medicine",
-   "title": "Does the Flu Vaccine Lower Cardiovascular Risk?",
+   "title": "FDA Psychiatry Digest: November 2026",
    "source": "Medscape",
-   "date": "2026-12-02T21:26:50-05:00",
-   "link": "https://www.medscape.com/viewarticle/does-flu-vaccine-lower-cardiovascular-risk-2026a1001akz?src=rss",
-   "summary": "In randomized trials involving patients with ischemic heart disease, influenza vaccination is linked to fewer major cardiovascular events, heart attacks, and deaths. Medscape News Europe"
+   "date": "2026-12-02T22:18:15-05:00",
+   "link": "https://www.medscape.com/viewarticle/fda-psychiatry-digest-november-2026-2026a1001al1?src=rss",
+   "summary": "A monthly snapshot of FDA activity involving therapies used in the prevention, diagnosis, and treatment of psychiatric conditions. Medscape Medical News"
   },
   {
    "tag": "Drug safety",
@@ -111,14 +103,6 @@
    "source": "The Hill",
    "date": "2026-11-19T08:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZS04xakRJOWhUTDJ0bjJDZGMtRmNVeXhOcGJjYUNCS25xSEE2NTdEcTBKZU9TTmg5VjEzZnJ5d3NpQlItTWlKTlg2a3B6ejVtbmpsR0FsUVlGRzlPck9QRzctY2lXWkdUcWZIUk9VallHa3lGa3Zsb0RpZzd1d9IBgwFBVV95cUxPNVVtSTgxbEc0aXo2LVVxcjZ2YkZPX1YtdmhrbU0taTNyWW1MdlBpcW1kT19aWW5GaDFKYnpiRmx1T2RIc3dHaW9JaFVabm5QZktxdExwNU9zaE1rZk9nQTQwb3V4T0VBVU9UMDZNc1FyMVhvcUp5cTFDV2t0MXItcUZ4TQ?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "NCCN launches AI chat features for digitized oncology clinical guidelines",
-   "source": "News-Medical",
-   "date": "2026-12-01T19:13:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVlVKX1RSOFZsSUNLcS0yYTVNQU0yeV9vSUxlZVNGdTJEQzlkZ0dSbmpzOVFRSUpucFRkV3BhSURveTl1ZXpEVTlJb0FDZVc4Sk5SV1dkdS02am9yWGhCYXJfWmV5WXp2dVVsNXU5X2p5Qk8tQ3NXUjBEeE81WHZUbnRydldsWENQWDNFZE05ZEREeGtaSmsxeXZ3dkdxQjdWYnRLTGpoczhVSHpwR045eFQ4YlQ5UktNaEd2cDJB?oc=5",
    "summary": ""
   },
   {
@@ -130,43 +114,11 @@
    "summary": ""
   },
   {
-   "tag": "Middle East",
-   "title": "Sudan's Health Minister commends Qatar's support to health sector in Sudan",
-   "source": "The Peninsula Qatar",
-   "date": "2026-11-30T14:44:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQXJSSXpvTXhhRGVmRzdiUVA2QjF1bW9pRjF0NjA3V3dLbWFDa25NZVM5Yy1hSXNVaFdZOXZFVUg4NXA3NHdvUl95SXRxbW5pZWlOV1FuQnZtZTdPUVYzNmFuYlRtb2l6ckY1X3BON3N1bGh6Q1o0TzZEVkNBbUlzTzJJRlMwcGVCWVBYeGtBdW9YdmhGN1h5Mlp1VGVNbWFtNmxETkZmamw4enFndk03cV9lTUFfOWdhZVhST1lB?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "WHO",
-   "title": "Patients in Indian clinic were well served by standard WHO-recommended HIV treatment, McGill study finds",
-   "source": "EurekAlert!",
-   "date": "2026-11-25T20:08:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Sb2txci1iVWJfcHNWSTlJeTR6NjhGa0dyX1lSWXByVFNoWHFNel9IeEFvY003azFHOUpkM184V0ZJcnhDSHdxTXl6ZUtUVF9NUUtWNm9la0ZISEFf?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "NICE Recommends AI Tool to Assess Cardiac Risk After CT",
-   "source": "Medscape",
-   "date": "2026-12-02T10:12:45-05:00",
-   "link": "https://www.medscape.com/s/viewarticle/nice-recommends-ai-tool-assess-cardiac-risk-after-ct-2026a1001aig?src=rss",
-   "summary": "The software analyses fat around the coronary arteries on existing CT scans, but evidence that it improves outcomes is still lacking. Press Association"
-  },
-  {
    "tag": "Guidelines",
-   "title": "Oncology PulsePoint: 2026 ASH ITP Guideline Updates Emphasize Earlier Therapy and Individualized Care",
-   "source": "Pharmacy Times",
-   "date": "2026-11-30T22:43:48+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREhwamJ4QVFFTWFBVnY5dzlLT3RWNDV1ekVYOFp3MXVaRTJDejNwSmFxblhRTnlOdFNMRWFqRFR5NVpxQkR3eDZPTkJOQmhBdXd6eWwzSmtuWFNqUFVWT1ZUNzlXZjBSY2JBN1RMNGlHYkZLMVZVWkpuSHhWcFJ0Vk9MV3hqTDNfeC1ZQlFLLUU1R3poOGUyOFZoXzVOSnAwaGtyWVFBQklMNVdGMldqTEJPaTRTSklqeVV5QW1BaVlFRnRRTzdQMGd4eEVnWnow?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Parliamentary finance committee reviews 2027 health budget, hospital expansions - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-28T17:39:52+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDBiRzJUc3RUNDdHcFpKUldWUElKSlVVYk8tSVFYQ29oa0VXLVZjUjZmbjBpZ0tJM1lsaGN6WTRJMFE2X0JaNHZHTWxGcTRSSlhrT0dlUy1oVEZ5YVVqNGxwamUtYk42UWM0d1N2NUtJRjktRWRzTHpENXM3T0xDV3Y5S1FZQS12SzlDTlJORGVaNTZKUmZzazEwOEdoMTVlamVxMXk0UHRpcjg?oc=5",
+   "title": "Starting Jan. 1, Optum to Use CASP Guidelines for ABA Reviews in Washington Employer Plans",
+   "source": "Breaking News ABA",
+   "date": "2026-11-30T16:30:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TX3N5U05TSzVIWXdmeXFCbWJSR3NkYVdKWmhZLXgzaHlVd1JQZV9uWDJDbTRWdlM4MjNMOEdoYlU0bTF1Wkd6QkJTaXZNdUxpTXlRa3VVY1A3QVVTUGFzc1paaXp2UTBESzA5MkVhNmlZZw?oc=5",
    "summary": ""
   },
   {
@@ -179,43 +131,19 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Fewer Overseas Doctors Finding UK Work, GMC Data Show",
+   "title": "The New Role of Hospital Engineering",
    "source": "Medscape",
-   "date": "2026-12-02T09:57:25-05:00",
-   "link": "https://www.medscape.com/viewarticle/fewer-overseas-doctors-finding-uk-work-gmc-data-show-2026a1001ajh?src=rss",
-   "summary": "GMC data show a 21% fall in overseas doctors taking up UK licences, while only 8% of those sitting PLAB found work within 6 months. Medscape News UK"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Primary Care Workers in Lebanon Face Structural Barriers Implementing Maternal Mental Health Guidelines",
-   "source": "Bioengineer.org",
-   "date": "2026-11-30T14:39:16+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbjlrZUlBYkNDSFo3OUNJZkhmQU1VdnJ3bmdEVTN1ZkF6VExjZnkxc3Z1OXM3R2lDNWhkYlpBel9KTEJjQmV5dXoxTkl2SHhFamNkUko1WWFjZ0lReWhfMl9uN1pUTE9fbTRhdVl0SHYwN2lOUGRyY2VGTmdpRFV5NmJrcGlJOHE4aG91UW42cDdPN0dGLXVwU1hTV1NCY3I0dTRNRmNxdHJMSUUyb2dweXhxT2tJd1JUYlE4VG55b05LMXBVdTZn?oc=5",
-   "summary": ""
+   "date": "2026-12-02T21:36:49-05:00",
+   "link": "https://www.medscape.com/viewarticle/new-role-hospital-engineering-2026a1001al0?src=rss",
+   "summary": "At a hospital in Bilbao, Spain, engineers renovate a central sterile services department while 14 operating rooms remain open — a vivid example of change without stopping care. Medscape News Europe"
   },
   {
    "tag": "Jordan",
-   "title": "JFDA Busts Online Network Smuggling Unlicensed Medications in Amman",
+   "title": "Parliamentary finance committee reviews 2027 health budget, hospital expansions - The Jordan News Agency",
    "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-26T13:21:13+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSXhLTjJxUE53OElFdUJPa3ZCU0JjQlhxLUJtR2xpcXQxR29TcU83cmgyNFpZaF9pdGRBRlI0TUdQQVBaSndIRzBBa3d6bEtLUmpxaWotUGJmQjM0X2xqV3FtdDFGODJfYURhVFI3TTNPX2Q2Skx6RXhGVFJzMWJkdGhqcjNoeTdVeWxaak92M2dMZi1qUmhXbWdmaHFjOFB5RTNaVW5Eb0pDMERrNGZoNmZzajI?oc=5",
+   "date": "2026-11-28T17:39:52+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDBiRzJUc3RUNDdHcFpKUldWUElKSlVVYk8tSVFYQ29oa0VXLVZjUjZmbjBpZ0tJM1lsaGN6WTRJMFE2X0JaNHZHTWxGcTRSSlhrT0dlUy1oVEZ5YVVqNGxwamUtYk42UWM0d1N2NUtJRjktRWRzTHpENXM3T0xDV3Y5S1FZQS12SzlDTlJORGVaNTZKUmZzazEwOEdoMTVlamVxMXk0UHRpcjg?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Middle East",
-   "title": "Qatar’s health sector ranks first in the Arab world, 18th globally | Gulf Times",
-   "source": "Gulf Times",
-   "date": "2026-11-29T21:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUVp1YTM3a2JyaWEzYmlYcFZMcmZxVmFycXloTzNCLVF0TXVyQ3NjalZ1Sm5kT2pPZlZ5RlBtbnhQSEV0WlctR08tQVNfQzFvZUhLcjhKaXl1a3h3a3ZMTWdrRUZKbmVoZ05maGZLRkZPZnRUQ2tfdUZaNTRETEJtTEV2RnlZQTJCcm92UF93c0Vmb3VLVkhjeGdjSjl3Y0hZTVphNUZqZERnTGxQcF9YWGNR0gG3AUFVX3lxTE4xeUdBVjFiVW1BVlFtM244S2ZNT042aXl6bEMxbUZObFk0TWU4Z3Z1Y0w2TlFSdDVzWXdVQklVVzJjeUtCblFiMXFqc0VYbmRzd2xfMlhDeVV0WmducDg1MEZSVTRDS2Q4SlFjdzI5X0JyRVBzc2VUUl80NEQwSGQ5d0tjZFhlS3I2SUpiNk1RX29DaTRGSU5IbmdxNkRfU0R5aHlDVjlSOHMyd0hRUm5ldTdrNjBBOA?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Some Indoor Allergens Tied to Higher Sensitization Risk",
-   "source": "Medscape",
-   "date": "2026-12-02T09:37:07-05:00",
-   "link": "https://www.medscape.com/viewarticle/early-exposure-some-indoor-allergens-tied-higher-2026a1001aja?src=rss",
-   "summary": "Among urban children, early-life exposure to dust mite, cockroach, and mouse allergens is tied to sensitization to the same allergens at nearly all assessments through adolescence. Medscape Medical News"
   },
   {
    "tag": "Guidelines",
@@ -226,11 +154,35 @@
    "summary": ""
   },
   {
+   "tag": "Middle East",
+   "title": "Health Minister, Saudi Ambassador discuss developing medical projects in Syria",
+   "source": "سانا",
+   "date": "2026-11-29T16:38:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LYURrVHZFQThDYmlJZVJraHp3c2g3X2VxYXVKNDNQRi1JcTZQZkw2YmE2S3hSSElvUU1jU2VUV1dleFNuWVZfZ1F3?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Does the Flu Vaccine Lower Cardiovascular Risk?",
+   "source": "Medscape",
+   "date": "2026-12-02T21:26:50-05:00",
+   "link": "https://www.medscape.com/viewarticle/does-flu-vaccine-lower-cardiovascular-risk-2026a1001akz?src=rss",
+   "summary": "In randomized trials involving patients with ischemic heart disease, influenza vaccination is linked to fewer major cardiovascular events, heart attacks, and deaths. Medscape News Europe"
+  },
+  {
    "tag": "Jordan",
-   "title": "Jordan Announces Health Centres for 2027 Hajj Medical Certificates",
-   "source": "Jordan News",
-   "date": "2026-11-19T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakc5Z1MxV3VYektQaHgyTDV6QjRUZnprTVh4cFBOb240ZERQcWE2Ml8tUXFFTzVMOGpPMWtTdjk5cnA2bGZuNlVwMHBra0RqUFJtaFlURE14b215Rk9icFJOeUdUOHo0TUtCdWVvMUNRVnZJZ1Z5eHR6cDVBdWRIV01CS3BIZjY3VDA0SDZCZXk4MDc1dFNZcXp3dC1XQjVjeG9wYVRxX0xxRkN1QnZWSnpQUndZdw?oc=5",
+   "title": "Princess Rajwa to Open Youth Health Forum Sunday at Dead Sea - The Jordan News Agency",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-21T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWY5VGdHd2htVmZYTm5KV1czNHNjeGZXc0xwTlRZVmlDSmtxVjJrR1cyRXdWeGxWc1RUN2llcEg3T1lYMGUwNEt5ZTVzQXk1ZnJJYzBsVXc5YWtFVFRrdzBLTzBKaTlfSGkzVGxwZnNpVUlMb1VlaW1UX0tFWnZJNVN0Nl9GdUZGYWwyZXBBQ1k1ckk?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "6 National Academies primary care recommendations health system leaders should know",
+   "source": "Chief Healthcare Executive",
+   "date": "2026-11-30T05:40:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcy1md19jLXFYc05qWGNwZU55cW1UYXpSeWEwVVpNTlhkQzNBNjhOZldxQXZQdVRmVnVSV0M2UVlDV1EtSWE1UGVhYzlkUVoxRUQ3dWtHS1lidjkwd183dVhUWGdLSWVzU1VEdUVib1h2NURPUkp3NHFJdVNQaVZ1Q1k5d09EMnZkNTd4UDdBVWVocl92V01HdXBVQ0NLdFlCeG11Y21ZamRGS2daRmtrYnZpMUhtTmJMbjF4Z3BFN3RDSFhyRW05YQ?oc=5",
    "summary": ""
   },
   {
@@ -239,6 +191,38 @@
    "source": "World Health Organization (WHO)",
    "date": "2026-11-29T13:43:46+00:00",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUgxQjQ1VmFwYWl6UHFBTWdqUlFBV0NhY0Rmd254Y0gxZVVncUxnM1FNLUp3QkRsNzI4c2gzMDFqNHFrb1R0WnRFRmhFN2NkOUxhUzVFTjdWQjl6cl9RV2N5RlhSLXZ4N2pmdVY2TzI2V2ZmSkhvdVR0RDJPandVb09UUVc2TmZPZk9zT2lYTFVMMVE1bkwzdDJsbTdMZFFwcDNmZnNvLWZ2dnVUYVh2Mk4wdGVQcGt1OENxVVhJbDFrd25nZThMRW5ZSzZPVnJ6WFhF?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "NICE Recommends AI Tool to Assess Cardiac Risk After CT",
+   "source": "Medscape",
+   "date": "2026-12-02T10:12:45-05:00",
+   "link": "https://www.medscape.com/s/viewarticle/nice-recommends-ai-tool-assess-cardiac-risk-after-ct-2026a1001aig?src=rss",
+   "summary": "The software analyses fat around the coronary arteries on existing CT scans, but evidence that it improves outcomes is still lacking. Press Association"
+  },
+  {
+   "tag": "Jordan",
+   "title": "Ministry of Health Expands Vaccine Storage Capacity to Protect Children Across Jordan",
+   "source": "UNICEF",
+   "date": "2026-11-08T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb21uX1kzdTFZbEtZWGVyTGdXM3FtYl9VQ0VvMjMyLXdIVkRQZndBbXZWbURITUpfZmFibXJockVFV3pZQVFGSmZzRFRnT19XTk5qZFlMLU9uUlB3cmR4VjJ0QXJwVlpsaDY1M2FLbTJaZTBnWUFDYVRXTkI2YTBTZERKZlFtWFlxMzdoV05IRlNCLWt1ZFN1dEhuUzNCVjBfMmQzNG42UTVEeXZqZzVqaWwzRU5pZFpUelBDT3JDaHlUQQ?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "Recommended Actions Based on Blood Lead Level | Childhood Lead Poisoning Prevention",
+   "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+   "date": "2026-11-27T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xeHdxdnI3NGZYY1J0bGZMblduaDZONHhOSVRreDUtZU56OUg5WkVKWEQyc2lfS2h6V2ZwMTBUalh2dEJDZ2Y2dXRXY3Q4eDdQVWlHVm5VazJ5RnRtc1JDNjFfYXZ1SkNYMzFJQnNyT1liNzJKazV3?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Middle East",
+   "title": "WHO Regional Office for the Eastern Mediterranean and Rotary reaffirm commitment to ending polio at World Polio Day events in Cairo",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-11-23T06:30:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNckpLLW9wdTRQTnhEOGwzengwVV91VUZ3Vk80WjdMRTUxOE53REo5V2cxM3QwSmJSdEZmR21Ha3ZIV0tiajk5SEY4aVBXQ3M5ZTZnVkI3THZLaERTU3ZOMGc4dkxqZ1pzSE9BSE5vb1daaXJDRjlldldpbmNxdzFTNW5DdERBOHdRN2Z1OFBiR3ZJN0xEWFZkN0paNFdSQXNWOVR1Um1QQVJjcmFTd2FXOEFsUEhPRXNwOERlSTNVLU1jZ0Fld2VydmFZSTRseDJpNEs4OUtfME83RU83WWIyb3gtSTk5SjVtQWNzcWJLdkJpY1hVZXd2bkFkcjh5NVFIMVE?oc=5",
    "summary": ""
   }
  ]
