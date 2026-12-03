@@ -1,28 +1,36 @@
 {
- "updated": "2026-12-03T18:15:30+00:00",
+ "updated": "2026-12-03T20:24:04+00:00",
  "items": [
   {
+   "tag": "Family medicine",
+   "title": "FDA Approves Higher-Dose Ozempic Pill for Type 2 Diabetes",
+   "source": "Medscape",
+   "date": "2026-12-03T13:56:10-05:00",
+   "link": "https://www.medscape.com/viewarticle/fda-approves-higher-dose-oral-semaglutide-t2d-and-2026a1001ar8?src=rss",
+   "summary": "The 25-mg pill is approved to improve blood glucose control in adults with type 2 diabetes and reduce cardiovascular risk in those at high risk. Medscape Medical News"
+  },
+  {
    "tag": "Guidelines",
-   "title": "New Professional Guidelines Offer Better Ways to Treat Chronic Hives",
-   "source": "American College of Allergy Asthma and Immunology",
-   "date": "2026-12-03T17:11:49+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWJQQkxrbHlOejlkZmZDdkF2V3g5VUNJRFdraVphUUUzZkZ2alkzU3hxUl9WRjAxODQzeVJ2VU1VUDRTZkt4QmdtUmFQUGxKUFZ3TThtLXA4NVBOMXZQcTg3MmFNLURRd0cwR2w1Z0E5T3hSa29ER2IxYWp5YVV5M2R5UVFmTW9NT3lQTnl6Z09BRnNvejk0?oc=5",
+   "title": "New guidelines promote responsible use of antibiotics",
+   "source": "Kenya News Agency",
+   "date": "2026-12-03T13:31:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOREdXM2RpeDZreTZ0NHBORG9NU3ExdW14cFR0R1lzRFlyZFFNYUxVTWEzYlN2Y1ZMcDk5OFZZSzhuZW5KSGxoRWVTam94dlo2SjFka3R3Ti1EM1pGRVMxN01RTmFjSTFtRk1kSTlSNy1VRG1LRGpEeXVNMGtpZUp1dlM5UWw3cmFJM2c?oc=5",
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "NICE Draft Guidance Backs GLP-1 Agonist for MASH",
-   "source": "Medscape",
-   "date": "2026-12-03T11:24:36-05:00",
-   "link": "https://www.medscape.com/viewarticle/nice-draft-guidance-backs-glp-1-agonist-mash-2026a1001apq?src=rss",
-   "summary": "NICE says around 64,000 people could receive semaglutide in the first year if final guidance confirms the draft recommendation. Medscape News UK"
+   "tag": "Drug safety",
+   "title": "FDA Advisory No.2026-1799 || Public Health Warning Against the Purchase and Use of the Unregistered Drug Product “Lanthome Enlarge Oil Increase Thickening & Lasting 10 mL 0.34 fl. oz.” - Food and…",
+   "source": "https://www.fda.gov.ph/",
+   "date": "2026-12-03T03:49:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQbThfZ2wtcm95d2MyN1M3ZHRjVW51U1loMm56aDVycGNrTVQtMjlFM2NKY29UcXREOGFXcVk3cFQxZndmT09lb3FpalM2Y0laTVVwblF5Z0p5bDc5VFZlZ3BhWEFvQ054YUdwaU5ZWVFCREk5NmhMS3luTE1aNWxYMFZneUxJMU9pTk1BamNsTGtuWmNIUEdzV25wdEhMR1BUZEZqam9GOFN0VExLRHdYOEx5alNGaWdFUFcxNnp0RWN1OHpESjBJcFhfWkNlRHF6WHp5Z2dhSGY5SkZscDNZZllGNTJuZ2VTZUpGNjFPNmNlTjZ2N2tlSjg0OEwzRzgwZ2JFVHVkRDRXVjFFZndma1dYazdNNm8tRE1mODVDdXM5LU96Vmc?oc=5",
+   "summary": ""
   },
   {
-   "tag": "Drug safety",
-   "title": "Pakistan's drug regulator joins global warnings on NAION risk with GLP-1 receptor agonists",
-   "source": "Ophthalmology Times",
-   "date": "2026-12-02T17:29:14+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ0d0bHZQRTZQalJxNVJaeWRRZXlILWJ3VmdhTXdGNmZ1OUE5X2F4N2xzVUhGMGRjcllSRmFLLS11bFAtdnlDYXQydFIyS1psOWRxenRIMTBUWmRTb1pQSmVncDdvX01HZkkxOEdsaEZxY2lWWGtPS0EzYVdPWEhmUHZ3Wmlkel9WMk0yMUJZSllZak1PanJMWk9HanVzT3VyTlo0TU9kWkpNcmxZTUVGekdCTFByak8zYUNRQWlfMFVxYVF5N1M5NDlR?oc=5",
+   "tag": "Middle East",
+   "title": "WHO and Ministry of Public Health Strengthen Lebanon’s Pharmaceutical Regulatory System",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-12-02T16:29:23+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ3dScUtNQUl4TExvM3U5emt1R1dsX1V3bE9nSzR4djRCMkwwZy1OSnJOd01PdkZLcVYtMi1MTHZjc0RHd0trN0dhNnVPTm5pblZfZ3ZVRnBDQ1F2ZWZGdDdMaFBmX20zdlkya3JZMlVDTFZvZ2duekh1cUh3UC1oSnlpa0FMREhhNUd2LUlicS1sMWVHZHQySW9zcGRJN1Q2ckYtOU1RZm12WHFPV2VsZ3hIbnN3c2J6ZlF5SHJNeDJKcGZNLTAtRS1QS2ZKZw?oc=5",
    "summary": ""
   },
   {
@@ -35,10 +43,34 @@
   },
   {
    "tag": "WHO",
-   "title": "Patients in Indian clinic were well served by standard WHO-recommended HIV treatment, McGill study finds",
-   "source": "McGill University",
-   "date": "2026-12-01T20:32:29+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQVhLZzQyRmdjVkpOakxocFI5OGVKZ3ppdC1HZXFKbTNsRC1aYXdMMVh0T2xCX3owcWhlNlpmVkhNNkk1SnVSYTBjX2F1MGZ2dzNZU0xxV1M0a3lSV2s5NHBiQkhYUVlocVRCdHE1Rm93aWFUWEZTVW0yWWM0YWhINEJOVmkyNVJfemtLMTlzcDNmYjl2NEtBcjdMR2VIa0dwcW9vcHlRUmpFSEh5d0hQc0tFUzl6ckVvYWplRVJQYjl6aUJQVkQ0OU1oejd0NmM?oc=5",
+   "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-11-27T16:32:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "NICE Draft Guidance Backs GLP-1 Agonist for MASH",
+   "source": "Medscape",
+   "date": "2026-12-03T11:24:36-05:00",
+   "link": "https://www.medscape.com/viewarticle/nice-draft-guidance-backs-glp-1-agonist-mash-2026a1001apq?src=rss",
+   "summary": "NICE says around 64,000 people could receive semaglutide in the first year if final guidance confirms the draft recommendation. Medscape News UK"
+  },
+  {
+   "tag": "Guidelines",
+   "title": "NCCN Adds AI Search to Its Cancer Treatment Guidelines",
+   "source": "Pharmacy Times",
+   "date": "2026-12-02T20:08:47+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWDltU0VoUHlrRmc3VVVUN3ctZllrU0dtMTBwR2VZTS1WeVpTc3V0dDlIZTlPN29PV09iSUlCN1VFMzVVQTcxX0hDMVhmTXozQW1GRzl1bjY5dnMyWHAwMVNNcS1pd1NRRDNpMTNfOEdMVVZsZktTei1EY1dEb3Fhdm44UFlXd2MyRzNRd0N5THZycEE?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Drug safety",
+   "title": "DOJ Charges Two in Alleged Counterfeit Ozempic Scheme as FDA Flags Ongoing Risk",
+   "source": "Briefs Finance",
+   "date": "2026-12-02T21:40:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcHk2M09JWE50TkdYUnV6ZEpEb1BIcmlZV0xwQzdjZHVQeE9SQ3I1bmh0Rmp3SElSSEJEVFU4cFJKMnRWM1Q5Ql9pMXlmTnY0c0N6MWVrWTB6MlBBalZVTVBDczdjUjIwdVBrODR1aFJsSW9jb0hJS2xyUE1NN0lpRjRXRzNZbmhFWE5pMllSX093UQ?oc=5",
    "summary": ""
   },
   {
@@ -50,11 +82,11 @@
    "summary": ""
   },
   {
-   "tag": "Guidelines",
-   "title": "New guidelines promote responsible use of antibiotics",
-   "source": "Kenya News Agency",
-   "date": "2026-12-03T13:31:40+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOREdXM2RpeDZreTZ0NHBORG9NU3ExdW14cFR0R1lzRFlyZFFNYUxVTWEzYlN2Y1ZMcDk5OFZZSzhuZW5KSGxoRWVTam94dlo2SjFka3R3Ti1EM1pGRVMxN01RTmFjSTFtRk1kSTlSNy1VRG1LRGpEeXVNMGtpZUp1dlM5UWw3cmFJM2c?oc=5",
+   "tag": "Jordan",
+   "title": "Jordan Evacuates 39th Group of Gaza Patients for Treatment...",
+   "source": "Jordan News",
+   "date": "2026-12-01T05:03:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa2FBUjV3a2h2Rk1hSGRGVEdiWV9RYjJDeHMyeFNpdk9xcFN5TXV1QTRSeW5KRlNNNTlscnlFR3lkVnBLU3daWGwwQXlsRUgzS3NiYjlKelY2Vm1ocFdldjZDN3hDUWNXdDZMR1FtOVJyUFJ3VllXU0dFZWlQTXdWWC1SYndfdEVaM0ptOURqTm5TYmtnM1pFWTUxeVBGVFNTbmJ4Z3J2d0xobE0?oc=5",
    "summary": ""
   },
   {
@@ -66,27 +98,19 @@
    "summary": "Adults who used only e-cigarettes had a thicker choroid than conventional smokers in a South Korean survey, despite having smoked fewer conventional cigarettes over their lifetimes. Medscape Medical News"
   },
   {
+   "tag": "Guidelines",
+   "title": "Asia-Pacific Panel Releases First Guideline on Weekly Pediatric Growth Hormone",
+   "source": "Bioengineer.org",
+   "date": "2026-12-02T12:45:59+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmllTHBwWVVOVXRLZU1SSDhySjVyY2RUTmVQMjlxeU5wT3ZHTVJTYnBsQVhBNVoyZHFlY0dlZ1cxN0tNaGRBc0I4U2l0MnBlYnlhWnFzeERQd05yNWRGaDlTeUl1cDlTZnpza0dDSW5GZTl5WTczN1Z1SFplZXZNdXB0aW1TeTQ4QVVHRk9IOHVUaDJGaW5Ucm44bUZvUW5YR2kwalR3?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Drug safety",
-   "title": "FDA Recalls and Warnings: Ibuprofen and Blood Pressure Drug May Contain Metal; Sterility Issues With Compounded GLP-1s",
-   "source": "MedShadow Foundation",
-   "date": "2026-11-25T19:22:09+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXN2VHNpX0Q4ZmNGT2RNb0UtSWowd2pFck1icUZuMUFQVl94c010TmFlR3UxZ1ppdDRtemhaaVd4emFuNEVFRU9SaGlKSk9SYlB6aVFXLTB2dWJXakRiU2VzQ1BGQ0FnOXlYNlA1THpTN3FlMjQwb1pnM1JrTkwwT2RGU3ZINjByd1h5YW1yZGVkdE5Cdi1CWWFER1FYQkZwRzRyWjN6azNOaU1BQ3NXNmYyaU05RGtZdVRwaFpwbHdPb00?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Jordan Evacuates 39th Group of Gaza Patients for Treatment...",
-   "source": "Jordan News",
-   "date": "2026-12-01T05:03:10+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa2FBUjV3a2h2Rk1hSGRGVEdiWV9RYjJDeHMyeFNpdk9xcFN5TXV1QTRSeW5KRlNNNTlscnlFR3lkVnBLU3daWGwwQXlsRUgzS3NiYjlKelY2Vm1ocFdldjZDN3hDUWNXdDZMR1FtOVJyUFJ3VllXU0dFZWlQTXdWWC1SYndfdEVaM0ptOURqTm5TYmtnM1pFWTUxeVBGVFNTbmJ4Z3J2d0xobE0?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "WHO",
-   "title": "WHO now recommends hearing aids as part of dementia prevention",
-   "source": "BurlingtonToday.com",
-   "date": "2026-11-29T12:09:13+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0dTb1E0RzFQWld3X29ndmpiVzZWWTJZQjZRdnBDSk5FMGFNWWNjWVRwMHRKYmpZMHE4WVE0dUxKeWVBVjI4MjVncC12T0VEUnY5WEJfb3VSTkJnUGRqVzJMVW5YLWJaczdycDVqOVdjV3NEWFZlUHRXLU9pdFJncVVIanpSczBCM0xkYmtkQnJMX3NWNkg3WVBCLUhxTm5jcVFaejlVWQ?oc=5",
+   "title": "Pakistan's drug regulator joins global warnings on NAION risk with GLP-1 receptor agonists",
+   "source": "Ophthalmology Times",
+   "date": "2026-12-02T17:29:14+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ0d0bHZQRTZQalJxNVJaeWRRZXlILWJ3VmdhTXdGNmZ1OUE5X2F4N2xzVUhGMGRjcllSRmFLLS11bFAtdnlDYXQydFIyS1psOWRxenRIMTBUWmRTb1pQSmVncDdvX01HZkkxOEdsaEZxY2lWWGtPS0EzYVdPWEhmUHZ3Wmlkel9WMk0yMUJZSllZak1PanJMWk9HanVzT3VyTlo0TU9kWkpNcmxZTUVGekdCTFByak8zYUNRQWlfMFVxYVF5N1M5NDlR?oc=5",
    "summary": ""
   },
   {
@@ -98,11 +122,11 @@
    "summary": ""
   },
   {
-   "tag": "Guidelines",
-   "title": "NCCN Adds AI Search to Its Cancer Treatment Guidelines",
-   "source": "Pharmacy Times",
-   "date": "2026-12-02T20:08:47+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWDltU0VoUHlrRmc3VVVUN3ctZllrU0dtMTBwR2VZTS1WeVpTc3V0dDlIZTlPN29PV09iSUlCN1VFMzVVQTcxX0hDMVhmTXozQW1GRzl1bjY5dnMyWHAwMVNNcS1pd1NRRDNpMTNfOEdMVVZsZktTei1EY1dEb3Fhdm44UFlXd2MyRzNRd0N5THZycEE?oc=5",
+   "tag": "Jordan",
+   "title": "Parliamentary finance committee reviews 2027 health budget, hospital expansions - The Jordan News Agency",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-28T17:39:52+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDBiRzJUc3RUNDdHcFpKUldWUElKSlVVYk8tSVFYQ29oa0VXLVZjUjZmbjBpZ0tJM1lsaGN6WTRJMFE2X0JaNHZHTWxGcTRSSlhrT0dlUy1oVEZ5YVVqNGxwamUtYk42UWM0d1N2NUtJRjktRWRzTHpENXM3T0xDV3Y5S1FZQS12SzlDTlJORGVaNTZKUmZzazEwOEdoMTVlamVxMXk0UHRpcjg?oc=5",
    "summary": ""
   },
   {
@@ -114,43 +138,27 @@
    "summary": "Researchers evaluate whether frozen gloves and socks worn during docetaxel infusions reduce nail damage in women with early breast cancer. Medscape Medical News"
   },
   {
-   "tag": "Drug safety",
-   "title": "The GLP-1 blind spot: Why the FDA’s new eye stroke warning matters",
-   "source": "The Hill",
-   "date": "2026-11-19T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZS04xakRJOWhUTDJ0bjJDZGMtRmNVeXhOcGJjYUNCS25xSEE2NTdEcTBKZU9TTmg5VjEzZnJ5d3NpQlItTWlKTlg2a3B6ejVtbmpsR0FsUVlGRzlPck9QRzctY2lXWkdUcWZIUk9VallHa3lGa3Zsb0RpZzd1d9IBgwFBVV95cUxPNVVtSTgxbEc0aXo2LVVxcjZ2YkZPX1YtdmhrbU0taTNyWW1MdlBpcW1kT19aWW5GaDFKYnpiRmx1T2RIc3dHaW9JaFVabm5QZktxdExwNU9zaE1rZk9nQTQwb3V4T0VBVU9UMDZNc1FyMVhvcUp5cTFDV2t0MXItcUZ4TQ?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Parliamentary finance committee reviews 2027 health budget, hospital expansions - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-28T17:39:52+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDBiRzJUc3RUNDdHcFpKUldWUElKSlVVYk8tSVFYQ29oa0VXLVZjUjZmbjBpZ0tJM1lsaGN6WTRJMFE2X0JaNHZHTWxGcTRSSlhrT0dlUy1oVEZ5YVVqNGxwamUtYk42UWM0d1N2NUtJRjktRWRzTHpENXM3T0xDV3Y5S1FZQS12SzlDTlJORGVaNTZKUmZzazEwOEdoMTVlamVxMXk0UHRpcjg?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "WHO",
-   "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-11-27T16:32:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
+   "tag": "Guidelines",
+   "title": "What Brazilian Cardiology Guidelines Reveal",
+   "source": "Medscape",
+   "date": "2026-12-02T07:18:43+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2VuM0xnc3BSbEpySVF3eEU4Y0Z6WUVfeklzdFdQaHB4SHdZVVBhcmxVSVFyMHdNNW0yN2VjMGpXVzVxcGNXMV82SzNwdFhxUXpwVjQ4SldPd25CWmVJU2dkbTJ3dDVFSUo2ZU02akpjdm9Ybl9RT0lMOHd2RUJHT1JUZ1M2djJxV3RCTy1SSWNuU2RzSXc?oc=5",
    "summary": ""
   },
   {
    "tag": "Middle East",
-   "title": "Gulf Medical University celebrates 28 years: Born in Thumbay, built at GMU",
-   "source": "Khaleej Times",
-   "date": "2026-11-12T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWkpua0F4NnlYbldTOW9YREFjM2NGejQ5dkRIU1ZydmFtbV80bGtzd25NdXhvYk1ocGE5dGJLZG9mZjFqakpkenllOFRRS0JUc091aGh2ajJjZEZETjRscmpsSDhFcVM0RmlGc1BkRDJQTTZiYXJBLUJXcDFMS3RISzZ0cWRqSzZ0YzhmU0VPaC1adVVIMjBkSzFKR0MweU43Q1BwTVFJQWk0M1BQUndtU2FR?oc=5",
+   "title": "Keeping health facilities safe in a changing climate: Egypt and Tunisia learn from each other",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-11-29T13:43:46+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUgxQjQ1VmFwYWl6UHFBTWdqUlFBV0NhY0Rmd254Y0gxZVVncUxnM1FNLUp3QkRsNzI4c2gzMDFqNHFrb1R0WnRFRmhFN2NkOUxhUzVFTjdWQjl6cl9RV2N5RlhSLXZ4N2pmdVY2TzI2V2ZmSkhvdVR0RDJPandVb09UUVc2TmZPZk9zT2lYTFVMMVE1bkwzdDJsbTdMZFFwcDNmZnNvLWZ2dnVUYVh2Mk4wdGVQcGt1OENxVVhJbDFrd25nZThMRW5ZSzZPVnJ6WFhF?oc=5",
    "summary": ""
   },
   {
-   "tag": "Guidelines",
-   "title": "Asia-Pacific Panel Releases First Guideline on Weekly Pediatric Growth Hormone",
-   "source": "Bioengineer.org",
-   "date": "2026-12-02T12:45:59+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmllTHBwWVVOVXRLZU1SSDhySjVyY2RUTmVQMjlxeU5wT3ZHTVJTYnBsQVhBNVoyZHFlY0dlZ1cxN0tNaGRBc0I4U2l0MnBlYnlhWnFzeERQd05yNWRGaDlTeUl1cDlTZnpza0dDSW5GZTl5WTczN1Z1SFplZXZNdXB0aW1TeTQ4QVVHRk9IOHVUaDJGaW5Ucm44bUZvUW5YR2kwalR3?oc=5",
+   "tag": "Jordan",
+   "title": "Princess Rajwa to Open Youth Health Forum Sunday at Dead Sea - The Jordan News Agency",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-21T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWY5VGdHd2htVmZYTm5KV1czNHNjeGZXc0xwTlRZVmlDSmtxVjJrR1cyRXdWeGxWc1RUN2llcEg3T1lYMGUwNEt5ZTVzQXk1ZnJJYzBsVXc5YWtFVFRrdzBLTzBKaTlfSGkzVGxwZnNpVUlMb1VlaW1UX0tFWnZJNVN0Nl9GdUZGYWwyZXBBQ1k1ckk?oc=5",
    "summary": ""
   },
   {
@@ -162,27 +170,27 @@
    "summary": "In neonatal whole-blood samples, hemolysis is associated with elevated potassium concentrations and occurs most frequently in capillary samples. Medscape Medical News"
   },
   {
-   "tag": "Jordan",
-   "title": "Princess Rajwa to Open Youth Health Forum Sunday at Dead Sea - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-21T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWY5VGdHd2htVmZYTm5KV1czNHNjeGZXc0xwTlRZVmlDSmtxVjJrR1cyRXdWeGxWc1RUN2llcEg3T1lYMGUwNEt5ZTVzQXk1ZnJJYzBsVXc5YWtFVFRrdzBLTzBKaTlfSGkzVGxwZnNpVUlMb1VlaW1UX0tFWnZJNVN0Nl9GdUZGYWwyZXBBQ1k1ckk?oc=5",
+   "tag": "Guidelines",
+   "title": "Deprescribing criteria required in European chronic disease guidelines, review suggests",
+   "source": "Hospital Pharmacy Europe",
+   "date": "2026-12-01T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNzB6SzZxV0xDdUs0VVlsN19MZnBTbWxwMmZrV2hPQ1pNWlFjMVZqYW80aTJocTlJTWstck40MTVEbC1nRHhCRkxWV3dnakxaZXhlRFlVTWo0aHhYbTdXYUM4dW9zYlhPbGs5d0w5bWZwd05hU1RydTBKOTdwWDBoRTZxdHNlLUU3X0c4RV85RTNyVzZSWnJSOWxCbjlCNEJkc2FwSmhXN3VKY01pczVZTFZQUnBVeWE4WlpFNGs4dkl0MmRmVXpqeHZ0YWp4ZTVoakpMZ0Z6SWhRV0tQUnFNVzhTd1ZyYlRXLTk2NzRpUS1VcUhjdHI4?oc=5",
    "summary": ""
   },
   {
    "tag": "Middle East",
-   "title": "KSrelief, the Ministry of Health, and UNOPS Mark the Official Handover of a Project Enhancing Paediatric Healthcare in Syria",
-   "source": "ReliefWeb",
-   "date": "2026-11-10T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDZkMUJUT3lVRmhqNVBXV0JkaFlaNXc1WXFCWWU3T1NmcS1hQUg3aHZCUmRtQ2gwU2Z3OTY5eFYyZHo3SUs2LS1iME1YdWNuODZnM3FnbklWUFVtZkdUU2dpVW0yRG9vT0FNWWJHeGplNU4zaXB2R2Y1aGphdFhBVTRzVEVNdkFPMmZ0WDVCY01jSy1Ra0Q1MFY1QWtlc21iVEZKX3pwcHZMNHk2a3BlU3Y1TDY2NjZQQ2xKUnFNcjFtRXRTeGJvZ2JidGlRdXJmVmR4c1RhdTRwMTV6N2k1bWhiaXpPczFH?oc=5",
+   "title": "Syria seeks to expand wastewater surveillance to detect infectious diseases",
+   "source": "سانا",
+   "date": "2026-11-27T18:48:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBOZXlUQThpWFpWa1NqTEFuX0tnZnhpWnBwYkZxNEVPcVhLVTVKN3JFZmVYbExkbldkcjhLNHhEejRRQ2RoTFoyX1Jn?oc=5",
    "summary": ""
   },
   {
-   "tag": "Guidelines",
-   "title": "What Brazilian Cardiology Guidelines Reveal",
-   "source": "Medscape",
-   "date": "2026-12-02T07:18:43+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2VuM0xnc3BSbEpySVF3eEU4Y0Z6WUVfeklzdFdQaHB4SHdZVVBhcmxVSVFyMHdNNW0yN2VjMGpXVzVxcGNXMV82SzNwdFhxUXpwVjQ4SldPd25CWmVJU2dkbTJ3dDVFSUo2ZU02akpjdm9Ybl9RT0lMOHd2RUJHT1JUZ1M2djJxV3RCTy1SSWNuU2RzSXc?oc=5",
+   "tag": "Jordan",
+   "title": "Jordan Announces Health Centres for 2027 Hajj Medical Certificates",
+   "source": "Jordan News",
+   "date": "2026-11-19T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakc5Z1MxV3VYektQaHgyTDV6QjRUZnprTVh4cFBOb240ZERQcWE2Ml8tUXFFTzVMOGpPMWtTdjk5cnA2bGZuNlVwMHBra0RqUFJtaFlURE14b215Rk9icFJOeUdUOHo0TUtCdWVvMUNRVnZJZ1Z5eHR6cDVBdWRIV01CS3BIZjY3VDA0SDZCZXk4MDc1dFNZcXp3dC1XQjVjeG9wYVRxX0xxRkN1QnZWSnpQUndZdw?oc=5",
    "summary": ""
   },
   {
@@ -194,36 +202,20 @@
    "summary": "An antidepressant eases the unexplained chest pain that lingers in some patients with achalasia even after treatment, a clinical trial finds. Medscape Medical News"
   },
   {
-   "tag": "Jordan",
-   "title": "Jordan Announces Health Centres for 2027 Hajj Medical Certificates",
-   "source": "Jordan News",
-   "date": "2026-11-19T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakc5Z1MxV3VYektQaHgyTDV6QjRUZnprTVh4cFBOb240ZERQcWE2Ml8tUXFFTzVMOGpPMWtTdjk5cnA2bGZuNlVwMHBra0RqUFJtaFlURE14b215Rk9icFJOeUdUOHo0TUtCdWVvMUNRVnZJZ1Z5eHR6cDVBdWRIV01CS3BIZjY3VDA0SDZCZXk4MDc1dFNZcXp3dC1XQjVjeG9wYVRxX0xxRkN1QnZWSnpQUndZdw?oc=5",
+   "tag": "Guidelines",
+   "title": "New Expert Panel Calls for Re-Evaluation of Vitamin D Guidelines, Citing Gaps in Scientific Evidence | Newswise",
+   "source": "Newswise",
+   "date": "2026-11-30T23:05:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeVJRRUp4bFVhMVJXYmZncFNFdkhSTmxlZTFRaUxiWnJkcmt0bzJvemJmTDFXbnY3aVlRMm5IQnNobDgwMWxNZWU1NW5zS1JCVm8tM2NoMHg5QkdTajQ4dFRTVmFZQ3RVeEcxbGdhVHc3d1o3UHY3dDFkR0ZMbVN6Y2pjTVRsZW5MS0VHN3NWVmFPa0ZMN19zZ2RNLUZRUVYzS0xKdXdGRjNpaU5jTEFOTlZ2dkFjQTZ4VmFHZS01VGRkRHRLZm4xVUNwdGxUQdIBzgFBVV95cUxOeVJRRUp4bFVhMVJXYmZncFNFdkhSTmxlZTFRaUxiWnJkcmt0bzJvemJmTDFXbnY3aVlRMm5IQnNobDgwMWxNZWU1NW5zS1JCVm8tM2NoMHg5QkdTajQ4dFRTVmFZQ3RVeEcxbGdhVHc3d1o3UHY3dDFkR0ZMbVN6Y2pjTVRsZW5MS0VHN3NWVmFPa0ZMN19zZ2RNLUZRUVYzS0xKdXdGRjNpaU5jTEFOTlZ2dkFjQTZ4VmFHZS01VGRkRHRLZm4xVUNwdGxUQQ?oc=5",
    "summary": ""
   },
   {
    "tag": "Middle East",
-   "title": "Bahrain Evaluates Value-Based Drug Pricing Amid Surging Chronic Disease Care Costs",
-   "source": "Bioengineer.org",
-   "date": "2026-11-10T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDhQZFF1ZXl2SkhtX29BZWxFdG0wUUgwYjRrWmlJM3RXYlkxZ0xrcll3TjVBWFEwUTZVeFphM1Zrd0FjZGpHTlB4T3p6TFM0d0xKZ0FudUxtTkRLTmtSM3h0V3N6cmxOUWhJN05fQWpmdmtyaGZfVGxKS3hadFBnUzA1WkhEQ3ZXTXVKaURjUExJOEdmSWVHWWxaeG9kcVhWbHV3andRZ0dkcmM?oc=5",
+   "title": "Countries endorse the multi-communicable disease elimination approach towards a disease-free Eastern Mediterranean Region",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-11-19T14:46:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcmpEQ3NnQmxpbG1TbTJ3dWEwU2hlZkZUek11SV9jazRhQ3VRczg3TW92TkV4Q1owajNMd0QxUnVPZ0M3SkQzcHNKWlU1bDFialNid2g3eVVzNmVCalhiekFFdWNueDludXd4cDRvSVpBTVJocEhoV3VrbURvTFlLa1ZsUm01NTlVekc1M2VLV3R5cGUwWnVIZVp1OHptQVpsblh0UlhrMWU3dFNRV25ORG5OSHVjbGJMWTliS2d4bWs0aU14OUgwNW1GYVZPUWhmTms5Y2o0N0Y3SDRzckFwU0lOT1FaS1JQS1dZWnlrcXNVOHJh?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "New HIV guidelines prioritize patient choice in prevention",
-   "source": "Chain Drug Review",
-   "date": "2026-12-01T20:58:17+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmhCTFVVNkQtV1dtRHh6YkI3ZjZHR0tRZl9sN3BsXzdLd2FfNU15dHd4OWExY3NDejltbWpnRmdOdjdIRjR3U3JKTUlwOElmcENfNWZrSTVja3N2bGd6a0JQUEVITHdoazdNRUEyTWMxTV9JdHBIdDhENmQtZkVwb09DQl9lRmNqT3NMek1wa20?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Does DMARD Use After Lung Cancer in RA Affect Survival?",
-   "source": "Medscape",
-   "date": "2026-12-03T07:40:05-05:00",
-   "link": "https://www.medscape.com/viewarticle/does-disease-modifying-antirheumatic-drug-use-after-lung-2026a1001aoc?src=rss",
-   "summary": "Among veterans with RA and newly diagnosed lung cancer, disease-modifying antirheumatic drug use after a lung cancer diagnosis is not linked to increased all-cause or lung cancer-specific mortality. Medscape Medical News"
   },
   {
    "tag": "Jordan",
