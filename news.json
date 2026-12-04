@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T16:22:04+00:00",
+ "updated": "2026-12-04T18:15:47+00:00",
  "items": [
+  {
+   "tag": "Drug safety",
+   "title": "FDA Recalls and Warnings: Seizure Drug Found in Vitamin D, Potentially Deadly Weight-Loss Supplement, Plus More",
+   "source": "MedShadow Foundation",
+   "date": "2026-12-04T15:28:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNekF1elhvVVZGcGl0WElIbnd0czR4NXNZMW9qYkt0S2JmVUF0WXc5OTRsTFZncHBDbjJTZ3hZSUlhN1hmQ2cyTE0zajc1RExpWnJ2RTlCQzBQYmVmYzFvejRmZ0RlTW9XQXpqWXdwZGJ3QlctZmRHTkhBNzdnVXdyc0RoZzJfbW5pbzV3ak9lZWc5SWFhNXdMcXo2T2lCUDdIUXBRNGFyWWlVN3dxSDFR?oc=5",
+   "summary": ""
+  },
   {
    "tag": "Family medicine",
    "title": "Natural Estrogen COCs: VTE Risk Similar to Common Pills?",
@@ -10,11 +18,11 @@
    "summary": "Use of natural estrogen oral contraceptives is linked to a higher risk for venous thromboembolism vs nonuse, but this risk did not differ significantly from that of other commonly prescribed options. Medscape Medical News"
   },
   {
-   "tag": "Drug safety",
-   "title": "FDA Adds Eye-Disorder Risk to GLP-1 Drug Labels",
-   "source": "Wisevoter",
-   "date": "2026-12-04T09:50:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdjUyS3JTcjRGNHJhTkgzTVdXbDNqcGVzc3B5Y0cwSklsTEk4VnR0UFhiYjdDRDRvYVlXY1ZJc0dQMnhVeVZ6X3lkSTJ1MVp5WWo5THJPRWctd0V0TXcwNkxkWmRkM1dSdjJtdWxST3l6QTM0eFVBNXFoUXV3Vk5jeUc3Y2U?oc=5",
+   "tag": "Guidelines",
+   "title": "Department of Veterans Affairs and Department of Defense Release Clinical Guideline for Menopause Management",
+   "source": "The Cardiology Advisor",
+   "date": "2026-12-04T05:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEdBbjR5WWtSNFpxZzNHVm5ZT0dwZC1xbHRUSE5oVUNHYTgyVFJzMUxKazJRYUQxZVI1OTdzUFVVVHNzT3VJQy1fbHA5SWhuMFk5Qi1kT1F6Q3lEM0IzUkVSS0xRQWpwcVdvbmp2ajlITHJzMExOV0pGMmFHTHNYUE01MkZLdEduRWJKUw?oc=5",
    "summary": ""
   },
   {
@@ -34,19 +42,19 @@
    "summary": ""
   },
   {
-   "tag": "Guidelines",
-   "title": "Oncology PulsePoint: 2026 ASH ITP Guideline Updates Emphasize Earlier Therapy and Individualized Care",
-   "source": "Pharmacy Times",
-   "date": "2026-11-30T22:43:48+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREhwamJ4QVFFTWFBVnY5dzlLT3RWNDV1ekVYOFp3MXVaRTJDejNwSmFxblhRTnlOdFNMRWFqRFR5NVpxQkR3eDZPTkJOQmhBdXd6eWwzSmtuWFNqUFVWT1ZUNzlXZjBSY2JBN1RMNGlHYkZLMVZVWkpuSHhWcFJ0Vk9MV3hqTDNfeC1ZQlFLLUU1R3poOGUyOFZoXzVOSnAwaGtyWVFBQklMNVdGMldqTEJPaTRTSklqeVV5QW1BaVlFRnRRTzdQMGd4eEVnWnow?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "WHO",
    "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
    "source": "World Health Organization (WHO)",
    "date": "2026-11-27T16:32:18+00:00",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Drug safety",
+   "title": "FDA Adds Eye-Disorder Risk to GLP-1 Drug Labels",
+   "source": "Wisevoter",
+   "date": "2026-12-04T09:50:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdjUyS3JTcjRGNHJhTkgzTVdXbDNqcGVzc3B5Y0cwSklsTEk4VnR0UFhiYjdDRDRvYVlXY1ZJc0dQMnhVeVZ6X3lkSTJ1MVp5WWo5THJPRWctd0V0TXcwNkxkWmRkM1dSdjJtdWxST3l6QTM0eFVBNXFoUXV3Vk5jeUc3Y2U?oc=5",
    "summary": ""
   },
   {
@@ -58,11 +66,83 @@
    "summary": "Cambridge researchers say more validation is needed before the tool, tested on 3999 asymptomatic trial participants, can be used routinely. Press Association"
   },
   {
+   "tag": "Guidelines",
+   "title": "German Clinical Guideline Details Tailored Treatments for Immune-Mediated Neuropathies",
+   "source": "Bioengineer.org",
+   "date": "2026-12-04T01:17:47+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbmYyN2Z3M2VGXzBKZDR2c3hDaTVGN2tTckZiempMSVpFSG43ZWZpelZ2OUU3b2hjWDg4SURNMVVDYk95UlE2cUtibzEyU2ViZG9HZnc2QnYwZHc4QTE0VXZrNE81d2VWT3FsakN2blRQUWJkakQ2MlJRNnVqWnpmMGpLSjBBWVdNM1l6cTB0aDNEM0RKXzNRSzE2SDBfam5XaUxSd2g0SUs3b1BqMF85Ug?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Middle East",
+   "title": "Health Ministry: Five Children and Woman Injured in Taiz",
+   "source": "وكالة سبأ",
+   "date": "2026-12-01T19:11:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jMnRROUZrUGlweFRIT0NHdWdkUnR2VlRYODNURnkzRENIOXZxRkNhRkpadkxxSmFRa19KUXpGVWx2TWZJX3IxbEYxbFFFQUk?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Jordan",
+   "title": "Health Access and Utilization Survey (HAUS) 2026 among \"Syrian refugees living in host communities\" - Jordan (October 2026)",
+   "source": "ReliefWeb",
+   "date": "2026-12-02T12:03:09+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdndycEhYbUFTRFdNVFBrbkRDRmpYZ0dvUFlBbi1aclZZalF0ei1vN3BjNi04cG1CZE16S0NQbTdzNVRZNnlkZjg5ZUxpRVRZT3JFSnloNVBRR1ZnTm84MHNqWWw5YWNoa19QeGhWLVVGQVBzSThqa1BCNGlRNDhFdUJDU1daWEJmYVduM2RoSzBlYkNZMTJSZE1vYTFxN3ZGd1FReWNVSWNjNTNlNjd3ZXZ3Z2pTcFZHNXJLTjdrVVRyV1pNeENNWFpYN09IUWZVcTFza1ExdkdPVnhCOXFibHNR?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Drug safety",
-   "title": "FDA Recalls and Warnings: Ibuprofen and Blood Pressure Drug May Contain Metal; Sterility Issues With Compounded GLP-1s",
-   "source": "MedShadow Foundation",
-   "date": "2026-11-25T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXN2VHNpX0Q4ZmNGT2RNb0UtSWowd2pFck1icUZuMUFQVl94c010TmFlR3UxZ1ppdDRtemhaaVd4emFuNEVFRU9SaGlKSk9SYlB6aVFXLTB2dWJXakRiU2VzQ1BGQ0FnOXlYNlA1THpTN3FlMjQwb1pnM1JrTkwwT2RGU3ZINjByd1h5YW1yZGVkdE5Cdi1CWWFER1FYQkZwRzRyWjN6azNOaU1BQ3NXNmYyaU05RGtZdVRwaFpwbHdPb00?oc=5",
+   "title": "FDA Advisory No.2026-1799 || Public Health Warning Against the Purchase and Use of the Unregistered Drug Product “Lanthome Enlarge Oil Increase Thickening & Lasting 10 mL 0.34 fl. oz.” -…",
+   "source": "https://www.fda.gov.ph/",
+   "date": "2026-12-03T03:49:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQbThfZ2wtcm95d2MyN1M3ZHRjVW51U1loMm56aDVycGNrTVQtMjlFM2NKY29UcXREOGFXcVk3cFQxZndmT09lb3FpalM2Y0laTVVwblF5Z0p5bDc5VFZlZ3BhWEFvQ054YUdwaU5ZWVFCREk5NmhMS3luTE1aNWxYMFZneUxJMU9pTk1BamNsTGtuWmNIUEdzV25wdEhMR1BUZEZqam9GOFN0VExLRHdYOEx5alNGaWdFUFcxNnp0RWN1OHpESjBJcFhfWkNlRHF6WHp5Z2dhSGY5SkZscDNZZllGNTJuZ2VTZUpGNjFPNmNlTjZ2N2tlSjg0OEwzRzgwZ2JFVHVkRDRXVjFFZndma1dYazdNNm8tRE1mODVDdXM5LU96Vmc?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Skin Tests Show Limited Use in Cephalosporin Allergy Workups",
+   "source": "Medscape",
+   "date": "2026-12-04T08:25:02-05:00",
+   "link": "https://www.medscape.com/viewarticle/skin-tests-show-limited-use-cephalosporin-allergy-workups-2026a1001awi?src=rss",
+   "summary": "Intradermal testing before cephalosporin challenges does not significantly change pass rates, and most patients with suspected oral cephalosporin allergy tolerate the drug, a study finds. Medscape Medical News"
+  },
+  {
+   "tag": "Guidelines",
+   "title": "Leading allergist groups release updated guidelines for treating chronic hives",
+   "source": "News-Medical",
+   "date": "2026-12-03T20:11:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWM0TjJPbHNBQzRuNnBleTJ6Ujltd3kyazdQc1F5ekdJU1Rmcy1SRG1rZFBhRzJBaWktc0lRdTg1bnpOVDZqRGFEeDhBZmdfWFFHUG8zX2NoNFdnVkQwcm9QN09MMG9sSXZ6Q1oxLVdwNUNJUVMtRGMxRFBfZnZTUUdWaTE5Nkw2UjNtaXlsaVBHOGtyRERENk5zNW5iVUNGLU5MRk8tZ2lzR1Nid0NQOVkxR05oMkctLUZJdXpjMkNVcDh1?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Middle East",
+   "title": "What Are The New Health Rules Set By Kuwait For Hajj Pilgrimage 2027?",
+   "source": "Curly Tales",
+   "date": "2026-12-01T10:10:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU3FNWmtxNWxHWnhuaUFWZk9ReWNaa0ljNEdrVUpBSFAxaUFPbG5ZTUR2Q1NURk4yQU55VlUxMlZCZm9NMzc5U0FqZnZCVGpoZkxYVldpZzZWU2dWSjdBWmU1MmF6MUdLd0xSYVE2YlNqZTN6RlFCSXloOXRBWmdGc3NUTnh1UGtVMGlTQ2xySkh5Y1A4dnREaWNCcDluRlNETElIdVl3MzR2UmQ20gGyAUFVX3lxTE1LaGRjaUd6NFhxanhTbUhkOVNMS0E5RXRMOTlXNV83eWxiV2tJM1EtZVNKWEZ1bTNfZXF6ekk2cVhLSGthV2dhTWVDQVNna3d5ZlU2R2xYSnlTNXkxRUVpZUgtZXRfcUZTT0s5eG50b2VRVjR1VXdaMWlCUXF0V2dKVE03emJ1RnpPT3dHNEQtMms0Q3M2bWVJRndYdmNVMG5hTzBLVzl2bDREOExHemJSN3c?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Jordan",
+   "title": "Monthly Medication Pickup Service Extended to Al-Bashir, Prince Hamzah Hospitals - The Jordan News Agency",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-30T07:32:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYlRWMHVIcUxTSzVhX0xWekMtdUMwbWNWdlJHcjU5dG5Zdy1CbUc3c2MwWThEaGMxRGd6Y052NUJYT0JuYmNiazhkTm9uTWdUOXVrR19WZUQ2bDdXVjY4dnRPemVEcVFiSnpoYWZEUHhQY0RycFR2MGxYMVpDbVdoWVlHcXB3dDdJNlU1N1dVbWdfd3Y3WjljM0N4aWREdndqRXRVZU5yX3U3ZVZq?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "New ED Triage Score Identifies Sepsis Risk Without Lab Tests",
+   "source": "Medscape",
+   "date": "2026-12-04T08:19:58-05:00",
+   "link": "https://www.medscape.com/viewarticle/new-triage-score-identifies-emergency-department-patients-2026a1001awl?src=rss",
+   "summary": "A nine-variable score based on routine triage data flags sepsis risk across three health systems, outperforming commonly used bedside scores in external validation, a study finds Medscape Medical News"
+  },
+  {
+   "tag": "Guidelines",
+   "title": "Asia-Pacific Panel Releases First Guideline on Weekly Pediatric Growth Hormone",
+   "source": "Bioengineer.org",
+   "date": "2026-12-02T12:45:59+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmllTHBwWVVOVXRLZU1SSDhySjVyY2RUTmVQMjlxeU5wT3ZHTVJTYnBsQVhBNVoyZHFlY0dlZ1cxN0tNaGRBc0I4U2l0MnBlYnlhWnFzeERQd05yNWRGaDlTeUl1cDlTZnpza0dDSW5GZTl5WTczN1Z1SFplZXZNdXB0aW1TeTQ4QVVHRk9IOHVUaDJGaW5Ucm44bUZvUW5YR2kwalR3?oc=5",
    "summary": ""
   },
   {
@@ -75,34 +155,26 @@
   },
   {
    "tag": "Jordan",
-   "title": "Health Access and Utilization Survey (HAUS) 2026 among \"Syrian refugees living in host communities\" - Jordan (October 2026)",
-   "source": "ReliefWeb",
-   "date": "2026-12-02T12:03:09+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdndycEhYbUFTRFdNVFBrbkRDRmpYZ0dvUFlBbi1aclZZalF0ei1vN3BjNi04cG1CZE16S0NQbTdzNVRZNnlkZjg5ZUxpRVRZT3JFSnloNVBRR1ZnTm84MHNqWWw5YWNoa19QeGhWLVVGQVBzSThqa1BCNGlRNDhFdUJDU1daWEJmYVduM2RoSzBlYkNZMTJSZE1vYTFxN3ZGd1FReWNVSWNjNTNlNjd3ZXZ3Z2pTcFZHNXJLTjdrVVRyV1pNeENNWFpYN09IUWZVcTFza1ExdkdPVnhCOXFibHNR?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "What you need to know about the new prostate cancer screening guidelines",
-   "source": "KERA News Breakthroughs",
-   "date": "2026-11-30T11:01:12+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObHo5N2JDYlNtSFhJYjNOT2I0a3lRdU1WWG5KNi1jNmUzU3RUbEg1WmhHRnJYTnlFQnRYeTFDRkRWQloxNElPNzB0TXdnS0gyUUs2bjZQWkFqQTdCcTlaNnhwMFNRNkpaNWJRamsybjVONzZoLVlDeXZpNVJDVWNsSXpBeXVZRGxUWmplTkFuWTBVdjlLX2tKalo0dUxFLTZYVU5hRVg5ck8wYzJBa1hFZnk5VTNDM0tvMndxMVhiYzJfZ3lTLU1HM1FRdjdUZw?oc=5",
+   "title": "Drug Regulator Warns Against Routine Use of Combination Injections for Colds, Flu - The Jordan News Agency",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-21T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWjZYRTNTTmE3Mkw3bm1wSHlrN2FDMjItMDFYaDd3LXAzeWJmbjY3VGdqY0FlLUZwcmp2NTBlSndZOGZmN0Y5UjFwUk9BM1FlV2todDVjem5PTlA2QkozQVN3YkhMMDM4TEVqcmd1a1NFYTY4eUl6ejdqNzdUREYzZHFBX09fYVdfc1pFY09XWWJ3b1RrV0c2c0d3MndtekE4UXpkN1JJZ3pjZVhWTlE?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Skin Tests Show Limited Use in Cephalosporin Allergy Workups",
+   "title": "New Treatment for Gorlin Syndrome Appears Headed to the FDA",
    "source": "Medscape",
-   "date": "2026-12-04T08:25:02-05:00",
-   "link": "https://www.medscape.com/viewarticle/skin-tests-show-limited-use-cephalosporin-allergy-workups-2026a1001awi?src=rss",
-   "summary": "Intradermal testing before cephalosporin challenges does not significantly change pass rates, and most patients with suspected oral cephalosporin allergy tolerate the drug, a study finds. Medscape Medical News"
+   "date": "2026-12-04T08:06:05-05:00",
+   "link": "https://www.medscape.com/viewarticle/new-treatment-gorlin-syndrome-appears-headed-fda-2026a1001aux?src=rss",
+   "summary": "A new phase 3 clinical trial shows solid efficacy and safety results for topical patidegib gel 2%, an investigational drug developed to prevent basal cell carcinomas in people with Gorlin syndrome. Medscape Medical News"
   },
   {
-   "tag": "Drug safety",
-   "title": "The GLP-1 blind spot: Why the FDA’s new eye stroke warning matters",
-   "source": "The Hill",
-   "date": "2026-11-19T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZS04xakRJOWhUTDJ0bjJDZGMtRmNVeXhOcGJjYUNCS25xSEE2NTdEcTBKZU9TTmg5VjEzZnJ5d3NpQlItTWlKTlg2a3B6ejVtbmpsR0FsUVlGRzlPck9QRzctY2lXWkdUcWZIUk9VallHa3lGa3Zsb0RpZzd1d9IBgwFBVV95cUxPNVVtSTgxbEc0aXo2LVVxcjZ2YkZPX1YtdmhrbU0taTNyWW1MdlBpcW1kT19aWW5GaDFKYnpiRmx1T2RIc3dHaW9JaFVabm5QZktxdExwNU9zaE1rZk9nQTQwb3V4T0VBVU9UMDZNc1FyMVhvcUp5cTFDV2t0MXItcUZ4TQ?oc=5",
+   "tag": "Guidelines",
+   "title": "6 National Academies primary care recommendations health system leaders should know",
+   "source": "Chief Healthcare Executive",
+   "date": "2026-11-30T05:40:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcy1md19jLXFYc05qWGNwZU55cW1UYXpSeWEwVVpNTlhkQzNBNjhOZldxQXZQdVRmVnVSV0M2UVlDV1EtSWE1UGVhYzlkUVoxRUQ3dWtHS1lidjkwd183dVhUWGdLSWVzU1VEdUVib1h2NURPUkp3NHFJdVNQaVZ1Q1k5d09EMnZkNTd4UDdBVWVocl92V01HdXBVQ0NLdFlCeG11Y21ZamRGS2daRmtrYnZpMUhtTmJMbjF4Z3BFN3RDSFhyRW05YQ?oc=5",
    "summary": ""
   },
   {
@@ -115,82 +187,10 @@
   },
   {
    "tag": "Jordan",
-   "title": "Jordan Evacuates 39th Group of Gaza Patients for Treatment...",
+   "title": "Jordan Announces Health Centres for 2027 Hajj Medical Certificates",
    "source": "Jordan News",
-   "date": "2026-12-01T05:03:10+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa2FBUjV3a2h2Rk1hSGRGVEdiWV9RYjJDeHMyeFNpdk9xcFN5TXV1QTRSeW5KRlNNNTlscnlFR3lkVnBLU3daWGwwQXlsRUgzS3NiYjlKelY2Vm1ocFdldjZDN3hDUWNXdDZMR1FtOVJyUFJ3VllXU0dFZWlQTXdWWC1SYndfdEVaM0ptOURqTm5TYmtnM1pFWTUxeVBGVFNTbmJ4Z3J2d0xobE0?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "6 National Academies primary care recommendations health system leaders should know",
-   "source": "Chief Healthcare Executive",
-   "date": "2026-11-30T05:40:08+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcy1md19jLXFYc05qWGNwZU55cW1UYXpSeWEwVVpNTlhkQzNBNjhOZldxQXZQdVRmVnVSV0M2UVlDV1EtSWE1UGVhYzlkUVoxRUQ3dWtHS1lidjkwd183dVhUWGdLSWVzU1VEdUVib1h2NURPUkp3NHFJdVNQaVZ1Q1k5d09EMnZkNTd4UDdBVWVocl92V01HdXBVQ0NLdFlCeG11Y21ZamRGS2daRmtrYnZpMUhtTmJMbjF4Z3BFN3RDSFhyRW05YQ?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "New ED Triage Score Identifies Sepsis Risk Without Lab Tests",
-   "source": "Medscape",
-   "date": "2026-12-04T08:19:58-05:00",
-   "link": "https://www.medscape.com/viewarticle/new-triage-score-identifies-emergency-department-patients-2026a1001awl?src=rss",
-   "summary": "A nine-variable score based on routine triage data flags sepsis risk across three health systems, outperforming commonly used bedside scores in external validation, a study finds Medscape Medical News"
-  },
-  {
-   "tag": "Middle East",
-   "title": "Keeping health facilities safe in a changing climate: Egypt and Tunisia learn from each other",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-11-29T13:43:46+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUgxQjQ1VmFwYWl6UHFBTWdqUlFBV0NhY0Rmd254Y0gxZVVncUxnM1FNLUp3QkRsNzI4c2gzMDFqNHFrb1R0WnRFRmhFN2NkOUxhUzVFTjdWQjl6cl9RV2N5RlhSLXZ4N2pmdVY2TzI2V2ZmSkhvdVR0RDJPandVb09UUVc2TmZPZk9zT2lYTFVMMVE1bkwzdDJsbTdMZFFwcDNmZnNvLWZ2dnVUYVh2Mk4wdGVQcGt1OENxVVhJbDFrd25nZThMRW5ZSzZPVnJ6WFhF?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Monthly Medication Pickup Service Extended to Al-Bashir, Prince Hamzah Hospitals - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-30T07:32:35+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYlRWMHVIcUxTSzVhX0xWekMtdUMwbWNWdlJHcjU5dG5Zdy1CbUc3c2MwWThEaGMxRGd6Y052NUJYT0JuYmNiazhkTm9uTWdUOXVrR19WZUQ2bDdXVjY4dnRPemVEcVFiSnpoYWZEUHhQY0RycFR2MGxYMVpDbVdoWVlHcXB3dDdJNlU1N1dVbWdfd3Y3WjljM0N4aWREdndqRXRVZU5yX3U3ZVZq?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Kenya National Cancer Treatment Guidelines 2026",
-   "source": "WHO | Regional Office for Africa",
-   "date": "2026-11-29T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc0JKNWl1ZWRoaDlyWkdZN0tSQllHdmFZWHYyQnBiRkJxQ21hWEdhOFF6Vk10OHlTblhrM3FmdmJ0Mk9OeUlWSkkzSjczckRxMFlEaWNybHVfeHZKdU80bGVfNE4xaVJRWWY3MEFfWVd6bmwzRi1STzY0SWRFOEU0QzFPejJGLVFCUEZUY3RtZFlrQi1ScmREbU5SNUZ1X01TTGc?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "New Treatment for Gorlin Syndrome Appears Headed to the FDA",
-   "source": "Medscape",
-   "date": "2026-12-04T08:06:05-05:00",
-   "link": "https://www.medscape.com/viewarticle/new-treatment-gorlin-syndrome-appears-headed-fda-2026a1001aux?src=rss",
-   "summary": "A new phase 3 clinical trial shows solid efficacy and safety results for topical patidegib gel 2%, an investigational drug developed to prevent basal cell carcinomas in people with Gorlin syndrome. Medscape Medical News"
-  },
-  {
-   "tag": "Middle East",
-   "title": "Countries endorse the multi-communicable disease elimination approach towards a disease-free Eastern Mediterranean Region",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-11-19T14:46:19+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcmpEQ3NnQmxpbG1TbTJ3dWEwU2hlZkZUek11SV9jazRhQ3VRczg3TW92TkV4Q1owajNMd0QxUnVPZ0M3SkQzcHNKWlU1bDFialNid2g3eVVzNmVCalhiekFFdWNueDludXd4cDRvSVpBTVJocEhoV3VrbURvTFlLa1ZsUm01NTlVekc1M2VLV3R5cGUwWnVIZVp1OHptQVpsblh0UlhrMWU3dFNRV25ORG5OSHVjbGJMWTliS2d4bWs0aU14OUgwNW1GYVZPUWhmTms5Y2o0N0Y3SDRzckFwU0lOT1FaS1JQS1dZWnlrcXNVOHJh?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Drug Regulator Warns Against Routine Use of Combination Injections for Colds, Flu - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-21T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWjZYRTNTTmE3Mkw3bm1wSHlrN2FDMjItMDFYaDd3LXAzeWJmbjY3VGdqY0FlLUZwcmp2NTBlSndZOGZmN0Y5UjFwUk9BM1FlV2todDVjem5PTlA2QkozQVN3YkhMMDM4TEVqcmd1a1NFYTY4eUl6ejdqNzdUREYzZHFBX09fYVdfc1pFY09XWWJ3b1RrV0c2c0d3MndtekE4UXpkN1JJZ3pjZVhWTlE?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "PSA screening is changing—and so is the risk of waiting: Physicians weigh in on new ACS guidelines",
-   "source": "MDLinx",
-   "date": "2026-11-20T19:40:28+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQkxBRnZJdlhHUlliZHBhODlzbm1YdEZQM2hoTnpVX2g2a0RwNWlCTGN4X2F3ejZ0Q1NOUklSajlMRGttckNwa2tmSGZLWGt1N1RPNzJpMFVpNXpkM3MtOWJ3NndZZUdrd1M2ZmxBNXozLTkzSlBrYTFFUUZxa3hWM2dNbmpscFhCaTdwNUJJaU5NWXlkdkZnS2lWR2NWRmpvbW80bEdHamV6a1JJQ0RBUUlMMXRnaXRvUzdSNkZoT25kZ2ZpekJvaVVNNWNiUW5MVW1WMUxSU2ZsVVEyY0RnMXZaUXVjUQ?oc=5",
+   "date": "2026-11-19T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakc5Z1MxV3VYektQaHgyTDV6QjRUZnprTVh4cFBOb240ZERQcWE2Ml8tUXFFTzVMOGpPMWtTdjk5cnA2bGZuNlVwMHBra0RqUFJtaFlURE14b215Rk9icFJOeUdUOHo0TUtCdWVvMUNRVnZJZ1Z5eHR6cDVBdWRIV01CS3BIZjY3VDA0SDZCZXk4MDc1dFNZcXp3dC1XQjVjeG9wYVRxX0xxRkN1QnZWSnpQUndZdw?oc=5",
    "summary": ""
   },
   {
@@ -202,27 +202,27 @@
    "summary": "A head-to-head randomized trial finds no difference in prevention of long-term diabetes complications in those recently diagnosed. Medscape Medical News"
   },
   {
+   "tag": "Guidelines",
+   "title": "Recommended Actions Based on Blood Lead Level | Childhood Lead Poisoning Prevention",
+   "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+   "date": "2026-11-27T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xeHdxdnI3NGZYY1J0bGZMblduaDZONHhOSVRreDUtZU56OUg5WkVKWEQyc2lfS2h6V2ZwMTBUalh2dEJDZ2Y2dXRXY3Q4eDdQVWlHVm5VazJ5RnRtc1JDNjFfYXZ1SkNYMzFJQnNyT1liNzJKazV3?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Middle East",
-   "title": "WHO and partners advance regional collaboration to strengthen public health intelligence across the Eastern Mediterranean",
+   "title": "Keeping health facilities safe in a changing climate: Egypt and Tunisia learn from each other",
    "source": "World Health Organization (WHO)",
-   "date": "2026-11-19T13:44:11+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONHhyZ3prQVJCTG5FNjVzbWI4VENMbW92Y3VpVWVkUFlyWUZsdHltY3dNRWtNZ3BDeXZCN3FBemdYNUpibGQ4U3p6aERPLXJTTVE5WFdhOURXcFlfMGpqU2V1aERhQnYybmozbWtVNlljUHdtUndjWWYzRU84OVdUS2VjRGZreDRRU0doZVRxbHFnZEtKOWJxVlpMVVRwZWEtenFlVE5pY05OUW9rZk5CcEVYaWxoM1JZb3hTOVh0TVJwT0JsZVlCM0Z6eFJDbzlQa000ZHc3WlA4WXZVY21fNnVuWmg3djlaeW9vaE9GTEQyTm9T?oc=5",
+   "date": "2026-11-29T13:43:46+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUgxQjQ1VmFwYWl6UHFBTWdqUlFBV0NhY0Rmd254Y0gxZVVncUxnM1FNLUp3QkRsNzI4c2gzMDFqNHFrb1R0WnRFRmhFN2NkOUxhUzVFTjdWQjl6cl9RV2N5RlhSLXZ4N2pmdVY2TzI2V2ZmSkhvdVR0RDJPandVb09UUVc2TmZPZk9zT2lYTFVMMVE1bkwzdDJsbTdMZFFwcDNmZnNvLWZ2dnVUYVh2Mk4wdGVQcGt1OENxVVhJbDFrd25nZThMRW5ZSzZPVnJ6WFhF?oc=5",
    "summary": ""
   },
   {
    "tag": "Jordan",
-   "title": "Jordan Announces Health Centres for 2027 Hajj Medical Certificates",
-   "source": "Jordan News",
-   "date": "2026-11-19T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakc5Z1MxV3VYektQaHgyTDV6QjRUZnprTVh4cFBOb240ZERQcWE2Ml8tUXFFTzVMOGpPMWtTdjk5cnA2bGZuNlVwMHBra0RqUFJtaFlURE14b215Rk9icFJOeUdUOHo0TUtCdWVvMUNRVnZJZ1Z5eHR6cDVBdWRIV01CS3BIZjY3VDA0SDZCZXk4MDc1dFNZcXp3dC1XQjVjeG9wYVRxX0xxRkN1QnZWSnpQUndZdw?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Are you at risk of a genetic disease? Guidelines for testing should be updated, experts say",
-   "source": "Michigan Medicine",
-   "date": "2026-11-19T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDJEMFoxMzYxNDJWaEhWZ2NNOUVNbFEyLXR5eWY3dmJhTTRubk1BUFFwLWQ2VW5MYjMycThWUlo0WHpBX0l1dzc1cm8xNy13YlFSVHNoaGZrSEhsbEg1MGxlMVZEN3Q5WEtNdzRkZ0FuOHNNMGZTY0x3Y283aFo3aE9DcjNIZV8yR2txYl9MeDR0MzMyRGNPNzd5X1VFZG5tb0FFQTdXWjJQM2VsNFNYc3EyY0VnMVh3dC1ldnd3?oc=5",
+   "title": "Jordan evacuates 12 children from Gaza for medical treatment",
+   "source": "Arab News",
+   "date": "2026-11-16T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVzdBeU9xal9QZGhpZGNId0lSMWd0bWppUjdrWWZ1enM0Wld5X3Z3ZG5FbFFfcGRQQWM3enBxdVgxbkg5UlJhOWR2N0xKU040dmxQUkJGR0x6WEp6WXgycTdITUhXS3gzUW5yTWlaTXdmZ0xyZ1o1LXNScVM4bkJoM3REZEt6TU0xNVJ6SU1zdkpKYXlhNkpFc1A2YmZhQzBMTVNfOFZGbFE?oc=5",
    "summary": ""
   }
  ]
