@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-07T15:27:48+00:00",
+ "updated": "2026-12-07T17:21:11+00:00",
  "items": [
+  {
+   "tag": "Guidelines",
+   "title": "New Guidelines Will Result in More Americans Being Diagnosed With Iron Deficiency",
+   "source": "MedPage Today",
+   "date": "2026-12-07T15:53:06+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45QUJvdlJrTnFZakh0UmE1WGM3dlZfUkg5ZjZxMVNGNjQ5QkdwT1RHbURUSjhydjZ0ZDN5UXBBQksxZ3NXTUxEV2tzRktrSEpoelQxSV9Sd3NYenR6Y1ZTc050VWxFams2eHF5WF9FMFpYVnVu?oc=5",
+   "summary": ""
+  },
   {
    "tag": "Middle East",
    "title": "WHO and UNU Global Health sign memorandum of understanding on climate-resilient health systems in the Eastern Mediterranean Region",
@@ -19,19 +27,11 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Dupilumab Shows Promise in Localized Scleroderma",
+   "title": "STI Prevention Without Stigma",
    "source": "Medscape",
-   "date": "2026-12-07T09:43:52-05:00",
-   "link": "https://www.medscape.com/viewarticle/dupilumab-promising-generalized-localized-scleroderma-phase-2026a1001b8g?src=rss",
-   "summary": "Dupilumab treatment in patients with localized scleroderma is associated with a reduction in disease severity at 6 months and may be promising, according to a phase 2 trial. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "New KDIGO Guideline: 6 Key Recommendations for Anemia in CKD",
-   "source": "Medscape",
-   "date": "2026-12-07T08:40:54+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0g4eWtwS05vVjlMczFpTE8wbC12SHVOWnNIVXdweElDbFdlNUFua3RpRzRxRlRxM19aamZfdnVYcERpd2VUeXAxV1pWWFBUQ25IbjgwYXpRNGxzWFNQWFQ0clA3UFV2RmRrM2VTeU1aSmpET0VWcC1abHhtQ0pQTksxN1VWeFNEUkE2b2ZYWjQ4dzBCa0U4V3AtbzBNYkhkZlRRdk1kenczc0U?oc=5",
-   "summary": ""
+   "date": "2026-12-07T11:05:06-05:00",
+   "link": "https://www.medscape.com/viewarticle/sti-prevention-without-stigma-2026a1001b91?src=rss",
+   "summary": "As reported STI cases rise across Europe, experts explain how clinicians can assess individual risk, tailor prevention strategies, and support informed decisions without reinforcing stigma. Medscape News Europe"
   },
   {
    "tag": "WHO",
@@ -50,6 +50,14 @@
    "summary": ""
   },
   {
+   "tag": "Guidelines",
+   "title": "New KDIGO Guideline: 6 Key Recommendations for Anemia in CKD",
+   "source": "Medscape",
+   "date": "2026-12-07T08:40:54+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0g4eWtwS05vVjlMczFpTE8wbC12SHVOWnNIVXdweElDbFdlNUFua3RpRzRxRlRxM19aamZfdnVYcERpd2VUeXAxV1pWWFBUQ25IbjgwYXpRNGxzWFNQWFQ0clA3UFV2RmRrM2VTeU1aSmpET0VWcC1abHhtQ0pQTksxN1VWeFNEUkE2b2ZYWjQ4dzBCa0U4V3AtbzBNYkhkZlRRdk1kenczc0U?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Middle East",
    "title": "WHO and partners advance regional collaboration to strengthen public health intelligence across the Eastern Mediterranean",
    "source": "World Health Organization (WHO)",
@@ -59,27 +67,19 @@
   },
   {
    "tag": "Jordan",
-   "title": "Algerian delegation examines Jordan’s drug registration and oversight systems",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-12-05T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdFBBaGpZNnZ1a1ZFby1FaVlCcW9hVzNFZ0ZGTlZNd0hqazFJTzNQcWlHampXcmlsNENDTVBwZ1p1Mk5kY0U2MXgwUHFodzhid0NoY2ZaRTBKZmRVdzlJNC14THJZOTREeWdHUDJwWmlvbndObVh1NlFmbS14eHU3ZkZ4REx2NzdLR0hlUllldHVVQTBpSkZlXzNBQjBVSldMWjhNaGtURmRDc3hfU3d3a1RLU05fWkV6QlVOTg?oc=5",
+   "title": "Health Access and Utilization Survey (HAUS) 2026 among \"Syrian refugees living in host communities\" - Jordan (October 2026)",
+   "source": "ReliefWeb",
+   "date": "2026-12-02T12:03:09+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdndycEhYbUFTRFdNVFBrbkRDRmpYZ0dvUFlBbi1aclZZalF0ei1vN3BjNi04cG1CZE16S0NQbTdzNVRZNnlkZjg5ZUxpRVRZT3JFSnloNVBRR1ZnTm84MHNqWWw5YWNoa19QeGhWLVVGQVBzSThqa1BCNGlRNDhFdUJDU1daWEJmYVduM2RoSzBlYkNZMTJSZE1vYTFxN3ZGd1FReWNVSWNjNTNlNjd3ZXZ3Z2pTcFZHNXJLTjdrVVRyV1pNeENNWFpYN09IUWZVcTFza1ExdkdPVnhCOXFibHNR?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Most Miss Timely Repeat Colonoscopy After Poor Bowel Prep",
+   "title": "L-Arginine May Ease Pain in Young Sickle Cell Patients",
    "source": "Medscape",
-   "date": "2026-12-07T08:32:53-05:00",
-   "link": "https://www.medscape.com/viewarticle/most-miss-timely-repeat-colonoscopy-after-poor-bowel-2026a1001b65?src=rss",
-   "summary": "Most patients advised to repeat colonoscopy within a year after poor bowel preparation do not receive one on time, registry data show. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Hong Kong’s new clinical guidelines need patients at the table",
-   "source": "South China Morning Post",
-   "date": "2026-12-07T03:30:06+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOV9FR2dmVlRZMkVhZUdYSi1mZTRydXZFaDdBRm5tamsxUkNZTkVHTWtiVDR4ZEgxdUc3NGx4OWFkLTRxQ2FPNWN5YkNRXy1pcDVYSktUVU5NaFBnRnNaNzVMWVo5NENvX3VuVWcwZm1pRGJlOUVLOUVzUnMzamgyamk2SDEza0lkUW5sQlFUSGVNSkVaWk0xV05EblB5ZGhzYWJCUTNLczJLUEHSAasBQVVfeXFMTnJtd0NvUFBMb25UWWtUdkVyZ0t3NEtBS2lSa3pQLUZsXzlHLVJfakR1Zzh4WmZ6dnBzQlBmSUJ1OFFKV281M0ZubXg5MjBLaUdPMGdkSFJrX1Y0OWZ3NmVTcHIzemhiLW1qdy1oNE54YkR1QTVQOE1JUmMxWHJRR0ZyclRleTFmWHZpQjl0OTItRjhoc2t5Ul9Tak1GYmtfRndiMmFoMGNtUzRv?oc=5",
-   "summary": ""
+   "date": "2026-12-07T11:05:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/adjunctive-l-arginine-may-ease-pain-children-and-adolescents-2026a1001b3d?src=rss",
+   "summary": "Adjunctive L-arginine therapy is associated with lower pain scores and faster episode resolution in children and adolescents with sickle cell disease admitted for vaso-occlusive episodes. Medscape Medical News"
   },
   {
    "tag": "WHO",
@@ -98,6 +98,14 @@
    "summary": ""
   },
   {
+   "tag": "Guidelines",
+   "title": "Hong Kong’s new clinical guidelines need patients at the table",
+   "source": "South China Morning Post",
+   "date": "2026-12-07T03:30:06+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOV9FR2dmVlRZMkVhZUdYSi1mZTRydXZFaDdBRm5tamsxUkNZTkVHTWtiVDR4ZEgxdUc3NGx4OWFkLTRxQ2FPNWN5YkNRXy1pcDVYSktUVU5NaFBnRnNaNzVMWVo5NENvX3VuVWcwZm1pRGJlOUVLOUVzUnMzamgyamk2SDEza0lkUW5sQlFUSGVNSkVaWk0xV05EblB5ZGhzYWJCUTNLczJLUEHSAasBQVVfeXFMTnJtd0NvUFBMb25UWWtUdkVyZ0t3NEtBS2lSa3pQLUZsXzlHLVJfakR1Zzh4WmZ6dnBzQlBmSUJ1OFFKV281M0ZubXg5MjBLaUdPMGdkSFJrX1Y0OWZ3NmVTcHIzemhiLW1qdy1oNE54YkR1QTVQOE1JUmMxWHJRR0ZyclRleTFmWHZpQjl0OTItRjhoc2t5Ul9Tak1GYmtfRndiMmFoMGNtUzRv?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Middle East",
    "title": "Health minister, Egyptian ambassador discuss health cooperation",
    "source": "Kuwait Times",
@@ -107,27 +115,19 @@
   },
   {
    "tag": "Jordan",
-   "title": "JFDA issues guidelines for unhealthy school canteen food",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-12-05T06:52:45+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NaWxzeElBMm1yRllZTW1PaVBsUWpPY0hoZVJMTTExNUtGMk9mUExoMnBNZFc2M0ZDQXlKUkladmg2LVViZ0hCS2R1R01RLTRLWi1EOWx1M3NIY19wWHdJSzhBQS0?oc=5",
+   "title": "Jordan Announces Health Centres for 2027 Hajj Medical Certificates",
+   "source": "Jordan News",
+   "date": "2026-11-19T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakc5Z1MxV3VYektQaHgyTDV6QjRUZnprTVh4cFBOb240ZERQcWE2Ml8tUXFFTzVMOGpPMWtTdjk5cnA2bGZuNlVwMHBra0RqUFJtaFlURE14b215Rk9icFJOeUdUOHo0TUtCdWVvMUNRVnZJZ1Z5eHR6cDVBdWRIV01CS3BIZjY3VDA0SDZCZXk4MDc1dFNZcXp3dC1XQjVjeG9wYVRxX0xxRkN1QnZWSnpQUndZdw?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Kids' Eczema May Come With a Second Skin Problem",
+   "title": "Polygenic Risk Score May Help Predict Second Breast Cancer",
    "source": "Medscape",
-   "date": "2026-12-07T07:18:33-05:00",
-   "link": "https://www.medscape.com/viewarticle/kids-eczema-may-come-second-skin-problem-2026a1001b4g?src=rss",
-   "summary": "A nationwide study finds that children and adolescents with atopic dermatitis have markedly higher odds of allergic contact dermatitis than those without the condition. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "NCCN Adds AI Chat Tool to Free Guidelines Navigator",
-   "source": "Oncology Nursing News",
-   "date": "2026-12-05T13:04:37+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2hPb1JJT2QxMGNHc3NuU0pSQVBXQnNCS0gtVUtDQjdrXzh6Z2NyVmxZeVFTMFI0TzBWdkVUeVBZU0M4LWxGYTZ6VFhxNjFWeUNmLUg2QmNoWlVwX1UtWVdkd0R0aTNJU1NmMDJGaGg1TUhObGh2X1VRMmJXcmRqX1U5TkhCQXZDci1FWG5WQy0?oc=5",
-   "summary": ""
+   "date": "2026-12-07T10:51:06-05:00",
+   "link": "https://www.medscape.com/viewarticle/polygenic-risk-score-may-help-predict-second-breast-cancer-2026a1001b8z?src=rss",
+   "summary": "A risk score designed to predict a first breast cancer may also be useful in gauging prognosis after a breast cancer diagnosis, particularly for patients with estrogen receptor-positive disease. Medscape Medical News"
   },
   {
    "tag": "WHO",
@@ -146,6 +146,14 @@
    "summary": ""
   },
   {
+   "tag": "Guidelines",
+   "title": "NCCN Adds AI Chat Tool to Free Guidelines Navigator",
+   "source": "Oncology Nursing News",
+   "date": "2026-12-05T13:04:37+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2hPb1JJT2QxMGNHc3NuU0pSQVBXQnNCS0gtVUtDQjdrXzh6Z2NyVmxZeVFTMFI0TzBWdkVUeVBZU0M4LWxGYTZ6VFhxNjFWeUNmLUg2QmNoWlVwX1UtWVdkd0R0aTNJU1NmMDJGaGg1TUhObGh2X1VRMmJXcmRqX1U5TkhCQXZDci1FWG5WQy0?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Middle East",
    "title": "Kuwait bans perfumes, tobacco and power banks from hospital patient rooms",
    "source": "Gulf News",
@@ -155,27 +163,19 @@
   },
   {
    "tag": "Jordan",
-   "title": "Health Access and Utilization Survey (HAUS) 2026 among \"Syrian refugees living in host communities\" - Jordan (October 2026)",
-   "source": "ReliefWeb",
-   "date": "2026-12-02T12:03:09+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdndycEhYbUFTRFdNVFBrbkRDRmpYZ0dvUFlBbi1aclZZalF0ei1vN3BjNi04cG1CZE16S0NQbTdzNVRZNnlkZjg5ZUxpRVRZT3JFSnloNVBRR1ZnTm84MHNqWWw5YWNoa19QeGhWLVVGQVBzSThqa1BCNGlRNDhFdUJDU1daWEJmYVduM2RoSzBlYkNZMTJSZE1vYTFxN3ZGd1FReWNVSWNjNTNlNjd3ZXZ3Z2pTcFZHNXJLTjdrVVRyV1pNeENNWFpYN09IUWZVcTFza1ExdkdPVnhCOXFibHNR?oc=5",
+   "title": "Ministry of Health Expands Vaccine Storage Capacity to Protect Children Across Jordan",
+   "source": "UNICEF",
+   "date": "2026-11-08T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb21uX1kzdTFZbEtZWGVyTGdXM3FtYl9VQ0VvMjMyLXdIVkRQZndBbXZWbURITUpfZmFibXJockVFV3pZQVFGSmZzRFRnT19XTk5qZFlMLU9uUlB3cmR4VjJ0QXJwVlpsaDY1M2FLbTJaZTBnWUFDYVRXTkI2YTBTZERKZlFtWFlxMzdoV05IRlNCLWt1ZFN1dEhuUzNCVjBfMmQzNG42UTVEeXZqZzVqaWwzRU5pZFpUelBDT3JDaHlUQQ?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Sleepless Nights and Shortness of Breath: Are They Linked?",
+   "title": "Dupilumab Shows Promise in Localized Scleroderma",
    "source": "Medscape",
-   "date": "2026-12-07T07:15:54-05:00",
-   "link": "https://www.medscape.com/viewarticle/sleepless-nights-and-shortness-breath-are-they-linked-2026a1001b4a?src=rss",
-   "summary": "An analysis of a population-based cohort shows that participants who struggle to sleep are more likely to report breathlessness with exertion than those without sleep difficulties. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "New WHO Type 1 Diabetes Guidelines Put CGM and Intensified Insulin Therapy at the Center of Care",
-   "source": "Trend Hunter",
-   "date": "2026-12-04T20:59:24+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOW1OQWRUUG02T1MzVXA3UktqRThaRktxcUMzN0otRjR6YzBVLURweHJOOG1mY3VYRjd0a042LVVqZmptTHl6enE4UExHb25BRlNXZXZIRzMzSjNJbEpuaG9WVjBIVWMzSGZSaG1PRkwtU0k5Zm4tZ1EtNmgyeXhoTnYycjhLS24weDFDTEFWd19Tb1dGUU5xS2hMWl92bFBveU8zVmdIYw?oc=5",
-   "summary": ""
+   "date": "2026-12-07T09:43:52-05:00",
+   "link": "https://www.medscape.com/viewarticle/dupilumab-promising-generalized-localized-scleroderma-phase-2026a1001b8g?src=rss",
+   "summary": "Dupilumab treatment in patients with localized scleroderma is associated with a reduction in disease severity at 6 months and may be promising, according to a phase 2 trial. Medscape Medical News"
   },
   {
    "tag": "WHO",
@@ -183,6 +183,14 @@
    "source": "Vietnam.vn",
    "date": "2026-11-18T08:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTHJOMldhZ3ZpUkpqSW1raGIzZlZUT09nNmo0X3Y4VmJScm82OXlpV05zQUtsT3FXYmptaDhhZXBUbjhrcnBCZFY2cjNpX0l6ck9IWWxUZVdvZnJiR0cwblZvcC1Zb1VMSnlPTy1tLWFLT1BZYjdxQkJ4d1NGNXlqRWhRSFVPZENlZ3BIc3k3MG5LeTNpWVllbVJlSExsNm9ZcnZZeE52MDVuSk5QeTVCRDZ1ZzhsLUxTUTBkejctcHc?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "New WHO Type 1 Diabetes Guidelines Put CGM and Intensified Insulin Therapy at the Center of Care",
+   "source": "Trend Hunter",
+   "date": "2026-12-04T20:59:24+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOW1OQWRUUG02T1MzVXA3UktqRThaRktxcUMzN0otRjR6YzBVLURweHJOOG1mY3VYRjd0a042LVVqZmptTHl6enE4UExHb25BRlNXZXZIRzMzSjNJbEpuaG9WVjBIVWMzSGZSaG1PRkwtU0k5Zm4tZ1EtNmgyeXhoTnYycjhLS24weDFDTEFWd19Tb1dGUU5xS2hMWl92bFBveU8zVmdIYw?oc=5",
    "summary": ""
   },
   {
@@ -194,28 +202,12 @@
    "summary": ""
   },
   {
-   "tag": "Jordan",
-   "title": "Drug Regulator Warns Against Routine Use of Combination Injections for Colds, Flu - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-21T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWjZYRTNTTmE3Mkw3bm1wSHlrN2FDMjItMDFYaDd3LXAzeWJmbjY3VGdqY0FlLUZwcmp2NTBlSndZOGZmN0Y5UjFwUk9BM1FlV2todDVjem5PTlA2QkozQVN3YkhMMDM4TEVqcmd1a1NFYTY4eUl6ejdqNzdUREYzZHFBX09fYVdfc1pFY09XWWJ3b1RrV0c2c0d3MndtekE4UXpkN1JJZ3pjZVhWTlE?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "Family medicine",
-   "title": "Visceral Fat Loss on CT Scans: Bariatric Surgery vs GLP-1s",
+   "title": "Most Miss Timely Repeat Colonoscopy After Poor Bowel Prep",
    "source": "Medscape",
-   "date": "2026-12-07T07:14:22-05:00",
-   "link": "https://www.medscape.com/viewarticle/visceral-fat-loss-ct-scans-bariatric-surgery-vs-glp-1s-2026a1001b43?src=rss",
-   "summary": "Visceral fat area is 64.6 cm² lower after bariatric surgery than after semaglutide or tirzepatide, but the difference fades once weight loss is accounted for. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Can Guidelines Keep Pace With New IgA Nephropathy Therapies?",
-   "source": "HCPLive",
-   "date": "2026-12-04T00:06:03+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2hFTUJjaFpNd3lVd1V6VVBzbmQ3ZnhhNEp4RnBQemduUHg1WVFjR3VKTExKMFpFd3BJWkY1dDh6eFZ4TFE5cHluZnJDWHNOMXI3OEhKY3k0dTJaSGJSSU5qNGJLd2Fka0NBR2VsbXRONEFfOHBOVjRpcm0zRTg2Zm5NR2ZCU1puVzU0TjVKT0p1NDA?oc=5",
-   "summary": ""
+   "date": "2026-12-07T08:32:53-05:00",
+   "link": "https://www.medscape.com/viewarticle/most-miss-timely-repeat-colonoscopy-after-poor-bowel-2026a1001b65?src=rss",
+   "summary": "Most patients advised to repeat colonoscopy within a year after poor bowel preparation do not receive one on time, registry data show. Medscape Medical News"
   },
   {
    "tag": "WHO",
@@ -223,6 +215,14 @@
    "source": "World Health Organization (WHO)",
    "date": "2026-11-14T08:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdTdTbXFZVndiNUNtSjIwS1JjRWdHeFI4QXAwazhPV1hKRm5SSXhlaklhcmIxN2FtYlZFTF96dUp4TFpmamx0Nk1nUjQzaTNkeXJNbnNIeS13NkdscXBGWWVkMXJ5RjhFamlaaHJhWmRsQlZOZjh0TENIdU5IdFBtN0cxODN1ZmQ4T2FueHJ5WHBjV0RGU25ZbFpXYzNXc0U?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "Can Guidelines Keep Pace With New IgA Nephropathy Therapies?",
+   "source": "HCPLive",
+   "date": "2026-12-04T00:06:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2hFTUJjaFpNd3lVd1V6VVBzbmQ3ZnhhNEp4RnBQemduUHg1WVFjR3VKTExKMFpFd3BJWkY1dDh6eFZ4TFE5cHluZnJDWHNOMXI3OEhKY3k0dTJaSGJSSU5qNGJLd2Fka0NBR2VsbXRONEFfOHBOVjRpcm0zRTg2Zm5NR2ZCU1puVzU0TjVKT0p1NDA?oc=5",
    "summary": ""
   },
   {
@@ -234,28 +234,12 @@
    "summary": ""
   },
   {
-   "tag": "Jordan",
-   "title": "Jordan Announces Health Centres for 2027 Hajj Medical Certificates",
-   "source": "Jordan News",
-   "date": "2026-11-19T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakc5Z1MxV3VYektQaHgyTDV6QjRUZnprTVh4cFBOb240ZERQcWE2Ml8tUXFFTzVMOGpPMWtTdjk5cnA2bGZuNlVwMHBra0RqUFJtaFlURE14b215Rk9icFJOeUdUOHo0TUtCdWVvMUNRVnZJZ1Z5eHR6cDVBdWRIV01CS3BIZjY3VDA0SDZCZXk4MDc1dFNZcXp3dC1XQjVjeG9wYVRxX0xxRkN1QnZWSnpQUndZdw?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "Family medicine",
-   "title": "Early Data Support CGM in Gestational Diabetes",
+   "title": "Kids' Eczema May Come With a Second Skin Problem",
    "source": "Medscape",
-   "date": "2026-12-07T07:06:29-05:00",
-   "link": "https://www.medscape.com/viewarticle/early-data-support-cgm-gestational-diabetes-2026a1001b3x?src=rss",
-   "summary": "Not enough evidence is available to support the creation of guidelines for the use of CGM among pregnant women, an expert cautioned. Medscape News Canada"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Asia-Pacific Panel Releases First Guideline on Weekly Pediatric Growth Hormone",
-   "source": "Bioengineer.org",
-   "date": "2026-12-02T12:45:59+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmllTHBwWVVOVXRLZU1SSDhySjVyY2RUTmVQMjlxeU5wT3ZHTVJTYnBsQVhBNVoyZHFlY0dlZ1cxN0tNaGRBc0I4U2l0MnBlYnlhWnFzeERQd05yNWRGaDlTeUl1cDlTZnpza0dDSW5GZTl5WTczN1Z1SFplZXZNdXB0aW1TeTQ4QVVHRk9IOHVUaDJGaW5Ucm44bUZvUW5YR2kwalR3?oc=5",
-   "summary": ""
+   "date": "2026-12-07T07:18:33-05:00",
+   "link": "https://www.medscape.com/viewarticle/kids-eczema-may-come-second-skin-problem-2026a1001b4g?src=rss",
+   "summary": "A nationwide study finds that children and adolescents with atopic dermatitis have markedly higher odds of allergic contact dermatitis than those without the condition. Medscape Medical News"
   },
   {
    "tag": "WHO",
