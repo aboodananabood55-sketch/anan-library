@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-10T12:50:59+00:00",
+ "updated": "2026-12-10T15:07:08+00:00",
  "items": [
   {
    "tag": "Middle East",
    "title": "Health minister pledges to expand pediatric neurology services across Kuwaits hospitals",
    "source": "Kuwait Times",
-   "date": "2026-12-10T09:55:27+00:00",
+   "date": "2026-12-10T09:56:47+00:00",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVExiaEhGMTZCOHBTUTYtWWNaZFVkX09laGVBbERUQ3JYdUotTmZqVXlYS28zVzg1UHF6RVkyT0drTFBkT2NoMklvZ1R2UkNVSjNJSjktbEcwQ1pGSV9XTm8xQnpfVnVOczEzaDZ0Zk9PcjVDR1I3R2h2cDRqZkxhZE5sSG5pZGpwR2ZJUUtNSDhjMHFUMlNiZnVKV3NQckFIY3dDWW1OemZrMFJGdHJrUW5SMHZyTzJkR1lQOXZtYlBMd2hLOVJqQ0xPM0Nod9IB0gFBVV95cUxNMVJRdXBtb3JtNXpoUkJEdnJJa2d6UXQ1MGRLOHlkVVMtc2lINGpmYUpfZGJWemJTNnJFbmVtNHpxbzRTOEZ3Wi1RN2ZCNXBpcHd0cHFuNU9NdHhuSkhINzJlZGh4ZTdfNEUtdkhSZlEwZjdIa0ZOSXpKSlF3Vmdibm5nc3g2LXlWNDVjcVFUb1VlLXVNbHRPY3B3MFRGMkZWREJsWmxMUWFfLU5fT2RtY0YyUTlzU1VURW5faHRNY2NpVjBPM19LMFd2MFhyZTMyZWc?oc=5",
    "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Radiotherapy Relieves Pain in Myeloma-Related Fractures",
+   "source": "Medscape",
+   "date": "2026-12-10T09:31:38-05:00",
+   "link": "https://www.medscape.com/viewarticle/radiotherapy-linked-pain-relief-myeloma-related-pathologic-2026a1001bws?src=rss",
+   "summary": "Researchers evaluate the efficacy of palliative radiotherapy in relieving pain among patients with multiple myeloma-related pathologic fractures. Medscape Medical News"
   },
   {
    "tag": "Guidelines",
@@ -16,14 +24,6 @@
    "date": "2026-12-10T08:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQaWJZUXAzNHRXOEktN3RJUW5iS1VlcWNMTVd6Q0dQemFyVktpUGdtdW5EeFpFLV9wNDktMGstMUJRT0xwbEFmNS1WZlJfWXluNWpxanMxblFmdUhkT3RPU0R3RGlQRlJ1MEc5SVN2REVKY25iSTEtcDhZWXRKVmdqeHpwQTNkVG4wSjZSU0JuYlBESTNjaFhiTHpoLVRaMWRCQ2w5SkVUZFJjY1BYLVBVUjVreW40LV81SkFRMDhDOGE3Y3lBaWVxN1l1WXZWdHBXZmtxZlI0SmhFVmVSWkFaZmhSRlRfVDlFSmtpeTVNY2VWR1IzalJXYU0yd05SQXdTY0x1TmRBNnNhWkZUaVE?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Combining Lupus Nephritis Drugs Yields Better Response Rates",
-   "source": "Medscape",
-   "date": "2026-12-10T07:47:39-05:00",
-   "link": "https://www.medscape.com/viewarticle/combination-immunosuppressants-linked-better-renal-response-2026a1001bwg?src=rss",
-   "summary": "Combining certain immunosuppressants helps more patients with lupus nephritis achieve a complete renal response than using single agents, a meta-analysis finds. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -51,11 +51,19 @@
   },
   {
    "tag": "Middle East",
-   "title": "WHO and partners advance regional collaboration to strengthen public health intelligence across the Eastern Mediterranean",
+   "title": "Keeping health facilities safe in a changing climate: Egypt and Tunisia learn from each other",
    "source": "World Health Organization (WHO)",
-   "date": "2026-12-09T00:05:54+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONHhyZ3prQVJCTG5FNjVzbWI4VENMbW92Y3VpVWVkUFlyWUZsdHltY3dNRWtNZ3BDeXZCN3FBemdYNUpibGQ4U3p6aERPLXJTTVE5WFdhOURXcFlfMGpqU2V1aERhQnYybmozbWtVNlljUHdtUndjWWYzRU84OVdUS2VjRGZreDRRU0doZVRxbHFnZEtKOWJxVlpMVVRwZWEtenFlVE5pY05OUW9rZk5CcEVYaWxoM1JZb3hTOVh0TVJwT0JsZVlCM0Z6eFJDbzlQa000ZHc3WlA4WXZVY21fNnVuWmg3djlaeW9vaE9GTEQyTm9T?oc=5",
+   "date": "2026-12-09T05:22:23+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUgxQjQ1VmFwYWl6UHFBTWdqUlFBV0NhY0Rmd254Y0gxZVVncUxnM1FNLUp3QkRsNzI4c2gzMDFqNHFrb1R0WnRFRmhFN2NkOUxhUzVFTjdWQjl6cl9RV2N5RlhSLXZ4N2pmdVY2TzI2V2ZmSkhvdVR0RDJPandVb09UUVc2TmZPZk9zT2lYTFVMMVE1bkwzdDJsbTdMZFFwcDNmZnNvLWZ2dnVUYVh2Mk4wdGVQcGt1OENxVVhJbDFrd25nZThMRW5ZSzZPVnJ6WFhF?oc=5",
    "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Deep Blockade Does Not Significantly Cut Intraoperative AEs",
+   "source": "Medscape",
+   "date": "2026-12-10T09:04:47-05:00",
+   "link": "https://www.medscape.com/viewarticle/deep-neuromuscular-blockade-does-not-significantly-reduce-2026a1001bxj?src=rss",
+   "summary": "Deep neuromuscular blockade is not associated with reduced occurrence of significant intraoperative adverse events compared with standard blockade in complex laparoscopic or robotic abdominal surgery. Medscape Medical News"
   },
   {
    "tag": "Guidelines",
@@ -64,14 +72,6 @@
    "date": "2026-12-09T18:33:09+00:00",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZklzQThLeTJfaUpsbEFGV291Yl94c1VJYzNXdTk5ZHA5c3NldnVmaWExamdCZmFkYS1PXzFuSTBESG9vdEtLOV91czhnaG1hLThSRmhpaDcyNHZJLXdQZGJScmVzNTdsZUpBQ25IbU1OUUVodlVzMmdOX3dmU1hlRlRfN1hBS2c3eTQxaF9EcVpacXQ3NTQyM1duU0o1VzZRMnIwLWp0VTZlVXdReHZB?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "First-Line Sac-TMT Outperforms Chemo in TNBC",
-   "source": "Medscape",
-   "date": "2026-12-10T07:47:18-05:00",
-   "link": "https://www.medscape.com/viewarticle/first-line-sac-tmt-outperforms-chemo-tnbc-2026a1001bvw?src=rss",
-   "summary": "The OptiTROP-Breast03 findings add to mounting evidence supporting TROP-2-directed antibody-drug conjugates over chemotherapy as first-line therapy for patients with advanced TNBC. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -99,11 +99,19 @@
   },
   {
    "tag": "Middle East",
-   "title": "Kuwait health undersecretary, Qatari minister discuss boosting health cooperation",
-   "source": "Kuwait Times",
-   "date": "2026-12-08T12:46:55+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMWRpd3NpTHljeU1rSHA0Um95dDRnbnc0SV9FUG82Q1haUThSLS03M2FodGZkMUZPWkNYR1pKcmlxYUtTZDhDQ25hbWlIN1VBeEdaT2VvUzlUMjQyd04xTi1GM05sQ2JtQU5URVBVQWxQNEdpUmtua3JjWUVjaWp4T3NIQVhLdzVCRjNsRlY3Q0sydmR2NVRkYkdSUGdTNDdkcUlVb3NPSEJGdTNjWFk5N2VQN0lKWEtiOXVWSHhyMW5tbjhD0gHIAUFVX3lxTE9JYzZVSlJRSnRsTnNZbVJWbmg0TzM3aUpDc0syRkZaQS0tRGsxM1RBWHIxZ3V0Z1NGVk5BNGprcmlNdzZmNXdpaEtmaHRsZ0RuU1hxSXBRakEzc25jS3M2TDRHVkZiVWI2LXI5WWd1SGE1OVVnbGItRERhT2Z2T1phSDl5LWxTelU0QjZOM1dNYWYwTnI3QWlVTERiTTdnSllORFBTb2E3YVJqUnAzczFXRi1DSmN0TElQVFl6VkZlYkptRmEyY1p3?oc=5",
+   "title": "WHO and partners advance regional collaboration to strengthen public health intelligence across the Eastern Mediterranean",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-12-09T00:05:54+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONHhyZ3prQVJCTG5FNjVzbWI4VENMbW92Y3VpVWVkUFlyWUZsdHltY3dNRWtNZ3BDeXZCN3FBemdYNUpibGQ4U3p6aERPLXJTTVE5WFdhOURXcFlfMGpqU2V1aERhQnYybmozbWtVNlljUHdtUndjWWYzRU84OVdUS2VjRGZreDRRU0doZVRxbHFnZEtKOWJxVlpMVVRwZWEtenFlVE5pY05OUW9rZk5CcEVYaWxoM1JZb3hTOVh0TVJwT0JsZVlCM0Z6eFJDbzlQa000ZHc3WlA4WXZVY21fNnVuWmg3djlaeW9vaE9GTEQyTm9T?oc=5",
    "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Maternity Plan Offers Named Midwives but Draws Criticism",
+   "source": "Medscape",
+   "date": "2026-12-10T08:32:36-05:00",
+   "link": "https://www.medscape.com/viewarticle/maternity-plan-offers-named-midwives-draws-criticism-2026a1001bx4?src=rss",
+   "summary": "The £70 million first phase also funds triage services and bereavement support, but bereaved families want a statutory public inquiry. Medscape News UK"
   },
   {
    "tag": "Guidelines",
@@ -112,14 +120,6 @@
    "date": "2026-12-09T07:51:54+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNExNUVNEb2h0ekU5UHZrWmNzYzFUV0JhM0tRaHg2dDhsSTRGYnVDNEFTZEQwRjhBZGlGY1pKOUdVMXdlVWZhcEw1azBITi01QkdtMno2Mk5LOEpDSy1sYjFmU3V1cy00QnMxREVxQkw2YmNRQ1l5Q3RfR2dvS0JHaF92WDNfSGxZTGMtNDYxRXNtZW10V3RQWU9yUk5hM0JaSEM0b0s1WUYzQQ?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "SGLT2 Drug After Valve Implant? 6-Month Scans Find No Gains",
-   "source": "Medscape",
-   "date": "2026-12-10T07:43:46-05:00",
-   "link": "https://www.medscape.com/viewarticle/empagliflozin-after-tavi-6-month-scans-find-no-further-2026a1001bwb?src=rss",
-   "summary": "Empagliflozin taken for 6 months after transcatheter aortic valve implantation does not reduce left ventricular mass more than placebo among patients with severe aortic stenosis, a study finds. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -147,11 +147,19 @@
   },
   {
    "tag": "Middle East",
-   "title": "Gulf Health Care Shifts Focus to Specialist Treatment",
-   "source": "Newsweek",
-   "date": "2026-12-08T10:06:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3BiT2lURGc3QjlWNkp3aGplek14WC1EYmFONXlueklHWk5XUE9BZ0Q0RWVqVFdDZHJqWno2MXZ1X3c3RFlnbjNGTDNremV2c2VNM0tKVVVSRndBTFZkbmV4TjkxZmFKdUhhdmM0UGhQazNSTUxXU3J0ZkR5d0lHek85U1ltRnN0WVdSR1hpWjM?oc=5",
+   "title": "Kuwait health undersecretary, Qatari minister discuss boosting health cooperation",
+   "source": "Kuwait Times",
+   "date": "2026-12-08T12:46:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMWRpd3NpTHljeU1rSHA0Um95dDRnbnc0SV9FUG82Q1haUThSLS03M2FodGZkMUZPWkNYR1pKcmlxYUtTZDhDQ25hbWlIN1VBeEdaT2VvUzlUMjQyd04xTi1GM05sQ2JtQU5URVBVQWxQNEdpUmtua3JjWUVjaWp4T3NIQVhLdzVCRjNsRlY3Q0sydmR2NVRkYkdSUGdTNDdkcUlVb3NPSEJGdTNjWFk5N2VQN0lKWEtiOXVWSHhyMW5tbjhD0gHIAUFVX3lxTE9JYzZVSlJRSnRsTnNZbVJWbmg0TzM3aUpDc0syRkZaQS0tRGsxM1RBWHIxZ3V0Z1NGVk5BNGprcmlNdzZmNXdpaEtmaHRsZ0RuU1hxSXBRakEzc25jS3M2TDRHVkZiVWI2LXI5WWd1SGE1OVVnbGItRERhT2Z2T1phSDl5LWxTelU0QjZOM1dNYWYwTnI3QWlVTERiTTdnSllORFBTb2E3YVJqUnAzczFXRi1DSmN0TElQVFl6VkZlYkptRmEyY1p3?oc=5",
    "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "The Cost of Australia’s Medicinal Cannabis Boom",
+   "source": "Medscape",
+   "date": "2026-12-10T08:06:13-05:00",
+   "link": "https://www.medscape.com/viewarticle/cost-australias-medicinal-cannabis-boom-2026a1001bsy?src=rss",
+   "summary": "Experts are concerned about how far the legalization of medicinal cannabis has strayed from its intended purpose, raising regulatory and public health concerns. Medscape News Australia"
   },
   {
    "tag": "Guidelines",
@@ -160,14 +168,6 @@
    "date": "2026-12-08T12:37:13+00:00",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcDBlMjBsNV9NTndrdWRBLVR2S2hBTzN0aEw1WlBQM21kMXN3bHpnMk5ZYi1HcGkzbTBJbXhFbkF4V0M4eFdoNVFtVnVVUW5YdXMtcHhDYkRSbXFSOHZGUGNKM09YeWFCUlZ5c2o4RjVoUWkyU3puaUF4QkRIVExicUtBd2VtRV9vOVJoSXg2QXA0cWVESDZERTNrVDdwTDdLcXljRWR0MmFZSldzM054RlF6c1p1SS1wTjdIcg?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Longer 988 Call Wait Times Linked to More Abandoned Calls",
-   "source": "Medscape",
-   "date": "2026-12-10T07:40:13-05:00",
-   "link": "https://www.medscape.com/viewarticle/longer-988-lifeline-call-waiting-times-linked-higher-odds-2026a1001bwi?src=rss",
-   "summary": "Longer 988 Suicide and Crisis Lifeline call waiting times are linked to higher call abandonment rates in the US, a study shows. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -187,11 +187,19 @@
   },
   {
    "tag": "Middle East",
-   "title": "WHO and UNU Global Health sign memorandum of understanding on climate-resilient health systems in the Eastern Mediterranean Region",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-12-07T14:20:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWTV4cXNHdTd5Tjl4V1c3aDdyTkwwQ0Rub25KT2VqUGRRZzd2YzNVRGhVWmtuQU9oQklFeTRsZ1RJOVFfYW16bmp1WW5kaTFIOXlrcGlIUGJpX1hOY3VQeGI2MUp0TThmeWVnVGdaa2Q5NDl1QWtmUmtWUFNzZWZ4dTZXb0pSQWxIMUlBQUF1LU1iX1hvZlZ2WElWdkNxbFpha1p3R01vSmVQa1FueFdqNmZxaDRybEd2UXlaa1QwNmF0ZUZxZ1ZwRF9LUVFBY2ZCblQ5NXlrM0pMNS1zWFh4REM3QndOSm03czVNclZ2ak02SldQaHJmMG9fWU9jc1Uw?oc=5",
+   "title": "Gulf Health Care Shifts Focus to Specialist Treatment",
+   "source": "Newsweek",
+   "date": "2026-12-08T10:06:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3BiT2lURGc3QjlWNkp3aGplek14WC1EYmFONXlueklHWk5XUE9BZ0Q0RWVqVFdDZHJqWno2MXZ1X3c3RFlnbjNGTDNremV2c2VNM0tKVVVSRndBTFZkbmV4TjkxZmFKdUhhdmM0UGhQazNSTUxXU3J0ZkR5d0lHek85U1ltRnN0WVdSR1hpWjM?oc=5",
    "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "What Helps More in Long COVID: Drugs or Pacing?",
+   "source": "Medscape",
+   "date": "2026-12-10T08:05:28-05:00",
+   "link": "https://www.medscape.com/viewarticle/what-helps-more-long-covid-drugs-or-pacing-2026a1001bwl?src=rss",
+   "summary": "With no approved drugs for long COVID, clinicians must balance symptom management with strategies that prevent post-exertional malaise. Medscape News Europe"
   },
   {
    "tag": "Guidelines",
@@ -200,14 +208,6 @@
    "date": "2026-12-08T01:23:08+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOG5QV2U3VXg1bTNOekR3a0RocTBwei03UjVyV01jbmh5bnAzaGFKX0p2OXh2bTEta2lKZVlCcUU5Qmt6eE4wTy1zYTJteWhfUU1sU09DVDBueHFVV0g3TVF4X2FoU0NqU2NnTEFBNDI0VXA2QmtIQk0xOHltY0xGeERmQjFTTTdxNW1FZmhWZzVjUElOU0pVY1NmSXhVNkc0ZlpoNTE1R2s?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Serrated Polyposis Syndrome: New Guidance for GIs",
-   "source": "Medscape",
-   "date": "2026-12-10T07:30:46-05:00",
-   "link": "https://www.medscape.com/viewarticle/serrated-polyposis-syndrome-new-guidance-common-often-2026a1001bw8?src=rss",
-   "summary": "A new multisociety consensus statement offers guidance in detection and management of serrated polyposis syndrome — one of the most common conditions that increase CRC risk. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -219,19 +219,27 @@
   },
   {
    "tag": "WHO",
-   "title": "Patients in Indian clinic were well served by standard WHO-recommended HIV treatment, McGill study finds",
-   "source": "EurekAlert!",
-   "date": "2026-11-25T20:08:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Sb2txci1iVWJfcHNWSTlJeTR6NjhGa0dyX1lSWXByVFNoWHFNel9IeEFvY003azFHOUpkM184V0ZJcnhDSHdxTXl6ZUtUVF9NUUtWNm9la0ZISEFf?oc=5",
+   "title": "Updated WHO Criteria Raise German Youth Physical Activity Prevalence to 32 Percent",
+   "source": "Bioengineer.org",
+   "date": "2026-11-21T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEozZEVZT0xqd0xYTUdsVDE5N0t2YTBTRXVDZk4yRy01QzZJOTdDVXlxdWF5OUJaQ1NmREJIVURnZ2hEellsT0N4Vkcxb0Vmd3diaXc4VWRvcHo1SWhLVkRkZEVpYklnY21Ka0VkM3pSR1V3UUFBd3FFaUhPOUxnWVJDT005QnlOaGxPS3JxVWJnbGNadl80N0l1V1ExWXlQSEJaeHJORTV0QUk?oc=5",
    "summary": ""
   },
   {
    "tag": "Middle East",
-   "title": "PMFG Summit 2026 highlights advancements in patient outcomes | Gulf Times",
-   "source": "Gulf Times",
-   "date": "2026-12-06T21:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeHlkSEdjTXVrUm8wbkYyZF9TZ01kQ2FPR1gyLXl0RkFvWEFRamdSeVFkeU15b0VncmswX0NwNU1lQnFLRTU4T201d3c4QjZNbUhEUU5td1RwRF9KVGpSUzJ0RktlY0w5bFRNNUxva1l5YzhudS1KTnNWUUk0TFgySnM0c3FRUlN6MUMtRF9lRjVtY0NMaDRXZkctSjAxWDlYRjFpUnVjZXEtMGlk0gGyAUFVX3lxTE5Od1I4bms3eEhMek1Hd09nNEtZZkVwQ3NGUHFWTVJxNlhOUWVuZUNwWmozRllaY3NVSXEyQl94bDZqR1pzV2laVnEzNEYzMkRvcUxBbjVTN3lLX2FYWmVqd1NzVXdXTXlHOUtmam9TSGFORkZBZlNXNWhBaExoXzVaWXdhaHNmc1JCWjRMMjh3dXF5VkNoTGo3amUtUEZBS0U2TjVNa24tSTRVbWNWY00waGc?oc=5",
+   "title": "WHO and UNU Global Health sign memorandum of understanding on climate-resilient health systems in the Eastern Mediterranean Region",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-12-07T14:20:57+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWTV4cXNHdTd5Tjl4V1c3aDdyTkwwQ0Rub25KT2VqUGRRZzd2YzNVRGhVWmtuQU9oQklFeTRsZ1RJOVFfYW16bmp1WW5kaTFIOXlrcGlIUGJpX1hOY3VQeGI2MUp0TThmeWVnVGdaa2Q5NDl1QWtmUmtWUFNzZWZ4dTZXb0pSQWxIMUlBQUF1LU1iX1hvZlZ2WElWdkNxbFpha1p3R01vSmVQa1FueFdqNmZxaDRybEd2UXlaa1QwNmF0ZUZxZ1ZwRF9LUVFBY2ZCblQ5NXlrM0pMNS1zWFh4REM3QndOSm03czVNclZ2ak02SldQaHJmMG9fWU9jc1Uw?oc=5",
    "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Combining Lupus Nephritis Drugs Yields Better Response Rates",
+   "source": "Medscape",
+   "date": "2026-12-10T07:47:39-05:00",
+   "link": "https://www.medscape.com/viewarticle/combination-immunosuppressants-linked-better-renal-response-2026a1001bwg?src=rss",
+   "summary": "Combining certain immunosuppressants helps more patients with lupus nephritis achieve a complete renal response than using single agents, a meta-analysis finds. Medscape Medical News"
   },
   {
    "tag": "Guidelines",
@@ -240,14 +248,6 @@
    "date": "2026-12-07T03:30:06+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOV9FR2dmVlRZMkVhZUdYSi1mZTRydXZFaDdBRm5tamsxUkNZTkVHTWtiVDR4ZEgxdUc3NGx4OWFkLTRxQ2FPNWN5YkNRXy1pcDVYSktUVU5NaFBnRnNaNzVMWVo5NENvX3VuVWcwZm1pRGJlOUVLOUVzUnMzamgyamk2SDEza0lkUW5sQlFUSGVNSkVaWk0xV05EblB5ZGhzYWJCUTNLczJLUEHSAasBQVVfeXFMTnJtd0NvUFBMb25UWWtUdkVyZ0t3NEtBS2lSa3pQLUZsXzlHLVJfakR1Zzh4WmZ6dnBzQlBmSUJ1OFFKV281M0ZubXg5MjBLaUdPMGdkSFJrX1Y0OWZ3NmVTcHIzemhiLW1qdy1oNE54YkR1QTVQOE1JUmMxWHJRR0ZyclRleTFmWHZpQjl0OTItRjhoc2t5Ul9Tak1GYmtfRndiMmFoMGNtUzRv?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "GLP-1s Ease Asthma Burdens in Individuals With Obesity",
-   "source": "Medscape",
-   "date": "2026-12-10T07:25:29-05:00",
-   "link": "https://www.medscape.com/viewarticle/glp-1s-ease-asthma-burdens-individuals-obesity-2026a1001bua?src=rss",
-   "summary": "Adolescents show particular benefit in reduced emergency visits and medication use. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -259,10 +259,10 @@
   },
   {
    "tag": "WHO",
-   "title": "Updated WHO Criteria Raise German Youth Physical Activity Prevalence to 32 Percent",
-   "source": "Bioengineer.org",
-   "date": "2026-11-21T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEozZEVZT0xqd0xYTUdsVDE5N0t2YTBTRXVDZk4yRy01QzZJOTdDVXlxdWF5OUJaQ1NmREJIVURnZ2hEellsT0N4Vkcxb0Vmd3diaXc4VWRvcHo1SWhLVkRkZEVpYklnY21Ka0VkM3pSR1V3UUFBd3FFaUhPOUxnWVJDT005QnlOaGxPS3JxVWJnbGNadl80N0l1V1ExWXlQSEJaeHJORTV0QUk?oc=5",
+   "title": "The WHO recommends solutions to prevent the risk of death from tobacco use for more than 100,000 Vietnamese people each year.",
+   "source": "Vietnam.vn",
+   "date": "2026-11-18T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTHJOMldhZ3ZpUkpqSW1raGIzZlZUT09nNmo0X3Y4VmJScm82OXlpV05zQUtsT3FXYmptaDhhZXBUbjhrcnBCZFY2cjNpX0l6ck9IWWxUZVdvZnJiR0cwblZvcC1Zb1VMSnlPTy1tLWFLT1BZYjdxQkJ4d1NGNXlqRWhRSFVPZENlZ3BIc3k3MG5LeTNpWVllbVJlSExsNm9ZcnZZeE52MDVuSk5QeTVCRDZ1ZzhsLUxTUTBkejctcHc?oc=5",
    "summary": ""
   }
  ]
