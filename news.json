@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-11T12:43:51+00:00",
+ "updated": "2026-12-11T14:59:31+00:00",
  "items": [
   {
    "tag": "Family medicine",
-   "title": "Real-World Data: Restarting Bictegravir for HIV Often Works",
+   "title": "Childhood Adversity Tied to Worse Outcomes in Pediatric SLE",
    "source": "Medscape",
-   "date": "2026-12-11T07:27:33-05:00",
-   "link": "https://www.medscape.com/viewarticle/real-world-data-restarting-bictegravir-hiv-after-long-2026a1001c9i?src=rss",
-   "summary": "Most people living with HIV who restart a bictegravir regimen after a long treatment break regain viral suppression within 6 months, a real-world study shows. Medscape Medical News"
+   "date": "2026-12-11T09:20:46-05:00",
+   "link": "https://www.medscape.com/viewarticle/adverse-childhood-experiences-youth-childhood-onset-lupus-2026a1001ca3?src=rss",
+   "summary": "Adverse childhood experiences are common in youth with childhood-onset lupus, and having four or more adverse experiences is associated with worse mental health and executive function. Medscape Medical News"
   },
   {
    "tag": "Guidelines",
@@ -35,10 +35,10 @@
   },
   {
    "tag": "WHO",
-   "title": "WHO now recommends hearing aids as part of dementia prevention",
-   "source": "BurlingtonToday.com",
-   "date": "2026-12-06T15:03:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0dTb1E0RzFQWld3X29ndmpiVzZWWTJZQjZRdnBDSk5FMGFNWWNjWVRwMHRKYmpZMHE4WVE0dUxKeWVBVjI4MjVncC12T0VEUnY5WEJfb3VSTkJnUGRqVzJMVW5YLWJaczdycDVqOVdjV3NEWFZlUHRXLU9pdFJncVVIanpSczBCM0xkYmtkQnJMX3NWNkg3WVBCLUhxTm5jcVFaejlVWQ?oc=5",
+   "title": "Mandatory HIV testing for travellers does not protect public health – WHO and UNAIDS",
+   "source": "Fijivillage",
+   "date": "2026-12-06T20:22:41+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWtYclY0UTZqb1dQWkwtUDV5aFpFblB3T1o1aXR2ZHVqTXpuWnVIcmNYaTB6cWgtV3ZlUjVBVjNvWDM3d2pobjJ5Zmw0NWcyZnBsdm9BVXgwNEJ0Rlc3Y2xGaUFPeVQxMnpHZFdBaEkybnBsLUR4ZVhMSkVYVDY4VWNSVFRzMWluZWI4cEp5eGZoNFZmLW5OaHZIV09oR0tmRkxEWTNTSjNQcU1GaWhFWnBfeU9aS1RUTFNDTlJ2dWo?oc=5",
    "summary": ""
   },
   {
@@ -51,11 +51,11 @@
   },
   {
    "tag": "Family medicine",
-   "title": "NeoRisk Predicts Melanoma Relapse After Neoadjuvant Therapy",
+   "title": "Some Patients With Chronic Hives Respond Early to Omalizumab",
    "source": "Medscape",
-   "date": "2026-12-11T07:13:44-05:00",
-   "link": "https://www.medscape.com/viewarticle/neorisk-tool-predicts-melanoma-recurrence-after-neoadjuvant-2026a1001c9e?src=rss",
-   "summary": "Researchers develop and test a recurrence risk assessment tool for patients with resectable clinical stage III melanoma treated with neoadjuvant immunotherapy. Medscape Medical News"
+   "date": "2026-12-11T09:10:23-05:00",
+   "link": "https://www.medscape.com/viewarticle/some-patients-chronic-hives-respond-early-omalizumab-2026a1001ca4?src=rss",
+   "summary": "Some patients with chronic spontaneous urticaria who resist high-dose antihistamines improve within a week on omalizumab; their clinical profile may point to a disease subtype, a study suggests. Medscape Medical News"
   },
   {
    "tag": "Guidelines",
@@ -83,10 +83,10 @@
   },
   {
    "tag": "WHO",
-   "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-11-27T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
+   "title": "WHO now recommends hearing aids as part of dementia prevention",
+   "source": "BurlingtonToday.com",
+   "date": "2026-12-06T15:03:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0dTb1E0RzFQWld3X29ndmpiVzZWWTJZQjZRdnBDSk5FMGFNWWNjWVRwMHRKYmpZMHE4WVE0dUxKeWVBVjI4MjVncC12T0VEUnY5WEJfb3VSTkJnUGRqVzJMVW5YLWJaczdycDVqOVdjV3NEWFZlUHRXLU9pdFJncVVIanpSczBCM0xkYmtkQnJMX3NWNkg3WVBCLUhxTm5jcVFaejlVWQ?oc=5",
    "summary": ""
   },
   {
@@ -99,11 +99,11 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Neurologic Events Linked to Higher Postevent Suicidality",
+   "title": "MHRA Approves New Drug for Rare Lung Cancer Type",
    "source": "Medscape",
-   "date": "2026-12-11T07:12:31-05:00",
-   "link": "https://www.medscape.com/viewarticle/neurologic-events-linked-higher-postevent-suicidality-2026a1001c9h?src=rss",
-   "summary": "Suicidality and self-injury are more common after neurologic events than after other life-threatening events, both with and without intervening depression, a study shows. Medscape Medical News"
+   "date": "2026-12-11T09:04:07-05:00",
+   "link": "https://www.medscape.com/viewarticle/mhra-approves-new-drug-rare-lung-cancer-type-2026a1001ca2?src=rss",
+   "summary": "Taletrectinib shrank or cleared tumours in around 90% of patients with no prior ROS1-targeted treatment in two clinical studies. Medscape News UK"
   },
   {
    "tag": "Guidelines",
@@ -131,10 +131,10 @@
   },
   {
    "tag": "WHO",
-   "title": "Fiji nurse numbers below WHO benchmark says Ravunawa",
-   "source": "FBC News",
+   "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
+   "source": "World Health Organization (WHO)",
    "date": "2026-11-27T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObWhOaVg2N2Q3R2M0TGgxblRoNjV5T3d0Uy1aLUNwOUtVTF9LcGh2dk9XaXVYdHBRQWY2QVRFckVUQU9ab1hTaUUtc1U2cG5QSktTOEhkR2lGMTVYUkFybG82WlRRY211NEFNOExxZkFGNzc5Y1ktQ1IwLVJXUmJYLTVnOEgwMExKbGxvWkhn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
    "summary": ""
   },
   {
@@ -147,18 +147,18 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Pain, Sedative Prescribing Linked to Delayed IBD Diagnosis",
+   "title": "Could Cholesterol Pills Help Protect Against Glaucoma?",
    "source": "Medscape",
-   "date": "2026-12-11T07:00:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/pain-and-sedative-prescribing-before-ibd-diagnosis-linked-2026a1001bp3?src=rss",
-   "summary": "Prescribing of pain and sedative drugs rises before IBD diagnosis and stays elevated afterwards, and patients who receive them have a longer wait time from the first symptom to diagnosis. Medscape News UK"
+   "date": "2026-12-11T08:30:18-05:00",
+   "link": "https://www.medscape.com/s/viewarticle/could-cholesterol-pills-help-protect-against-glaucoma-2026a1001buq?src=rss",
+   "summary": "Can a cholesterol drug help protect against glaucoma? New data link statins to fewer surgeries, but experts say more research is needed. Medscape Medical News"
   },
   {
    "tag": "Guidelines",
-   "title": "New guidelines will result in more Americans being diagnosed with iron deficiency",
-   "source": "Canadian Healthcare Network",
-   "date": "2026-12-09T18:33:09+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZklzQThLeTJfaUpsbEFGV291Yl94c1VJYzNXdTk5ZHA5c3NldnVmaWExamdCZmFkYS1PXzFuSTBESG9vdEtLOV91czhnaG1hLThSRmhpaDcyNHZJLXdQZGJScmVzNTdsZUpBQ25IbU1OUUVodlVzMmdOX3dmU1hlRlRfN1hBS2c3eTQxaF9EcVpacXQ3NTQyM1duU0o1VzZRMnIwLWp0VTZlVXdReHZB?oc=5",
+   "title": "Men and women face distinct heart health risks, new guidelines warn",
+   "source": "The Washington Post",
+   "date": "2026-12-10T19:01:11+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEQ4Y184eUlmS01aQ1hQWllUT05VUmpMRUNpMGFCV3NCdWZpdElhRzl3b3RsTHBfZGZBZm02RnJSSTNzaXBSenA3cW9CWGNhVkRvMEpnUVpqZnNTLUxGOFEzdmJjSkFuQnhWUFYwTmhZUHIxUlJsMmp4cE5iRVR5LVdpX1B1T3ZHNEJFb0VQNUxEQ0k2TEtIU1RfZklrV2JQamdrRWlVeVZVcVMzTDZDZm1BRQ?oc=5",
    "summary": ""
   },
   {
@@ -179,6 +179,46 @@
   },
   {
    "tag": "WHO",
+   "title": "Fiji nurse numbers below WHO benchmark says Ravunawa",
+   "source": "FBC News",
+   "date": "2026-11-27T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObWhOaVg2N2Q3R2M0TGgxblRoNjV5T3d0Uy1aLUNwOUtVTF9LcGh2dk9XaXVYdHBRQWY2QVRFckVUQU9ab1hTaUUtc1U2cG5QSktTOEhkR2lGMTVYUkFybG82WlRRY211NEFNOExxZkFGNzc5Y1ktQ1IwLVJXUmJYLTVnOEgwMExKbGxvWkhn?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Systemic Therapy Not Tied to More Wound Infection in PG",
+   "source": "Medscape",
+   "date": "2026-12-11T08:27:35-05:00",
+   "link": "https://www.medscape.com/viewarticle/systemic-therapy-not-tied-more-wound-infection-pyoderma-2026a1001c9w?src=rss",
+   "summary": "Current biologic or conventional immunosuppressive therapy is not linked to a higher rate of confirmed wound infection in classic pyoderma gangrenosum, a cohort study shows. Medscape Medical News"
+  },
+  {
+   "tag": "Guidelines",
+   "title": "New guidelines will result in more Americans being diagnosed with iron deficiency",
+   "source": "Canadian Healthcare Network",
+   "date": "2026-12-09T18:33:09+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZklzQThLeTJfaUpsbEFGV291Yl94c1VJYzNXdTk5ZHA5c3NldnVmaWExamdCZmFkYS1PXzFuSTBESG9vdEtLOV91czhnaG1hLThSRmhpaDcyNHZJLXdQZGJScmVzNTdsZUpBQ25IbU1OUUVodlVzMmdOX3dmU1hlRlRfN1hBS2c3eTQxaF9EcVpacXQ3NTQyM1duU0o1VzZRMnIwLWp0VTZlVXdReHZB?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Middle East",
+   "title": "Daewoong Pharma expands Nabota into Jordan and Lebanon, bringing its Middle East and N. Africa presence to 12 countries",
+   "source": "머니투데이",
+   "date": "2026-12-09T00:49:11+00:00",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wRGJNV2dLWWlZc2JfTFdkYWNETDZLckJZNHZtQXM0a1k1TDgzWnNzdXJ6RlJaenBGQ2tkMmxqcXN5eXFMdDdhdnRyY2JLYlQ4Nk5kd3JhUjdCYlNkSDBwRjBiZHZIeXZ5b2FOWTNB?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Jordan",
+   "title": "Parliamentary finance committee reviews 2027 health budget, hospital expansions - The Jordan News Agency",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-28T17:39:52+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDBiRzJUc3RUNDdHcFpKUldWUElKSlVVYk8tSVFYQ29oa0VXLVZjUjZmbjBpZ0tJM1lsaGN6WTRJMFE2X0JaNHZHTWxGcTRSSlhrT0dlUy1oVEZ5YVVqNGxwamUtYk42UWM0d1N2NUtJRjktRWRzTHpENXM3T0xDV3Y5S1FZQS12SzlDTlJORGVaNTZKUmZzazEwOEdoMTVlamVxMXk0UHRpcjg?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "WHO",
    "title": ") Receives WHO Recommendation as Alternative Treatment for Uncomplicated Urogenital Gonorrhea",
    "source": "Business Wire",
    "date": "2026-11-25T21:05:00+00:00",
@@ -187,11 +227,11 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Breast MRI Cuts Early Detection Failure in AI-Flagged Women",
+   "title": "Novel Therapy Reduces Severity of Auditory Hallucinations",
    "source": "Medscape",
-   "date": "2026-12-11T07:00:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/supplemental-mri-cuts-early-detection-failure-women-2026a1001buf?src=rss",
-   "summary": "An AI score from negative mammograms identifies about 1 in 13 women as having a high risk for breast cancer, and supplemental MRI cuts early detection failures over 27 months, a randomised trial finds. Medscape News UK"
+   "date": "2026-12-11T07:54:29-05:00",
+   "link": "https://www.medscape.com/viewarticle/novel-therapy-reduces-severity-auditory-hallucinations-2026a1001c9n?src=rss",
+   "summary": "A novel therapy that targets auditory hallucinations through direct dialogue with the voices patients hear improves recovery and reduces symptom severity. Medscape Medical News"
   },
   {
    "tag": "Guidelines",
@@ -203,10 +243,10 @@
   },
   {
    "tag": "Middle East",
-   "title": "Daewoong Pharma expands Nabota into Jordan and Lebanon, bringing its Middle East and N. Africa presence to 12 countries",
-   "source": "머니투데이",
-   "date": "2026-12-09T00:49:11+00:00",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wRGJNV2dLWWlZc2JfTFdkYWNETDZLckJZNHZtQXM0a1k1TDgzWnNzdXJ6RlJaenBGQ2tkMmxqcXN5eXFMdDdhdnRyY2JLYlQ4Nk5kd3JhUjdCYlNkSDBwRjBiZHZIeXZ5b2FOWTNB?oc=5",
+   "title": "WHO and partners advance regional collaboration to strengthen public health intelligence across the Eastern Mediterranean",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-12-09T00:05:54+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONHhyZ3prQVJCTG5FNjVzbWI4VENMbW92Y3VpVWVkUFlyWUZsdHltY3dNRWtNZ3BDeXZCN3FBemdYNUpibGQ4U3p6aERPLXJTTVE5WFdhOURXcFlfMGpqU2V1aERhQnYybmozbWtVNlljUHdtUndjWWYzRU84OVdUS2VjRGZreDRRU0doZVRxbHFnZEtKOWJxVlpMVVRwZWEtenFlVE5pY05OUW9rZk5CcEVYaWxoM1JZb3hTOVh0TVJwT0JsZVlCM0Z6eFJDbzlQa000ZHc3WlA4WXZVY21fNnVuWmg3djlaeW9vaE9GTEQyTm9T?oc=5",
    "summary": ""
   },
   {
@@ -223,46 +263,6 @@
    "source": "EurekAlert!",
    "date": "2026-11-25T20:08:41+00:00",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Sb2txci1iVWJfcHNWSTlJeTR6NjhGa0dyX1lSWXByVFNoWHFNel9IeEFvY003azFHOUpkM184V0ZJcnhDSHdxTXl6ZUtUVF9NUUtWNm9la0ZISEFf?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Mental Disorders Linked to Worse Outcomes in Diabetes",
-   "source": "Medscape",
-   "date": "2026-12-11T07:00:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/mental-disorders-linked-higher-risks-mortality-2026a1001byr?src=rss",
-   "summary": "A meta-analysis of 126 studies links mental disorders to higher mortality, hospitalisation, and glucose emergency risks, but not to meeting A1c targets, in diabetes. Medscape UK"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "SA’s first national clinical practice guideline a boost for management of adult obesity",
-   "source": "Stellenbosch University",
-   "date": "2026-12-09T07:51:54+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNExNUVNEb2h0ekU5UHZrWmNzYzFUV0JhM0tRaHg2dDhsSTRGYnVDNEFTZEQwRjhBZGlGY1pKOUdVMXdlVWZhcEw1azBITi01QkdtMno2Mk5LOEpDSy1sYjFmU3V1cy00QnMxREVxQkw2YmNRQ1l5Q3RfR2dvS0JHaF92WDNfSGxZTGMtNDYxRXNtZW10V3RQWU9yUk5hM0JaSEM0b0s1WUYzQQ?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Middle East",
-   "title": "WHO and partners advance regional collaboration to strengthen public health intelligence across the Eastern Mediterranean",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-12-09T00:05:54+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONHhyZ3prQVJCTG5FNjVzbWI4VENMbW92Y3VpVWVkUFlyWUZsdHltY3dNRWtNZ3BDeXZCN3FBemdYNUpibGQ4U3p6aERPLXJTTVE5WFdhOURXcFlfMGpqU2V1aERhQnYybmozbWtVNlljUHdtUndjWWYzRU84OVdUS2VjRGZreDRRU0doZVRxbHFnZEtKOWJxVlpMVVRwZWEtenFlVE5pY05OUW9rZk5CcEVYaWxoM1JZb3hTOVh0TVJwT0JsZVlCM0Z6eFJDbzlQa000ZHc3WlA4WXZVY21fNnVuWmg3djlaeW9vaE9GTEQyTm9T?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Private Hospitals Association, Uzbek Agency Sign Health Cooperation MoU - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-23T10:13:50+00:00",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXhTa3VxZFpLeTBQeG5GTXhtT1cyUmF0Vm5WR3M0VEh6Ni1uaXptZDFXVjE4WVQ3c0VZeEVUVkZUQnpCRFN5TWltemFOUnc3VTNfQW8yTVhFckNTX0dSUWpBdUlZc012X0NxeEpTREVwM0RFM1hPTUl4SXRrZWZHaGxWLU1vaHNxc0lDdzM4WElGYnlSVWhySmFyZXVHUkpx?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "WHO",
-   "title": "Updated WHO Criteria Raise German Youth Physical Activity Prevalence to 32 Percent",
-   "source": "Bioengineer.org",
-   "date": "2026-11-21T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEozZEVZT0xqd0xYTUdsVDE5N0t2YTBTRXVDZk4yRy01QzZJOTdDVXlxdWF5OUJaQ1NmREJIVURnZ2hEellsT0N4Vkcxb0Vmd3diaXc4VWRvcHo1SWhLVkRkZEVpYklnY21Ka0VkM3pSR1V3UUFBd3FFaUhPOUxnWVJDT005QnlOaGxPS3JxVWJnbGNadl80N0l1V1ExWXlQSEJaeHJORTV0QUk?oc=5",
    "summary": ""
   }
  ]
