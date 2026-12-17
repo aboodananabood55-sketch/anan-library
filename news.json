@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-17T07:22:04+00:00",
+ "updated": "2026-12-17T15:09:31+00:00",
  "items": [
   {
    "tag": "Family medicine",
-   "title": "Rethinking Food Allergy: Immune Education, Not Exercise",
+   "title": "Unmet Dental Needs Predict Poor Oral QoL in Mental Illness",
    "source": "Medscape",
-   "date": "2026-12-17T02:06:13-05:00",
-   "link": "https://www.medscape.com/viewarticle/rethinking-food-allergy-immune-system-needs-education-not-2026a1001d0h?src=rss",
-   "summary": "What if the protective effect of exposure to microbes has less to do with those pathogens than with acquiring and nurturing the right microorganisms? Medscape Medical News"
+   "date": "2026-12-17T07:46:06-05:00",
+   "link": "https://www.medscape.com/viewarticle/unmet-dental-needs-and-dry-mouth-linked-poorer-oral-health-2026a1001d3v?src=rss",
+   "summary": "Unmet dental needs and dry mouth predict poor oral health-related quality of life among US adults with self-reported serious mental health conditions, a study shows. Medscape Medical News"
+  },
+  {
+   "tag": "Middle East",
+   "title": "Protecting children from violence: Eastern Mediterranean countries strengthen commitments to prevention and care",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-12-17T07:01:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa2MxV3JtRnZkUW1iUmQzckpZS2N4VWdDRXQ1YUpQTzNIUWZwdkMtd05CYWpuMnNwU0VOeTdLSmtfUC01VHY5RTRZVlJMWno2MXh3MWdHd2V0d3NacEhEZEtNVjFmT0RRQUVLRnFRRHBYWTJ1UlB1Qm9fZW9xeHBzNXFDSWgyVzVIOU5IYkdwdl9vRVlqY2VxX1laRklhNnF4WWhVQTFXT0J1c3p5X19KWU9OYWwxUDlJWENFNnlwZlQ1N2gyVmZ3QUkzRlJkeXJDV0lSSGoxc2FGWG82dVlodWQtY3ZodUU?oc=5",
+   "summary": ""
   },
   {
    "tag": "Guidelines",
@@ -15,14 +23,6 @@
    "source": "HIT Consultant",
    "date": "2026-12-16T21:55:51+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGlhVF9Ub1ZXNmNTdnpiZUVqSUl6dU1DTTNITDRIeVdSVk5UbVFjZEE3VUx5UEQwYXpveGNsbmpDTWYxdW9TUHBHbDZYSE5hRHdxVmhRc01TekdaN0hSaUg5NkVHOXloZm1SaldPcFZmQ1ZGRV9WX2hnRGdqRWZnNGFkZnJFbmVpOExaM0RmeDN0STJldzBsLWNCUmYwcGpJWUtqWC11M3pmdjg?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Middle East",
-   "title": "Saudi pact aims to help Yemeni residents fund treatment through Shefa",
-   "source": "https://houseofsaud.com/",
-   "date": "2026-12-16T21:13:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FMU41eXQ0dFNjVHZZNmUyNUhDeFM2MFZSRTIzODRNUjlsNC1vLVVjQWoxSThtWUpZYS1oUU5MTElnRWFJOTZ5VUt4V2pER0dpX0VvMmxibXEybER0QUVzUzVDQW80R2gwRDV3Smw5MDNRYlNITExobUtkQQ?oc=5",
    "summary": ""
   },
   {
@@ -51,11 +51,19 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Early-Onset Epilepsy Linked to Alzheimer-Like Brain Atrophy",
+   "title": "What’s New With Avian Flu",
    "source": "Medscape",
-   "date": "2026-12-17T01:34:18-05:00",
-   "link": "https://www.medscape.com/viewarticle/early-onset-epilepsy-linked-alzheimer-brain-atrophy-2026a1001d0g?src=rss",
-   "summary": "A new study of older adults with early-onset epilepsy shows brain signatures on MRI that resemble those seen in Alzheimer’s disease, but researchers urge caution in interpreting the results. Medscape Medical News"
+   "date": "2026-12-17T07:06:20-05:00",
+   "link": "https://www.medscape.com/viewarticle/whats-new-avian-flu-2026a1001d3e?src=rss",
+   "summary": "Five cases have been documented in dairy workers, with no evidence of human-to-human transmission. Medscape Medical News"
+  },
+  {
+   "tag": "Middle East",
+   "title": "Saudi pact aims to help Yemeni residents fund treatment through Shefa",
+   "source": "https://houseofsaud.com/",
+   "date": "2026-12-16T21:13:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FMU41eXQ0dFNjVHZZNmUyNUhDeFM2MFZSRTIzODRNUjlsNC1vLVVjQWoxSThtWUpZYS1oUU5MTElnRWFJOTZ5VUt4V2pER0dpX0VvMmxibXEybER0QUVzUzVDQW80R2gwRDV3Smw5MDNRYlNITExobUtkQQ?oc=5",
+   "summary": ""
   },
   {
    "tag": "Guidelines",
@@ -66,11 +74,51 @@
    "summary": ""
   },
   {
+   "tag": "WHO",
+   "title": "Taiwan NGO's policy recommendations included in WHO toolkit",
+   "source": "Focus Taiwan",
+   "date": "2026-12-13T11:11:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PVHNBbmhlamNHWEUyb1pYZWtVOGZmUWRXY3R0eV9xQTZXM0N5czQ5bTNKSGFJZk1fTEpRWTVSczlJYmJ6ZUZGLTcwNUoxNEZDREM4YWRB?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Drug safety",
+   "title": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "date": "2026-12-15T07:34:39+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMalhDUWhnTGRYQmtlbzRCR3Q4Wkg2d1Z4aW9tMTF1bllVVGgydGVYY0lJUzJNUdIBoAFBVV95cUxPYTdaNm5iZ0kwc1FQWGp3VEhrQTNIWlBtVmxselFYTDRicXhZUGlQN1RBWHRWOWNVVkNMbGdnT1FoMWNyTmdraV9zRmtVaXJMdDhMZ21GMVFsTk5GVU83NVZncXRvbnN1b0V4LUJwY2JTbDlFcngxOW9RRlo3QnlxcjVDY0FYNnZPYWk2VVUwMTFYT1dEb3dYeWY2ajhuV2U2?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Jordan",
+   "title": "Jordan Advances Regulatory Reliance Framework to Accelerate Drug Approvals",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-12-09T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczRPLXFJUmFJWFM5YmJIVnN2c04wc2t0QnZzVVRBbF9HVUdJdUlIbjYxZ1huQnVPcUhIUlNUYmZ4MGdyZ0NpZ2wxOGlwellvZU4wTWFfY3FRYTV6b01lbVhONUE0Zy0zUERjNnMwMk9xd0dpYkN5b3dqZC1CS3NTeF9nb01RQXFXZVNHa3BtQnNoU0VnejlRMEFBaUZ3Y1ZzOXYxR093WnE3Yl9sZWViUGMyQQ?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Low Levels of a Common Mineral Tied to Clots in Diabetes",
+   "source": "Medscape",
+   "date": "2026-12-17T07:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/low-levels-common-mineral-tied-clots-diabetes-2026a1001cni?src=rss",
+   "summary": "A Scottish study shows that low magnesium is common in participants with diabetes and is linked to a higher risk of developing deep vein thrombosis and retinopathy. Medscape News UK"
+  },
+  {
    "tag": "Middle East",
-   "title": "Saudi Arabia sets conditions for citizens who want to marry foreign nationals",
-   "source": "Legit.ng",
-   "date": "2026-12-14T12:29:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ3JOcWp2NE1hLW43TWVBRnQzNHRxdmY1VUkwLUgwMmpSR1J3NTFwUy1JRzNNOEQyY1M2c1dIakc5X1pXY0llWmU0eDB5cFFqTExCcWFoS00tUFlia21YdTVwRG9GOF9BVm9PaTl0QWRESWxmSlFxZlVkcFJ6OVdZZV8za0NUOEhlMUY5SnJGWGVZR2k1cXFSZEVIeWhkVEkxb3pzbnhKN0JfWkFx?oc=5",
+   "title": "Third meeting of the Eastern Mediterranean Region Health Financing Taskforce",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-12-15T14:41:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeG1KZDNuNHdrZXZwNUw5Q2JvcHhySjZjSm5oS2kzem5IclNyblBtT2ZSTG13Z08wLVdIN1N6aTI0OTEtNG5oUDVrTl9ZOWttOUhONnR3MC16dWpWYWVPeF8yZ19IczA4U3FocFFrYlBPVHlzaGcwSjhIQTgybDljdTlRcTdsTjlkaWJQclVpVHlNc1dfVnE2dnFtd3hxWlpIY0JCZ0VWWnJDVU1McW5KNkZXSk4wUDBh?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "Primary school students should avoid social media use, health dep’t advisors say in updated screen time guidelines",
+   "source": "Hong Kong Free Press HKFP",
+   "date": "2026-12-15T23:30:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZUc2VFQya09VYV9Ia3p6Vk16Wmg0S3dYMFJYSkFYZjhPS0NaVWRQd3JWUElVc0YxeXpiQkFEdkdOUE5ZRGZwS1FqMjlXb1RmbllQdzZXcVdnRmJHa3d0OGJJcW9seV9pbVNQSlg1U1c4NzNkMkZGUHkzb0lVUENFaUFOb0lhTTczWXlPRmp4RWVjVDlVZXJmNFFvQ3VpdUk2U3pUZEQ5OHJYTWVSY3Zid3k0TGQ1bk1aX3VwVDVfWnNuZGdlVmhZZTNldXFuZndBYTh3Z1FSd1FuREdzaGpOSg?oc=5",
    "summary": ""
   },
   {
@@ -91,34 +139,34 @@
   },
   {
    "tag": "Jordan",
-   "title": "Jordan Advances Regulatory Reliance Framework to Accelerate Drug Approvals",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-12-09T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczRPLXFJUmFJWFM5YmJIVnN2c04wc2t0QnZzVVRBbF9HVUdJdUlIbjYxZ1huQnVPcUhIUlNUYmZ4MGdyZ0NpZ2wxOGlwellvZU4wTWFfY3FRYTV6b01lbVhONUE0Zy0zUERjNnMwMk9xd0dpYkN5b3dqZC1CS3NTeF9nb01RQXFXZVNHa3BtQnNoU0VnejlRMEFBaUZ3Y1ZzOXYxR093WnE3Yl9sZWViUGMyQQ?oc=5",
+   "title": "Health Access and Utilization Survey (HAUS) 2026 among \"Syrian refugees living in host communities\" - Jordan (October 2026)",
+   "source": "ReliefWeb",
+   "date": "2026-12-02T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdndycEhYbUFTRFdNVFBrbkRDRmpYZ0dvUFlBbi1aclZZalF0ei1vN3BjNi04cG1CZE16S0NQbTdzNVRZNnlkZjg5ZUxpRVRZT3JFSnloNVBRR1ZnTm84MHNqWWw5YWNoa19QeGhWLVVGQVBzSThqa1BCNGlRNDhFdUJDU1daWEJmYVduM2RoSzBlYkNZMTJSZE1vYTFxN3ZGd1FReWNVSWNjNTNlNjd3ZXZ3Z2pTcFZHNXJLTjdrVVRyV1pNeENNWFpYN09IUWZVcTFza1ExdkdPVnhCOXFibHNR?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Dermatologic Therapies May Clear ICI Side Effects on Skin",
+   "title": "High-Normal Albuminuria Can Predict Kidney Decline in T2D",
    "source": "Medscape",
-   "date": "2026-12-17T00:47:19-05:00",
-   "link": "https://www.medscape.com/viewarticle/dupilumab-and-topical-ruxolitinib-may-clear-skin-side-2026a1001d09?src=rss",
-   "summary": "Independent prospective studies support a biologic and a JAK inhibitor for treating skin reactions related to immune checkpoint inhibitors, with a potential anticancer effect linked to the biologic. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Primary school students should avoid social media use, health dep’t advisors say in updated screen time guidelines",
-   "source": "Hong Kong Free Press HKFP",
-   "date": "2026-12-15T23:30:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZUc2VFQya09VYV9Ia3p6Vk16Wmg0S3dYMFJYSkFYZjhPS0NaVWRQd3JWUElVc0YxeXpiQkFEdkdOUE5ZRGZwS1FqMjlXb1RmbllQdzZXcVdnRmJHa3d0OGJJcW9seV9pbVNQSlg1U1c4NzNkMkZGUHkzb0lVUENFaUFOb0lhTTczWXlPRmp4RWVjVDlVZXJmNFFvQ3VpdUk2U3pUZEQ5OHJYTWVSY3Zid3k0TGQ1bk1aX3VwVDVfWnNuZGdlVmhZZTNldXFuZndBYTh3Z1FSd1FuREdzaGpOSg?oc=5",
-   "summary": ""
+   "date": "2026-12-17T07:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/high-normal-albuminuria-can-predict-kidney-function-decline-2026a1001cpj?src=rss",
+   "summary": "In patients with type 2 diabetes and normal kidney function, urine albumin-to-creatinine ratio levels at the higher end of the guideline-defined normal range are tied to a faster kidney function decline, a longitudinal study finds.…"
   },
   {
    "tag": "Middle East",
-   "title": "Gulf Health Care Shifts Focus to Specialist Treatment",
-   "source": "Newsweek",
-   "date": "2026-12-08T10:06:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3BiT2lURGc3QjlWNkp3aGplek14WC1EYmFONXlueklHWk5XUE9BZ0Q0RWVqVFdDZHJqWno2MXZ1X3c3RFlnbjNGTDNremV2c2VNM0tKVVVSRndBTFZkbmV4TjkxZmFKdUhhdmM0UGhQazNSTUxXU3J0ZkR5d0lHek85U1ltRnN0WVdSR1hpWjM?oc=5",
+   "title": "Saudi Arabia sets conditions for citizens who want to marry foreign nationals",
+   "source": "Legit.ng",
+   "date": "2026-12-14T12:29:57+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ3JOcWp2NE1hLW43TWVBRnQzNHRxdmY1VUkwLUgwMmpSR1J3NTFwUy1JRzNNOEQyY1M2c1dIakc5X1pXY0llWmU0eDB5cFFqTExCcWFoS00tUFlia21YdTVwRG9GOF9BVm9PaTl0QWRESWxmSlFxZlVkcFJ6OVdZZV8za0NUOEhlMUY5SnJGWGVZR2k1cXFSZEVIeWhkVEkxb3pzbnhKN0JfWkFx?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "How Heart Disease Risk Differs Between Men and Women: New Guidelines",
+   "source": "Healthline",
+   "date": "2026-12-12T16:02:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5",
    "summary": ""
   },
   {
@@ -130,43 +178,35 @@
    "summary": ""
   },
   {
-   "tag": "Drug safety",
-   "title": "FDA sets up new safety council to keep tabs on approved vaccines, cell and gene therapies",
-   "source": "Fierce Pharma",
-   "date": "2026-11-20T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVVVDenY0WlUwQjJqTVd5Mjc0VzNfdWMtUUNCYTJZZTE5TUFJOUdFeGU3ZkhZeTNtTFlhUmh0RE1wYjRCd2UwQUJ3OXYwU3c5Rk1HQ0w3WW9lWXFIWkdWeVMwY2MwaHNHU1RJUXYzYjdmUU84WUtZd1QwNGY0Vnlsa3kxU3J5djhfc3ZzQ2RyeDJfQ0NlZE1qOWtrUWVwb29hS2FyU19MaVJDYTRwMHRWMnd4TWlxN3c0d0pBcmJ4QWY0THlk?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "Jordan",
-   "title": "Health Access and Utilization Survey (HAUS) 2026 among \"Syrian refugees living in host communities\" - Jordan (October 2026)",
-   "source": "ReliefWeb",
-   "date": "2026-12-02T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdndycEhYbUFTRFdNVFBrbkRDRmpYZ0dvUFlBbi1aclZZalF0ei1vN3BjNi04cG1CZE16S0NQbTdzNVRZNnlkZjg5ZUxpRVRZT3JFSnloNVBRR1ZnTm84MHNqWWw5YWNoa19QeGhWLVVGQVBzSThqa1BCNGlRNDhFdUJDU1daWEJmYVduM2RoSzBlYkNZMTJSZE1vYTFxN3ZGd1FReWNVSWNjNTNlNjd3ZXZ3Z2pTcFZHNXJLTjdrVVRyV1pNeENNWFpYN09IUWZVcTFza1ExdkdPVnhCOXFibHNR?oc=5",
+   "title": "Doctors Without Borders Marks 20 Years of Reconstructive Surgery Hospital in Amman - The Jordan News Agency",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-11-30T17:14:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjJra01kdzEzR1lDRUVmWXYtdmV2WGtTM2twS2NoMk5FZ1RfQ1pBdjdaTW1kZHVtVkFCZXVhbGN4MVp4WFZVMHlVTnk4R2NMeS1NZHhlb3VZWVhyWk0xaUJRRUVnbnFncGpUMjB4aG4tR1o3SF9ZWmFVX0g3NGFteFJzbU0tUm9RU3BjOTBqVl9NLVQ3TXJTSFRfMDRSMXdGeVk4LTJIMUwtSjVMbWt1LQ?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "AI Evaluation Lab Aims to Assess Digital Health Tools",
+   "title": "IL-23 Inhibitors Tied to Higher Risk for MACEs in Psoriasis",
    "source": "Medscape",
-   "date": "2026-12-16T23:57:22-05:00",
-   "link": "https://www.medscape.com/viewarticle/ai-evaluation-lab-aims-assess-digital-health-tools-2026a1001d04?src=rss",
-   "summary": "The Canadian Medical Association and Women’s College Hospital in Toronto have announced a new initiative to evaluate AI and digital health tools used in primary care. Medscape News Canada"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "How Heart Disease Risk Differs Between Men and Women: New Guidelines",
-   "source": "Healthline",
-   "date": "2026-12-12T16:02:55+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5",
-   "summary": ""
+   "date": "2026-12-17T07:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/interleukin-23-inhibitors-linked-higher-risk-major-adverse-2026a1001d0e?src=rss",
+   "summary": "Interleukin-23 inhibitors are linked to a higher risk for major adverse cardiovascular events than TNF inhibitors in patients with psoriasis, a French cohort study shows. Medscape News UK"
   },
   {
    "tag": "Middle East",
-   "title": "Kuwait bans perfumes, tobacco and power banks from hospital patient rooms",
-   "source": "Gulf News",
-   "date": "2026-12-06T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd05KN1p3eGZVb1ItNHNSTU5Zd1lycWsxbmlKSVJYbDhaYlNVSWVkME5WTHZubjFITGI5MF9PQkxSRHRkcmZhUGQwSEVTaFJCdVpPblI4RlJ0WDVLYmFPZGptMzZnb0RQUW0wN0k1NHVfUzBPZXhaRElKUXpYQ2hnMmctdXJScmdlVHY3VnpOS3NuOFRSanJtYkZmOU9JdXRZMThBZ1hHN3NTQ2s0T25vUVNyOFZlLVZBSDdDUjFNVHPSAdYBQVVfeXFMUFdPaWpwbERIelNHTGxqMTh6ZUh3YmtJMllxQ3hyNkpkNGFRd1BRQl9fNXFDNnFkS2hsSU9fczI4TmVYM0w0OWpqUVM2aTEzMEVxdmw2X2hkYnU2amZEQnlIbXROdW5fY21SdTl1dlg1UE5USnFyTXctYno0VHExQXJjR3lwdTliUnJ0X1ZFOEFMaTRGY3Q3aE04TzJ6NWlzN3BPZUtJZDRXNFlDQVUwZ3BqcnhXQzNFZ1lEMW5vc1FxeEtzclJvSzRjSG51Q3RiY0hGTG1Rdw?oc=5",
+   "title": "WHO and Ministry of Public Health Strengthen Lebanon’s Pharmaceutical Regulatory System",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-12-10T19:21:25+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ3dScUtNQUl4TExvM3U5emt1R1dsX1V3bE9nSzR4djRCMkwwZy1OSnJOd01PdkZLcVYtMi1MTHZjc0RHd0trN0dhNnVPTm5pblZfZ3ZVRnBDQ1F2ZWZGdDdMaFBmX20zdlkya3JZMlVDTFZvZ2duekh1cUh3UC1oSnlpa0FMREhhNUd2LUlicS1sMWVHZHQySW9zcGRJN1Q2ckYtOU1RZm12WHFPV2VsZ3hIbnN3c2J6ZlF5SHJNeDJKcGZNLTAtRS1QS2ZKZw?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "New US heart guidelines add blood pressure checks starting at age 3",
+   "source": "MLQ.ai",
+   "date": "2026-12-12T11:22:36+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFVRcXN3cUpHMV9jV1FjS1JWVUxTVWxFYUotaWlQV29pYVNKYTFXNzVBelVkckNNNHMwUm55YkxlVVpTY1VHS3ZsLTdFdU82Yzd5LTBJQkZhNjlISTlIQzRYdEZWM3MtWVpnVGpxQWJPTW50TF85VTdoTXg0dTE3ZGQxQlAtSlRfa19KYWg4UE52UkE0TzJVcw?oc=5",
    "summary": ""
   },
   {
@@ -187,26 +227,26 @@
   },
   {
    "tag": "Family medicine",
-   "title": "5 Ways to Reduce Missed Appointments",
+   "title": "Upfront Camizestrant Fails to Improve PFS in SERENA-4",
    "source": "Medscape",
-   "date": "2026-12-16T23:16:22-05:00",
-   "link": "https://www.medscape.com/viewarticle/5-ways-reduce-missed-appointments-2026a1001d05?src=rss",
-   "summary": "Missed visits leave clinical time unused and can delay care for other patients. Timely reminders, flexible scheduling, and practical support may help practices prevent them. Medscape News Europe"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "New US heart guidelines add blood pressure checks starting at age 3",
-   "source": "MLQ.ai",
-   "date": "2026-12-12T11:22:36+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFVRcXN3cUpHMV9jV1FjS1JWVUxTVWxFYUotaWlQV29pYVNKYTFXNzVBelVkckNNNHMwUm55YkxlVVpTY1VHS3ZsLTdFdU82Yzd5LTBJQkZhNjlISTlIQzRYdEZWM3MtWVpnVGpxQWJPTW50TF85VTdoTXg0dTE3ZGQxQlAtSlRfa19KYWg4UE52UkE0TzJVcw?oc=5",
-   "summary": ""
+   "date": "2026-12-17T06:57:10-05:00",
+   "link": "https://www.medscape.com/viewarticle/upfront-camizestrant-fails-improve-pfs-serena-4-2026a1001d3c?src=rss",
+   "summary": "Adding camizestrant to palbociclib did not significantly improve PFS over anastrozole plus palbociclib, despite fewer ESR1 mutations detected at disease progression. Medscape Medical News"
   },
   {
    "tag": "Middle East",
-   "title": "Qatar steps up efforts to build inclusive healthcare | Gulf Times",
-   "source": "Gulf Times",
-   "date": "2026-12-03T21:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEpOeUw4djZzM2hwSnNBZVZBNG9TZzFzSE84c0ZVeVROOTgwZmRmbTdhU2p1ZjZLMjktSHZYbmdkX204RnY1akoxWEVldlk5UEx6TlpOcTNfSXhTZkN6eU02Vi1ydjJRUkVVUTdEYm5jMlNpN1BaamhxaUpDakV3elU3UzYwM1VjYXUwZ2k2X2dZS3Rhdm85eEQ3alNmYmEtaHfSAacBQVVfeXFMT2pvWHpLVzhDSmRpMldzd2VhMndndFI1YUEwWGpMak9aeXN2bDAyZzhFbXV1bWRUajZ4SXNtbFE0T3J1QzJJN0pIRlo1Q0FqazdRTUpQTlVqNmRSZkkzR205SkxSV052aExLUkRYTzhzbzZZNUVLWUhiRzBMVUVZTWJOU0RlQTB3UkJhZ01jSVpWa2FFbFpzMFd1U09iOUxUNUNXZ3pJeU0?oc=5",
+   "title": "Palestinian Health Ministry reports 74,826 deaths in Gaza",
+   "source": "سانا",
+   "date": "2026-12-10T13:18:50+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uNWxQc1l4ZFRTY1Ryb0ljTG4wTEtOTW05cld5cHV0ZzBPdU5xeGpiaUJ2aGxrT2FZRkdTaWhsTjFxWkZtZkFUSlVVY2NKb0It?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "ACC/AHA Updates Cardiovascular Prevention Guidelines for 2026",
+   "source": "Patient Care Online",
+   "date": "2026-12-11T17:50:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUGJ0dkVCck42a1EzcVZQX2hMY3NQeGV6bTdqVlhTSm9aajZySjlxX2M0VUhyR2FwbXhKU05TMVJiTWY0cXN2blhibWt4Sl9xaGJZd29UV2EzeGowWEFEaTlsaDNNcG83cEVKRzNma2NTUWVhWFhBU05jVWw1WmJhc0ZaV0dmYnd3OUhnSC1tOUczUllsTU44LTdfczlCdEtQbkE?oc=5",
    "summary": ""
   },
   {
@@ -223,46 +263,6 @@
    "source": "وكالة الانباء الاردنية",
    "date": "2026-11-26T08:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVRGM3RrVWRzX2xBZDRTZS1ENEVnWXZYMXBGeEdjRVVNYnhxQ0wwS2VEcmNadVpZU3RRQnZVazhtTEZER2xZa2JySjF0MzQ3TldqVkRDZm1sUzlVcWpnMUxCRkUzUllHMWd4SzlwRFRUSlBFay1pcDgzeXZvY3BsX3NMRk5NXzNYOU9qMEtULVdMak9sUXNfX2ZsYUE?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "10 Requirements Set Guardrails for AI Use in Medicine",
-   "source": "Medscape",
-   "date": "2026-12-16T21:46:05-05:00",
-   "link": "https://www.medscape.com/viewarticle/10-requirements-set-guardrails-ai-use-medicine-2026a1001czu?src=rss",
-   "summary": "AI training may need a larger place in medical education as clinicians learn to assess generated recommendations, recognize limitations, and retain core professional skills. Medscape News Europe"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "ACC/AHA Updates Cardiovascular Prevention Guidelines for 2026",
-   "source": "Patient Care Online",
-   "date": "2026-12-11T17:50:19+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUGJ0dkVCck42a1EzcVZQX2hMY3NQeGV6bTdqVlhTSm9aajZySjlxX2M0VUhyR2FwbXhKU05TMVJiTWY0cXN2blhibWt4Sl9xaGJZd29UV2EzeGowWEFEaTlsaDNNcG83cEVKRzNma2NTUWVhWFhBU05jVWw1WmJhc0ZaV0dmYnd3OUhnSC1tOUczUllsTU44LTdfczlCdEtQbkE?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Middle East",
-   "title": "MOH mobilises over 200 medical staff for F1 Bahrain GP",
-   "source": "The Sun Malaysia",
-   "date": "2026-12-03T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tbmxGOE91eDU2TjdfYVpCMV9XZzJxdzJfSlo3T1NYX001b1VJV2xQM29nT3VaYnlOY1c1bXpwT2pSSDBWNmRHd2tIdXNfd0I5M1dpVll5OWlHcGhwV3JOUFVLSTkwa1FMMzhCaWtuX19mNl9DZWdLX0dlRkNENnM?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "WHO",
-   "title": "WHO-Recommended Tuberculosis Treatment Shows Comparable Efficacy and Safety in South Korean Patients",
-   "source": "뉴스1",
-   "date": "2026-11-27T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5namlUM2dqOWk4elpVWUFpTnBZaFUzNk1yc0pJVVlReFl6ZmtidGZ4RkV3WHdKMFZWSjgtYW1Ga3FnSWVaRWZXTmNDbElxVlBYeDlicTJB?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Drug Regulator Warns Against Routine Use of Combination Injections for Colds, Flu - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-11-21T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWjZYRTNTTmE3Mkw3bm1wSHlrN2FDMjItMDFYaDd3LXAzeWJmbjY3VGdqY0FlLUZwcmp2NTBlSndZOGZmN0Y5UjFwUk9BM1FlV2todDVjem5PTlA2QkozQVN3YkhMMDM4TEVqcmd1a1NFYTY4eUl6ejdqNzdUREYzZHFBX09fYVdfc1pFY09XWWJ3b1RrV0c2c0d3MndtekE4UXpkN1JJZ3pjZVhWTlE?oc=5",
    "summary": ""
   }
  ]
