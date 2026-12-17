@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-16T18:58:49+00:00",
+ "updated": "2026-12-17T00:57:35+00:00",
  "items": [
+  {
+   "tag": "Guidelines",
+   "title": "Vera Health Integrates American Society of Clinical Oncology Guidelines -",
+   "source": "HIT Consultant",
+   "date": "2026-12-16T21:55:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGlhVF9Ub1ZXNmNTdnpiZUVqSUl6dU1DTTNITDRIeVdSVk5UbVFjZEE3VUx5UEQwYXpveGNsbmpDTWYxdW9TUHBHbDZYSE5hRHdxVmhRc01TekdaN0hSaUg5NkVHOXloZm1SaldPcFZmQ1ZGRV9WX2hnRGdqRWZnNGFkZnJFbmVpOExaM0RmeDN0STJldzBsLWNCUmYwcGpJWUtqWC11M3pmdjg?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Middle East",
+   "title": "Saudi pact aims to help Yemeni residents fund treatment through Shefa",
+   "source": "houseofsaud.com",
+   "date": "2026-12-16T21:13:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FMU41eXQ0dFNjVHZZNmUyNUhDeFM2MFZSRTIzODRNUjlsNC1vLVVjQWoxSThtWUpZYS1oUU5MTElnRWFJOTZ5VUt4V2pER0dpX0VvMmxibXEybER0QUVzUzVDQW80R2gwRDV3Smw5MDNRYlNITExobUtkQQ?oc=5",
+   "summary": ""
+  },
   {
    "tag": "WHO",
    "title": "WHO Health Emergencies EPI-WIN webinar: Epidemic of Ebola Bundibugyo virus disease (BVD): what WHO’s updated recommendations mean for countries",
@@ -10,20 +26,12 @@
    "summary": ""
   },
   {
-   "tag": "Guidelines",
-   "title": "AI Could Speed Guideline Evidence Reviews, but Human Checks Remain Essential",
-   "source": "Bioengineer.org",
-   "date": "2026-12-16T13:51:22+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTWlER1hQMEdmYVN3VFBZWlI3U243VXZhc1FWSnpxNU5aMFMyU0x2bjZhaW16YTc2N2tibkdFaVl5Mmt4dVk0elVjZFNaZ2x2R1BRdVVXSWtaazFweTZRWVRHRVNXRnA5YlZpanZzR002WmdoUktQSmNnYlREN3BvQlN4bWxwS1RuaktVOEZxazNOSHJtN2R4OEVwUXF6QTNYVkE?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "Family medicine",
-   "title": "Stimulant-Involved Overdose Deaths Rise Among Older Adults",
+   "title": "Guselkumab Shows Promise Even in Ileum-Only Crohn's",
    "source": "Medscape",
-   "date": "2026-12-16T10:09:42-05:00",
-   "link": "https://www.medscape.com/viewarticle/over-decade-stimulant-involved-overdose-deaths-rise-among-2026a1001cwo?src=rss",
-   "summary": "Deaths involving stimulants, alone or with opioids, rise among US adults aged 65 or older, and non-Hispanic Black men face the highest mortality, a study finds. Medscape Medical News"
+   "date": "2026-12-16T14:23:17-05:00",
+   "link": "https://www.medscape.com/viewarticle/guselkumab-shows-promise-even-ileum-only-crohns-2026a1001cus?src=rss",
+   "summary": "Patients with Crohn's disease are more likely to reach clinical remission on guselkumab than on placebo, whether the ileum, colon, or both are affected, a post hoc analysis shows. Medscape Medical News"
   },
   {
    "tag": "Drug safety",
@@ -42,6 +50,14 @@
    "summary": ""
   },
   {
+   "tag": "Guidelines",
+   "title": "AI Could Speed Guideline Evidence Reviews, but Human Checks Remain Essential",
+   "source": "Bioengineer.org",
+   "date": "2026-12-16T13:51:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTWlER1hQMEdmYVN3VFBZWlI3U243VXZhc1FWSnpxNU5aMFMyU0x2bjZhaW16YTc2N2tibkdFaVl5Mmt4dVk0elVjZFNaZ2x2R1BRdVVXSWtaazFweTZRWVRHRVNXRnA5YlZpanZzR002WmdoUktQSmNnYlREN3BvQlN4bWxwS1RuaktVOEZxazNOSHJtN2R4OEVwUXF6QTNYVkE?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Middle East",
    "title": "Third meeting of the Eastern Mediterranean Region Health Financing Taskforce",
    "source": "World Health Organization (WHO)",
@@ -51,27 +67,19 @@
   },
   {
    "tag": "WHO",
-   "title": "8 in 10 Koreans Drink Less Water Than WHO Recommends",
-   "source": "Seoul Economic Daily",
-   "date": "2026-12-15T14:30:06+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQlpDNkV0bmhqeFNhWU5HNjIySkd1QmF1T2RHUlFKT1pFbWJZM0FvcTRrbG1SSlRpWDRpTFlyb2c0Nm1uQXU4eV94RFBHTnJZVzk2UXdDcG9GNlhVSklzNXc0MkdZbTZRaWVNYzgybmNfYXpwNUktTm53c19FQTJkRDctT3VGWjlITXRDMkJEeEJrYUczbGVOWVNXcw?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Barrett's Esophagus Surveillance - Updated AGA Guideline",
-   "source": "Gastroenterology & Endoscopy News",
-   "date": "2026-12-16T10:57:56+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWTl2QUlrNXlXRjQtQng4dXlQTFA4SVo5aEdvM3htdVVrNThnRlk4RWQyNkhvQmNfZ2ZYRWp4R0R3R213T1FycFBldFlObFBhdzEwTUhiR1ZfMWZnVm1VdC1neEZvUEx2X0I0UnpmbnA5cFc4dmVFOUh0RTFCUTNiMVA3N09zZm9qY3N2SXEtSTdvdmtpeG1EQTVKOWtERkd0dlhfUkNMR01ybTMwcWJYdmVXQkI2aDlaZ3ZNbEpGYXZZMGdx?oc=5",
+   "title": "Patients in Indian clinic were well served by standard WHO-recommended HIV treatment, McGill study finds",
+   "source": "McGill University",
+   "date": "2026-12-01T20:32:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQVhLZzQyRmdjVkpOakxocFI5OGVKZ3ppdC1HZXFKbTNsRC1aYXdMMVh0T2xCX3owcWhlNlpmVkhNNkk1SnVSYTBjX2F1MGZ2dzNZU0xxV1M0a3lSV2s5NHBiQkhYUVlocVRCdHE1Rm93aWFUWEZTVW0yWWM0YWhINEJOVmkyNVJfemtLMTlzcDNmYjl2NEtBcjdMR2VIa0dwcW9vcHlRUmpFSEh5d0hQc0tFUzl6ckVvYWplRVJQYjl6aUJQVkQ0OU1oejd0NmM?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Regulator Acts on Norfolk Hospital Training Concerns",
+   "title": "Stimulant-Involved Overdose Deaths Rise Among Older Adults",
    "source": "Medscape",
-   "date": "2026-12-16T09:22:57-05:00",
-   "link": "https://www.medscape.com/s/viewarticle/regulator-acts-norfolk-hospital-training-concerns-2026a1001cwb?src=rss",
-   "summary": "The GMC says racism and misogyny concerns went unaddressed at a Norfolk hospital, and NHS England has paused general surgery placements. Press Association"
+   "date": "2026-12-16T10:09:42-05:00",
+   "link": "https://www.medscape.com/viewarticle/over-decade-stimulant-involved-overdose-deaths-rise-among-2026a1001cwo?src=rss",
+   "summary": "Deaths involving stimulants, alone or with opioids, rise among US adults aged 65 or older, and non-Hispanic Black men face the highest mortality, a study finds. Medscape Medical News"
   },
   {
    "tag": "Drug safety",
@@ -90,6 +98,14 @@
    "summary": ""
   },
   {
+   "tag": "Guidelines",
+   "title": "Primary school students should avoid social media use, health dep’t advisors say in updated screen time guidelines",
+   "source": "Hong Kong Free Press HKFP",
+   "date": "2026-12-15T23:30:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZUc2VFQya09VYV9Ia3p6Vk16Wmg0S3dYMFJYSkFYZjhPS0NaVWRQd3JWUElVc0YxeXpiQkFEdkdOUE5ZRGZwS1FqMjlXb1RmbllQdzZXcVdnRmJHa3d0OGJJcW9seV9pbVNQSlg1U1c4NzNkMkZGUHkzb0lVUENFaUFOb0lhTTczWXlPRmp4RWVjVDlVZXJmNFFvQ3VpdUk2U3pUZEQ5OHJYTWVSY3Zid3k0TGQ1bk1aX3VwVDVfWnNuZGdlVmhZZTNldXFuZndBYTh3Z1FSd1FuREdzaGpOSg?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Middle East",
    "title": "Saudi Arabia sets conditions for citizens who want to marry foreign nationals",
    "source": "Legit.ng",
@@ -99,27 +115,19 @@
   },
   {
    "tag": "WHO",
-   "title": "WHO now recommends hearing aids as part of dementia prevention",
-   "source": "BurlingtonToday.com",
-   "date": "2026-12-06T15:03:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0dTb1E0RzFQWld3X29ndmpiVzZWWTJZQjZRdnBDSk5FMGFNWWNjWVRwMHRKYmpZMHE4WVE0dUxKeWVBVjI4MjVncC12T0VEUnY5WEJfb3VSTkJnUGRqVzJMVW5YLWJaczdycDVqOVdjV3NEWFZlUHRXLU9pdFJncVVIanpSczBCM0xkYmtkQnJMX3NWNkg3WVBCLUhxTm5jcVFaejlVWQ?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Vera Health Includes American Society of Clinical Oncology Guidelines",
-   "source": "Vera Health",
-   "date": "2026-12-16T08:04:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vY0VwM21UbEgwR2x5MlE3M3lOS051TUhBdGg4MVZudnpSdmVHQzJPOEQ5cmtyOEJJR1ZWMjk1MHhvZG1wOTlEQkZqenAxNWFvYnBBcm1IUzN5STg4Z2tWNXRBNlh4aEpVOWc?oc=5",
+   "title": "Evaluation of WHO Emergency Health Guidance Reveals Strengths in Recommendations and Topic Focus",
+   "source": "Bioengineer.org",
+   "date": "2026-11-28T20:53:36+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ3NpMUw5S2FYNFFSTHBWVFlVdHpqZGFpV1RfSDNsTi01TnZITnZLekI5dmZ2QXIwOHVyY3hVWjJfY0tmNVdIUTJhQkE5ZU9OSWlsS2Iyd3R6d25SSG5BM2tuT2hSTFhHZkZRa3U0TS1mbFk1NlpoTlVmM1JZVmRvRTBXRjdKN05QdWdFMkxVNmJHcUgzWEhHRHNCZkJWUlZGUmNoMDFoaHJ6dmJiXzNDUjVqemlSaGtOOUNiTFRB?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Have Yourself a Medical Little Christmas",
+   "title": "Regulator Acts on Norfolk Hospital Training Concerns",
    "source": "Medscape",
-   "date": "2026-12-16T09:09:55-05:00",
-   "link": "https://www.medscape.com/viewarticle/have-yourself-medical-little-christmas-2026a1001cju?src=rss",
-   "summary": "A lighthearted video gift from all of us at Medscape to all of you in the trenches. Medscape Medical News"
+   "date": "2026-12-16T09:22:57-05:00",
+   "link": "https://www.medscape.com/s/viewarticle/regulator-acts-norfolk-hospital-training-concerns-2026a1001cwb?src=rss",
+   "summary": "The GMC says racism and misogyny concerns went unaddressed at a Norfolk hospital, and NHS England has paused general surgery placements. Press Association"
   },
   {
    "tag": "Drug safety",
@@ -138,6 +146,14 @@
    "summary": ""
   },
   {
+   "tag": "Guidelines",
+   "title": "Guideline Weighs Evidence for Treating High-Risk Multiple Myeloma",
+   "source": "Bioengineer.org",
+   "date": "2026-12-13T14:06:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVBJdlBRZWZPM2xpWlBTYUc1ak9hVkJIVkZuRW1tNXFJTXNHVVdzM3BhZWpKUFFIMTBvakZ6NkZxVVFYU182U1AzMExwbTlESWhLZHM1OFhmOEd4bGhDajYxZmJCLWRWSG1lc2Utbnl1Xy0wb2pqbnZydmRna0lrNU5GNWtOZFhOQUZPbzdoUlg1bGtR?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Middle East",
    "title": "WHO and Ministry of Public Health Strengthen Lebanon’s Pharmaceutical Regulatory System",
    "source": "World Health Organization (WHO)",
@@ -147,27 +163,19 @@
   },
   {
    "tag": "WHO",
-   "title": "Patients in Indian clinic were well served by standard WHO-recommended HIV treatment, McGill study finds",
-   "source": "McGill University",
-   "date": "2026-12-01T20:32:29+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQVhLZzQyRmdjVkpOakxocFI5OGVKZ3ppdC1HZXFKbTNsRC1aYXdMMVh0T2xCX3owcWhlNlpmVkhNNkk1SnVSYTBjX2F1MGZ2dzNZU0xxV1M0a3lSV2s5NHBiQkhYUVlocVRCdHE1Rm93aWFUWEZTVW0yWWM0YWhINEJOVmkyNVJfemtLMTlzcDNmYjl2NEtBcjdMR2VIa0dwcW9vcHlRUmpFSEh5d0hQc0tFUzl6ckVvYWplRVJQYjl6aUJQVkQ0OU1oejd0NmM?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Primary school students should avoid social media use, health dep’t advisors say in updated screen time guidelines",
-   "source": "Hong Kong Free Press HKFP",
-   "date": "2026-12-15T23:30:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZUc2VFQya09VYV9Ia3p6Vk16Wmg0S3dYMFJYSkFYZjhPS0NaVWRQd3JWUElVc0YxeXpiQkFEdkdOUE5ZRGZwS1FqMjlXb1RmbllQdzZXcVdnRmJHa3d0OGJJcW9seV9pbVNQSlg1U1c4NzNkMkZGUHkzb0lVUENFaUFOb0lhTTczWXlPRmp4RWVjVDlVZXJmNFFvQ3VpdUk2U3pUZEQ5OHJYTWVSY3Zid3k0TGQ1bk1aX3VwVDVfWnNuZGdlVmhZZTNldXFuZndBYTh3Z1FSd1FuREdzaGpOSg?oc=5",
+   "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-11-27T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Higher Fetal Weight Cutoffs: Better SGA Prediction?",
+   "title": "Have Yourself a Medical Little Christmas",
    "source": "Medscape",
-   "date": "2026-12-16T08:34:25-05:00",
-   "link": "https://www.medscape.com/viewarticle/higher-fetal-weight-cutoffs-better-small-gestational-age-2026a1001cvz?src=rss",
-   "summary": "Raising the estimated fetal weight cutoff to the 30th percentile improves sensitivity for predicting small for gestational age at birth within 4 weeks of a scan, especially after 34 weeks of gestation. Medscape Medical News"
+   "date": "2026-12-16T09:09:55-05:00",
+   "link": "https://www.medscape.com/viewarticle/have-yourself-medical-little-christmas-2026a1001cju?src=rss",
+   "summary": "A lighthearted video gift from all of us at Medscape to all of you in the trenches. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -175,6 +183,14 @@
    "source": "وكالة الانباء الاردنية",
    "date": "2026-11-30T17:14:22+00:00",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjJra01kdzEzR1lDRUVmWXYtdmV2WGtTM2twS2NoMk5FZ1RfQ1pBdjdaTW1kZHVtVkFCZXVhbGN4MVp4WFZVMHlVTnk4R2NMeS1NZHhlb3VZWVhyWk0xaUJRRUVnbnFncGpUMjB4aG4tR1o3SF9ZWmFVX0g3NGFteFJzbU0tUm9RU3BjOTBqVl9NLVQ3TXJTSFRfMDRSMXdGeVk4LTJIMUwtSjVMbWt1LQ?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "How Heart Disease Risk Differs Between Men and Women: New Guidelines",
+   "source": "Healthline",
+   "date": "2026-12-12T16:02:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5",
    "summary": ""
   },
   {
@@ -187,27 +203,19 @@
   },
   {
    "tag": "WHO",
-   "title": "Evaluation of WHO Emergency Health Guidance Reveals Strengths in Recommendations and Topic Focus",
-   "source": "Bioengineer.org",
-   "date": "2026-11-28T20:53:36+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ3NpMUw5S2FYNFFSTHBWVFlVdHpqZGFpV1RfSDNsTi01TnZITnZLekI5dmZ2QXIwOHVyY3hVWjJfY0tmNVdIUTJhQkE5ZU9OSWlsS2Iyd3R6d25SSG5BM2tuT2hSTFhHZkZRa3U0TS1mbFk1NlpoTlVmM1JZVmRvRTBXRjdKN05QdWdFMkxVNmJHcUgzWEhHRHNCZkJWUlZGUmNoMDFoaHJ6dmJiXzNDUjVqemlSaGtOOUNiTFRB?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Guideline Weighs Evidence for Treating High-Risk Multiple Myeloma",
-   "source": "Bioengineer.org",
-   "date": "2026-12-13T14:06:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVBJdlBRZWZPM2xpWlBTYUc1ak9hVkJIVkZuRW1tNXFJTXNHVVdzM3BhZWpKUFFIMTBvakZ6NkZxVVFYU182U1AzMExwbTlESWhLZHM1OFhmOEd4bGhDajYxZmJCLWRWSG1lc2Utbnl1Xy0wb2pqbnZydmRna0lrNU5GNWtOZFhOQUZPbzdoUlg1bGtR?oc=5",
+   "title": "Ahead of World AIDS Day, WHO launches HIV guidance described as a “ray of hope” as Viet Nam moves towards eliminating AIDS",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-11-27T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQNW5sUnJ4MzhhLVZnbk8tMHdUdmpvUWRsWDBBcDNDMkNRUEgzZWFBendpQlRnRnlUanZkTnBUS0c5T09sc3NzaU1nejJHM0JoZmlBd25yV0dRamJ2YWtISGQ3cmhTNzRxbk1iOFBLQU0yRk1iUGxLSFVOaGpRNTdfWlhZdjBLc0RaTG5sYjZZUExHY0x5WXJub0ZTTWNVSFQ3OWt0RHZPTjJhZS1Xb0x2d0pJQk40R3F4bzBWdzJ2WFBEcUNjdWdmX0E3NndydlBXZGRWblBhS0Jub1p3Zk1waDh2SWRIMVBFbDgzek5oWHBFRkZhVXozcVVzbmlKeEhUaXFTUEwxTnVOZGFTWkwzOF9sM3B5UQ?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Sugammadex vs Neostigmine: No Decrease in Post-Op Nausea",
+   "title": "Higher Fetal Weight Cutoffs: Better SGA Prediction?",
    "source": "Medscape",
-   "date": "2026-12-16T07:47:57-05:00",
-   "link": "https://www.medscape.com/viewarticle/sugammadex-vs-neostigmine-no-decrease-postoperative-nausea-2026a1001cvp?src=rss",
-   "summary": "Sugammadex does not lower the incidence of nausea and vomiting after major abdominal or thoracic surgery vs neostigmine among adults aged 40 years or older, a secondary analysis of a trial finds. Medscape Medical News"
+   "date": "2026-12-16T08:34:25-05:00",
+   "link": "https://www.medscape.com/viewarticle/higher-fetal-weight-cutoffs-better-small-gestational-age-2026a1001cvz?src=rss",
+   "summary": "Raising the estimated fetal weight cutoff to the 30th percentile improves sensitivity for predicting small for gestational age at birth within 4 weeks of a scan, especially after 34 weeks of gestation. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -215,6 +223,14 @@
    "source": "وكالة الانباء الاردنية",
    "date": "2026-11-28T17:39:52+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDBiRzJUc3RUNDdHcFpKUldWUElKSlVVYk8tSVFYQ29oa0VXLVZjUjZmbjBpZ0tJM1lsaGN6WTRJMFE2X0JaNHZHTWxGcTRSSlhrT0dlUy1oVEZ5YVVqNGxwamUtYk42UWM0d1N2NUtJRjktRWRzTHpENXM3T0xDV3Y5S1FZQS12SzlDTlJORGVaNTZKUmZzazEwOEdoMTVlamVxMXk0UHRpcjg?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "New US heart guidelines add blood pressure checks starting at age 3",
+   "source": "MLQ.ai",
+   "date": "2026-12-12T11:22:36+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFVRcXN3cUpHMV9jV1FjS1JWVUxTVWxFYUotaWlQV29pYVNKYTFXNzVBelVkckNNNHMwUm55YkxlVVpTY1VHS3ZsLTdFdU82Yzd5LTBJQkZhNjlISTlIQzRYdEZWM3MtWVpnVGpxQWJPTW50TF85VTdoTXg0dTE3ZGQxQlAtSlRfa19KYWg4UE52UkE0TzJVcw?oc=5",
    "summary": ""
   },
   {
@@ -227,27 +243,19 @@
   },
   {
    "tag": "WHO",
-   "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
-   "source": "World Health Organization (WHO)",
+   "title": "WHO-Recommended Tuberculosis Treatment Shows Comparable Efficacy and Safety in South Korean Patients",
+   "source": "뉴스1",
    "date": "2026-11-27T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1owWnUwSHdKU01pLWVJaTg3c2RxNEF3MDZrbXVPaUpUbzNYa0pmWUJMLXIxcVFUcl92bHlUVTFZcV9mcC1iZ25hWEpMbGpWQVdqMUhsd3YzcGZoQm14dmtVRGp0cnBucFJ3dElXUEtDZklWN2RzQU5SdFVQQWFINmZXdUg1aktIWC1GZ05WTHg5MTBSVVRVMmVCLVgzZUtkUDZkMlFzUFBVOUxQNHg5d2w1dU5NXzNLV0VWSzJDUTJ1Q3BRaVFEVmdKbVdQaVBhVjRxWnhaSTNLYURBRXFR?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "New Prostate Cancer Screening Guidelines Will Have a Major Impact on VA, Other Healthcare Systems",
-   "source": "U.S. Medicine",
-   "date": "2026-12-13T01:34:15+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeTVkQU9GNjUtZ2JqVnI0TEE5eUg1UFAySk51eW13SWl2TGI3eGJ0VjQxMFdsWE5yMU9BQ2dCVE03bEhJdVZVVjlaYVdNMi1VUTJNNnFqc0I1RGRMQmFXQmJfMkdKS1FHdUtGek9uSHVGYkZQSWhJWHg4MVFaS0ZsX3VoeExTYlpuOVhteXpPVVVUWHpLQ2Ryd0djaU81WEZ1LUNDWllNUGxvelFYNkdoOTZfZVBpeFlNNFRyQ0M3Zmh4T1MyRjdFaVdsWEkxUjhwZktiekpyNnU3NDVZT0dSVXcxZy1tcS1oY3R1OEQ3VHAtaU9aM0Y2d3lzTE03a3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5namlUM2dqOWk4elpVWUFpTnBZaFUzNk1yc0pJVVlReFl6ZmtidGZ4RkV3WHdKMFZWSjgtYW1Ga3FnSWVaRWZXTmNDbElxVlBYeDlicTJB?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Eye Injections Not Tied to Worse Preemie Neurodevelopment",
+   "title": "Sugammadex vs Neostigmine: No Decrease in Post-Op Nausea",
    "source": "Medscape",
-   "date": "2026-12-16T07:32:43-05:00",
-   "link": "https://www.medscape.com/viewarticle/eye-injections-retinopathy-not-tied-worse-neurodevelopment-2026a1001ctp?src=rss",
-   "summary": "Eye injections for premature babies with retinopathy are not consistently linked to worse neurodevelopmental outcomes than laser treatment, a study finds. Medscape Medical News"
+   "date": "2026-12-16T07:47:57-05:00",
+   "link": "https://www.medscape.com/viewarticle/sugammadex-vs-neostigmine-no-decrease-postoperative-nausea-2026a1001cvp?src=rss",
+   "summary": "Sugammadex does not lower the incidence of nausea and vomiting after major abdominal or thoracic surgery vs neostigmine among adults aged 40 years or older, a secondary analysis of a trial finds. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -255,14 +263,6 @@
    "source": "وكالة الانباء الاردنية",
    "date": "2026-11-26T08:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVRGM3RrVWRzX2xBZDRTZS1ENEVnWXZYMXBGeEdjRVVNYnhxQ0wwS2VEcmNadVpZU3RRQnZVazhtTEZER2xZa2JySjF0MzQ3TldqVkRDZm1sUzlVcWpnMUxCRkUzUllHMWd4SzlwRFRUSlBFay1pcDgzeXZvY3BsX3NMRk5NXzNYOU9qMEtULVdMak9sUXNfX2ZsYUE?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Middle East",
-   "title": "Daewoong Pharma expands Nabota into Jordan and Lebanon, bringing its Middle East and N. Africa presence to 12 countries",
-   "source": "머니투데이",
-   "date": "2026-12-09T00:49:11+00:00",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wRGJNV2dLWWlZc2JfTFdkYWNETDZLckJZNHZtQXM0a1k1TDgzWnNzdXJ6RlJaenBGQ2tkMmxqcXN5eXFMdDdhdnRyY2JLYlQ4Nk5kd3JhUjdCYlNkSDBwRjBiZHZIeXZ5b2FOWTNB?oc=5",
    "summary": ""
   }
  ]
