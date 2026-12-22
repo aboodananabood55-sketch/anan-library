@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:09:39+00:00",
+ "updated": "2026-12-22T01:32:53+00:00",
  "items": [
   {
    "tag": "WHO",
@@ -19,11 +19,19 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Medicare Physician Pay Gets a Year-Long Reprieve",
+   "title": "FDA Approves Lohypto for High Blood Pressure",
    "source": "Medscape",
-   "date": "2026-12-21T11:44:26-05:00",
-   "link": "https://www.medscape.com/viewarticle/congress-blocks-some-medicare-physician-pay-cuts-2027-2026a1001djy?src=rss",
-   "summary": "A provision in a federal bill will ease cuts in base rates used in the Medicare physician fee schedule. Medscape Medical News"
+   "date": "2026-12-21T15:27:28-05:00",
+   "link": "https://www.medscape.com/viewarticle/fda-approves-lohypto-high-blood-pressure-2026a1001dla?src=rss",
+   "summary": "Lohypto is approved for adults whose high blood pressure remains uncontrolled with other medications. The drug is expected to launch in January 2027. Medscape Medical News"
+  },
+  {
+   "tag": "Jordan",
+   "title": "Partex.AI Acquires Jordan’s Altibbi to Bring Life Sciences AI to Arabic Healthcare",
+   "source": "Arageek",
+   "date": "2026-12-21T12:01:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS0hxVmFFSnBLZktSenNLa2k0U1NTRUdJYTB5LUVxaC02UGMxWUhPeFZlSzVHc3Q0Ty1uNTVMNUdyR2tjbnB3Z21Da2UtQnlEeTJobGNfUmhPLW9Vd0JSTEwxSUdLRDRQMElkMVFCcEs1UHNPR3E1VE11MldISVpha2xjaXFCSEdSN2dTbmVWT0owN05BSUpFd24xaDBuRmQ1ZzJ0ZURvZGEwTzZx?oc=5",
+   "summary": ""
   },
   {
    "tag": "Guidelines",
@@ -39,14 +47,6 @@
    "source": "ABC News - Breaking News, Latest News and Videos",
    "date": "2026-12-19T11:13:40+00:00",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMalhDUWhnTGRYQmtlbzRCR3Q4Wkg2d1Z4aW9tMTF1bllVVGgydGVYY0lJUzJNUdIBoAFBVV95cUxPYTdaNm5iZ0kwc1FQWGp3VEhrQTNIWlBtVmxselFYTDRicXhZUGlQN1RBWHRWOWNVVkNMbGdnT1FoMWNyTmdraV9zRmtVaXJMdDhMZ21GMVFsTk5GVU83NVZncXRvbnN1b0V4LUJwY2JTbDlFcngxOW9RRlo3QnlxcjVDY0FYNnZPYWk2VVUwMTFYT1dEb3dYeWY2ajhuV2U2?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Dr. Jordan Green on the Future of Spine Surgery and Regenerative Medicine",
-   "source": "MedicalResearch.com",
-   "date": "2026-12-18T17:18:40+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSGtBaTBEdHNkMmpkTGxuRTJ3UzU1RU9QejlJRF9JTXJXMUcwS05hMWtXZl9sa2pXVTk0VVB2WkpzeFhtQmQxal9Fak5yTThERm5jU091NDV0VWY0cFFTTGRyQmszRFU0cjUtUV83TE9JalI5UVBReTk2VUZOZ1Vxd2xIY0ZFRGZEMUd0YWtESnRpYUxvWnN2RENMMGtTbmVsTUJv?oc=5",
    "summary": ""
   },
   {
@@ -67,11 +67,19 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Pharmacy Body Warns of Medicine Supply ‘Crisis’ in England",
+   "title": "Medicare Physician Pay Gets a Year-Long Reprieve",
    "source": "Medscape",
-   "date": "2026-12-21T09:49:46-05:00",
-   "link": "https://www.medscape.com/viewarticle/pharmacy-body-warns-medicine-supply-crisis-england-2026a1001di0?src=rss",
-   "summary": "The National Pharmacy Association says shortages are a daily occurrence and wants a government-led taskforce to tackle root causes. Medscape News UK"
+   "date": "2026-12-21T11:44:26-05:00",
+   "link": "https://www.medscape.com/viewarticle/congress-blocks-some-medicare-physician-pay-cuts-2027-2026a1001djy?src=rss",
+   "summary": "A provision in a federal bill will ease cuts in base rates used in the Medicare physician fee schedule. Medscape Medical News"
+  },
+  {
+   "tag": "Jordan",
+   "title": "Dr. Jordan Green on the Future of Spine Surgery and Regenerative Medicine",
+   "source": "MedicalResearch.com",
+   "date": "2026-12-18T17:18:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSGtBaTBEdHNkMmpkTGxuRTJ3UzU1RU9QejlJRF9JTXJXMUcwS05hMWtXZl9sa2pXVTk0VVB2WkpzeFhtQmQxal9Fak5yTThERm5jU091NDV0VWY0cFFTTGRyQmszRFU0cjUtUV83TE9JalI5UVBReTk2VUZOZ1Vxd2xIY0ZFRGZEMUd0YWtESnRpYUxvWnN2RENMMGtTbmVsTUJv?oc=5",
+   "summary": ""
   },
   {
    "tag": "Guidelines",
@@ -87,14 +95,6 @@
    "source": "Drugwatch.com",
    "date": "2026-12-17T08:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFZEwyRWpXb2JWaWdnSjZhc1F6OThVMWJ5WE5ObDYweUtJY1VhMUlndW4yYmdMLXFkeG1idTVoU1lXYk9nVEFkZk9B?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Jordan's Medical Sector Established Regional Reputation: Official - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-12-18T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU2NRTmlPT0xhZHY0NE9MckhuUWNjT0tHcXlELVhuZnhFSDhnMVhKUDRFOU5oWEhocFFGTkQ2Wkc2T2ZiWFN4N09GMzFfeWFwNXVkRVVvakpEZjY4XzREem4yRWw0TFNnaGtiUW5KVWJwQlFXX1BMRUZIZklDX3BsYm9mV2FWN2VCLVhUZjdQVHgyNktSV1pFcHo1ZmJod1lOZDlnZ3ZZMHBEdkZWUUFfTVFiemxFemJLbDVJVA?oc=5",
    "summary": ""
   },
   {
@@ -115,11 +115,19 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Organ Assessment Pilot Delivers First Kidney Transplant",
+   "title": "Pharmacy Body Warns of Medicine Supply ‘Crisis’ in England",
    "source": "Medscape",
-   "date": "2026-12-21T09:45:17-05:00",
-   "link": "https://www.medscape.com/s/viewarticle/organ-assessment-pilot-delivers-first-kidney-transplant-2026a1001dil?src=rss",
-   "summary": "NHS Blood and Transplant expects the pilot, which gives clinicians longer to assess organs, to raise kidney transplants by about 20%. Press Association"
+   "date": "2026-12-21T09:49:46-05:00",
+   "link": "https://www.medscape.com/viewarticle/pharmacy-body-warns-medicine-supply-crisis-england-2026a1001di0?src=rss",
+   "summary": "The National Pharmacy Association says shortages are a daily occurrence and wants a government-led taskforce to tackle root causes. Medscape News UK"
+  },
+  {
+   "tag": "Jordan",
+   "title": "JFDA issues guidelines for unhealthy school canteen food",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-12-17T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3S2VIdVZmdmxnY0pFYU1yX2FaUFJseHlaa0lJcHVQM1FHNTVHVWZTN0lfdEJiYXBRdXAzVVUwTnZtVkI0R2VXZ3dNZU1DZ1l1OGV0Z2lNWWt0dE1tUVY0UllXVDNUZw?oc=5",
+   "summary": ""
   },
   {
    "tag": "Guidelines",
@@ -135,14 +143,6 @@
    "source": "MedShadow Foundation",
    "date": "2026-11-25T08:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXN2VHNpX0Q4ZmNGT2RNb0UtSWowd2pFck1icUZuMUFQVl94c010TmFlR3UxZ1ppdDRtemhaaVd4emFuNEVFRU9SaGlKSk9SYlB6aVFXLTB2dWJXakRiU2VzQ1BGQ0FnOXlYNlA1THpTN3FlMjQwb1pnM1JrTkwwT2RGU3ZINjByd1h5YW1yZGVkdE5Cdi1CWWFER1FYQkZwRzRyWjN6azNOaU1BQ3NXNmYyaU05RGtZdVRwaFpwbHdPb00?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "JFDA issues guidelines for unhealthy school canteen food",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-12-17T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3S2VIdVZmdmxnY0pFYU1yX2FaUFJseHlaa0lJcHVQM1FHNTVHVWZTN0lfdEJiYXBRdXAzVVUwTnZtVkI0R2VXZ3dNZU1DZ1l1OGV0Z2lNWWt0dE1tUVY0UllXVDNUZw?oc=5",
    "summary": ""
   },
   {
@@ -163,19 +163,11 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Can a Fascial Block Reduce Opioid Use After Heart Surgery?",
+   "title": "Organ Assessment Pilot Delivers First Kidney Transplant",
    "source": "Medscape",
-   "date": "2026-12-21T09:38:03-05:00",
-   "link": "https://www.medscape.com/viewarticle/serratus-posterior-superior-intercostal-plane-block-linked-2026a1001die?src=rss",
-   "summary": "Patients who receive a fascial plane block between upper back muscles and rib consume less opioid in the 24 hours after minimally invasive cardiac surgery than those who receive placebo, per a trial. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Department of Health Releases New Guidelines on Screen and Social Media Use for Children and Adolescents",
-   "source": "巴士的報",
-   "date": "2026-12-15T10:16:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc2pLa3ZGbl9IcllHRHJobzJXNnlWMTNPbEpETEpLVFhnY29lTzBBdFRVTzd5NEN3MzlwRVZuV0U5QXc3MVY4RFdDTm95Z1lwVTJiUkZmMjlfZkRTNk1PQ1c4bXJULW5ORE1keFp1WXVRYnNNRV9wMk5aMFJnZWROLXZQY2ZNc3EwS1piYTc3UEdZeE1mTy0xdmV5TW00bkMwSXNBSllEaWVmNUt3bE5LVE15akVvSnlNZTljWnUwak5lblpMdi1BR2VIdXZheWhCb2lyblBxOG0tZGRpT0dsOUwyTjU1Sms2OVVqWA?oc=5",
-   "summary": ""
+   "date": "2026-12-21T09:45:17-05:00",
+   "link": "https://www.medscape.com/s/viewarticle/organ-assessment-pilot-delivers-first-kidney-transplant-2026a1001dil?src=rss",
+   "summary": "NHS Blood and Transplant expects the pilot, which gives clinicians longer to assess organs, to raise kidney transplants by about 20%. Press Association"
   },
   {
    "tag": "Jordan",
@@ -183,6 +175,14 @@
    "source": "وكالة الانباء الاردنية",
    "date": "2026-12-09T08:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMlBjN2pJNXJMRk5rRXhiajAxRFJxWE5NRDBoVDNaU1lqZmZDdFlvWHpxdWswQ0pBOXF6SHp2RTd5YjE1VlFmWk5zN0dVNnlwd0VfeWlmT01CdVNHVV9fa3lSQzNuNFp4VWF2TWZCZGowMnAzMXhTaTFDMGxJdUZGRU1famlXb2lzMEVYNklOdGpqWXdEQVRrN0NLTFQ0WVV0VUMteHNB?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "Guideline Weighs Evidence for Treating High-Risk Multiple Myeloma",
+   "source": "Bioengineer.org",
+   "date": "2026-12-13T14:06:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVBJdlBRZWZPM2xpWlBTYUc1ak9hVkJIVkZuRW1tNXFJTXNHVVdzM3BhZWpKUFFIMTBvakZ6NkZxVVFYU182U1AzMExwbTlESWhLZHM1OFhmOEd4bGhDajYxZmJCLWRWSG1lc2Utbnl1Xy0wb2pqbnZydmRna0lrNU5GNWtOZFhOQUZPbzdoUlg1bGtR?oc=5",
    "summary": ""
   },
   {
@@ -203,19 +203,11 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Ketamine Infusions Show Promise in Resistant Depression",
+   "title": "Can a Fascial Block Reduce Opioid Use After Heart Surgery?",
    "source": "Medscape",
-   "date": "2026-12-21T08:43:37-05:00",
-   "link": "https://www.medscape.com/viewarticle/intravenous-racemic-ketamine-linked-higher-response-and-2026a1001di4?src=rss",
-   "summary": "Intravenous racemic ketamine is tied to a higher likelihood of response and remission vs control interventions in adults with treatment-resistant depression, a study shows. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Guideline Weighs Evidence for Treating High-Risk Multiple Myeloma",
-   "source": "Bioengineer.org",
-   "date": "2026-12-13T14:06:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVBJdlBRZWZPM2xpWlBTYUc1ak9hVkJIVkZuRW1tNXFJTXNHVVdzM3BhZWpKUFFIMTBvakZ6NkZxVVFYU182U1AzMExwbTlESWhLZHM1OFhmOEd4bGhDajYxZmJCLWRWSG1lc2Utbnl1Xy0wb2pqbnZydmRna0lrNU5GNWtOZFhOQUZPbzdoUlg1bGtR?oc=5",
-   "summary": ""
+   "date": "2026-12-21T09:38:03-05:00",
+   "link": "https://www.medscape.com/viewarticle/serratus-posterior-superior-intercostal-plane-block-linked-2026a1001die?src=rss",
+   "summary": "Patients who receive a fascial plane block between upper back muscles and rib consume less opioid in the 24 hours after minimally invasive cardiac surgery than those who receive placebo, per a trial. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -226,11 +218,19 @@
    "summary": ""
   },
   {
+   "tag": "Guidelines",
+   "title": "How Heart Disease Risk Differs Between Men and Women: New Guidelines",
+   "source": "Healthline",
+   "date": "2026-12-12T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "WHO",
-   "title": "Taiwan NGO's policy recommendations included in WHO toolkit",
-   "source": "Focus Taiwan",
-   "date": "2026-12-13T11:11:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PVHNBbmhlamNHWEUyb1pYZWtVOGZmUWRXY3R0eV9xQTZXM0N5czQ5bTNKSGFJZk1fTEpRWTVSczlJYmJ6ZUZGLTcwNUoxNEZDREM4YWRB?oc=5",
+   "title": "Mandatory HIV testing for travellers does not protect public health – WHO and UNAIDS",
+   "source": "Fijivillage",
+   "date": "2026-12-15T21:04:46+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQzRGb09VcFV4N2d6aC1tbXp3WVJGbk9vbUM5RThrci1maGFUY01GTmRUTkZ4NWtJVzhlZ2ZDa1Z5VlBMdUd2NElkRHdPSFNBclR5UHhydlhrMXI3U1cxSUw0LUtPSWx1Y0g1VFhCLVo1ZUhONW1JUFFXR3Q4eXV5a0d5d3l5NTFXNE9MU0l2YTdYOFFTUnZ5V2VfcmNvZ2xVR0FzMkxjaUM1YTQ0bkNPd0RnNzNzNV9Jb3dnSGpRbw?oc=5",
    "summary": ""
   },
   {
@@ -243,19 +243,11 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Delgocitinib Cream Eases Chronic Hand Eczema",
+   "title": "Ketamine Infusions Show Promise in Resistant Depression",
    "source": "Medscape",
-   "date": "2026-12-21T07:48:25-05:00",
-   "link": "https://www.medscape.com/viewarticle/delgocitinib-cream-linked-clinically-meaningful-responses-2026a1001dhr?src=rss",
-   "summary": "Patients with chronic hand eczema see more meaningful improvement in skin signs, symptoms, or quality of life by week 16 with delgocitinib cream than with vehicle cream, a post hoc analysis shows. Medscape Medical News"
-  },
-  {
-   "tag": "Guidelines",
-   "title": "How Heart Disease Risk Differs Between Men and Women: New Guidelines",
-   "source": "Healthline",
-   "date": "2026-12-12T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnFKc3lDSnJOb2Z0S2NVdmE5MkVsQldjbXc3eEpPZmMtcmZUblpCWWwwQVlTNmhaNTJUS3lOdmg1eHRhZnhJbklXUmpSUm9CeURpUkE1MU5OZFBxYTY1b2luYWJLM3Jjc2RaOVB1TVRwTHpiUDM2d2xFYzVoYjE3bjdJZXVjVEx6RjNoVjQzeFByWTRF?oc=5",
-   "summary": ""
+   "date": "2026-12-21T08:43:37-05:00",
+   "link": "https://www.medscape.com/viewarticle/intravenous-racemic-ketamine-linked-higher-response-and-2026a1001di4?src=rss",
+   "summary": "Intravenous racemic ketamine is tied to a higher likelihood of response and remission vs control interventions in adults with treatment-resistant depression, a study shows. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -263,6 +255,14 @@
    "source": "Jordan News",
    "date": "2026-12-01T05:03:10+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa2FBUjV3a2h2Rk1hSGRGVEdiWV9RYjJDeHMyeFNpdk9xcFN5TXV1QTRSeW5KRlNNNTlscnlFR3lkVnBLU3daWGwwQXlsRUgzS3NiYjlKelY2Vm1ocFdldjZDN3hDUWNXdDZMR1FtOVJyUFJ3VllXU0dFZWlQTXdWWC1SYndfdEVaM0ptOURqTm5TYmtnM1pFWTUxeVBGVFNTbmJ4Z3J2d0xobE0?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "WHO guidelines on the clinical management of sepsis",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-12-11T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkSXRVODhkNnd2ZXdpYk9qcmhDNklGX1RaM0s2VDJqQlNTWkN4dG1PTi1KVXlOYV9VODg3cE5rWVBKRkE3Q29nNGs4elVSMnZTbkdmcEZGQ2k5N0F3cE53RTdXSQ?oc=5",
    "summary": ""
   }
  ]
