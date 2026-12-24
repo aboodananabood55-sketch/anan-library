@@ -1,20 +1,28 @@
 {
- "updated": "2026-12-24T03:24:21+00:00",
+ "updated": "2026-12-24T11:38:11+00:00",
  "items": [
   {
+   "tag": "Family medicine",
+   "title": "Patient Checklist IDs Actionable Breast Cancer Risks",
+   "source": "Medscape",
+   "date": "2026-12-24T12:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/patient-checklist-ids-actionable-breast-cancer-risks-2026a1001dr5?src=rss",
+   "summary": "A simple patient-reported checklist, linked to electronic health records (EHRs), identified 3 times as many women who were eligible for genetic counseling vs pulling EHR data. Medscape Medical News"
+  },
+  {
    "tag": "Middle East",
-   "title": "WHO warns of rising disease outbreaks as El Niño intensifies in Eastern Mediterranean",
-   "source": "Head Topics",
-   "date": "2026-12-23T22:20:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT0xzbmo0YU4zZVdkWTktZ0N1YmdFcGZvUkdiZnRseUJFQnlhMlRnYnplcV9taXlIYXFKX2ozeU02TzlkT2NfRGtCVkNFUjRiNkZCb3J6TkdPU1hlcmE3bXVGTmpzTlRFWmhYWVA3bXRSYm5fM1ltUlpHekNDaDI3VlZOZF9SNW1iVmc1b19NXzFuUQ?oc=5",
+   "title": "UAE hypertension screening campaign exceeds target by 56%",
+   "source": "Gulf News",
+   "date": "2026-12-24T11:21:43+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHppQnh1ZDFRbzdqT2owU3Zid0NJV05FaTNTMVc0ME94Q3pkcVd1ampqbVBvZFduOGFSZDVWSEd2VDRPUnNxZlktZE5YaGxpWngzRnVHeXRZWTNKYlZCQncwbHI3SFpHUHR2ejNQdDlSY1BQbEVqWnJrOUMyMzRuM3RjOElRODFDZDVGUkIya180UGFhZUpubGFJSE5kVHhyWEpSdmhB?oc=5",
    "summary": ""
   },
   {
    "tag": "WHO",
    "title": "WHO retains COVID-19 vaccine recommendation as new variant spreads",
    "source": "Punch Newspapers",
-   "date": "2026-12-23T18:17:22+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWm05aFEyQWtBMjZfaHVsNlQ1SGRuV0R1WnZNeHQxTS1qdUl6M3dSeFRaQnNYdlZZUVRPbXR5bmd1TE81emptNi1USzYtS19mWmNhRnduMVJ4V3E4R09zQTYzWkVZYzVnblJVY0txcVNrN0d5d09zWTFvOXV1ZnJMcVNabDV6OHBVWi11ZUt3SnE?oc=5",
+   "date": "2026-12-24T08:38:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeC14RVJUVE9tUzA5eTNEMkItM1J4MXBpMzZiMHo5U29nZnBuUG9CaVZsMjlXZGxvV1FTM1hjM0VRMDFhdDVMLTBvMkRBZEZnVG5leVZjbmZjLUZPMndBbm1sbDJyamd5MmpYY1lzdndveEFIcUthT0NFWlBvNkItTGc2ZTVoczczVzU3U0Ita0g1c2NLdmpIZUUxY2dDOFk?oc=5",
    "summary": ""
   },
   {
@@ -34,14 +42,6 @@
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "Dermatologists See Promise in AI for Melanoma, With Caveats",
-   "source": "Medscape",
-   "date": "2026-12-23T11:01:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/dermatologists-view-ai-decision-support-melanoma-useful-2026a1001dtk?src=rss",
-   "summary": "Dermatologists see AI as a possible aid in spotting melanoma, but they want proof that it works, an easy fit with daily practice, and physicians in charge, a survey shows. Medscape Medical News"
-  },
-  {
    "tag": "Drug safety",
    "title": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition",
    "source": "ABC News - Breaking News, Latest News and Videos",
@@ -50,11 +50,19 @@
    "summary": ""
   },
   {
+   "tag": "Family medicine",
+   "title": "Bronchiectasis Frequent After CAR-T Therapy, Tied to Low IgG",
+   "source": "Medscape",
+   "date": "2026-12-24T06:11:42-05:00",
+   "link": "https://www.medscape.com/viewarticle/bronchiectasis-occurred-about-9-car-t-recipients-4-years-low-2026a1001dyg?src=rss",
+   "summary": "Bronchiectasis occurs frequently in patients receiving CAR T-cell therapy, and low immunoglobulin G levels after treatment are linked to a higher risk for the condition, a study finds. Medscape Medical News"
+  },
+  {
    "tag": "Middle East",
-   "title": "Oil Fields of Alkebulan with Juanita SALLAH: Egypt's medical promise",
-   "source": "Business & Financial Times",
-   "date": "2026-12-23T10:31:43+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa0ZubEkzbkNYb203alI1SDRDTzBOZ05WRU1GbkcyZk5xZ3JaNzhKdzAyZk1vTFlfcWRYSzB5ZlJtbEtZZmdFUk9IWENaQnMxN0JSeERLaXJ5V2VUSXQ0bFFqaWVBUlE1eXRKOFJNUkVlalNLMnJwejBBbGw5RUhfR245cmxNQ2U1R3dxQXRreUFDcEdvX3hrdVhwRzdXREJpdlE?oc=5",
+   "title": "WHO warns of rising disease outbreaks as El Niño intensifies in Eastern Mediterranean",
+   "source": "Head Topics",
+   "date": "2026-12-23T22:20:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT0xzbmo0YU4zZVdkWTktZ0N1YmdFcGZvUkdiZnRseUJFQnlhMlRnYnplcV9taXlIYXFKX2ozeU02TzlkT2NfRGtCVkNFUjRiNkZCb3J6TkdPU1hlcmE3bXVGTmpzTlRFWmhYWVA3bXRSYm5fM1ltUlpHekNDaDI3VlZOZF9SNW1iVmc1b19NXzFuUQ?oc=5",
    "summary": ""
   },
   {
@@ -82,14 +90,6 @@
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "TKI Addition Improves Outcomes in a Rare AML Subtype",
-   "source": "Medscape",
-   "date": "2026-12-23T09:35:29-05:00",
-   "link": "https://www.medscape.com/viewarticle/adding-tyrosine-kinase-inhibitor-intensive-chemotherapy-2026a1001dvb?src=rss",
-   "summary": "A retrospective multicenter analysis compares intensive chemotherapy with and without a tyrosine kinase inhibitor in adults with de novo BCR::ABL1-positive acute myeloid leukemia. Medscape Medical News"
-  },
-  {
    "tag": "Drug safety",
    "title": "Ozempic (Semaglutide): Side Effects, Risks & FDA Warnings",
    "source": "Drugwatch.com",
@@ -98,11 +98,19 @@
    "summary": ""
   },
   {
+   "tag": "Family medicine",
+   "title": "Oral Drug Reduces VOCs vs Placebo in Sickle Cell Disease",
+   "source": "Medscape",
+   "date": "2026-12-24T05:47:16-05:00",
+   "link": "https://www.medscape.com/viewarticle/oral-drug-reduces-vaso-occlusive-crises-vs-placebo-sickle-2026a1001dyp?src=rss",
+   "summary": "Etavopivat, an investigational medication, was added to hydroxyurea in many patients. Medscape Medical News"
+  },
+  {
    "tag": "Middle East",
-   "title": "Saudi Ministry of Health and Sanofi partner on Live Well winter campaign",
-   "source": "Zawya",
-   "date": "2026-12-22T10:15:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWhpQ010bk0ycHZhVU9IMF9aNHlxTm81LVlreXpOYllzelVhdXdBVTJva1VSb1FEWnMzRkhCSGo3Q1ZycVV0LUJmZlExbzc2d2JFWWN6MGx4eFRiR2JHV0xHTW9ENkd4c3FzZUZlUExMaC1XNDZlZHhFWVJ6SkJKSWRNM3FfQzVTV01wRGFtUDd1djlwMXd6VWZRVGFZX1UxUWxxTC02bW05eXF1OFpJUGF1WG1SUTloRzVJOXVtWnc0Q1FiVFFuX0dxY0ZqYTg?oc=5",
+   "title": "Oil Fields of Alkebulan with Juanita SALLAH: Egypt's medical promise",
+   "source": "Business & Financial Times",
+   "date": "2026-12-23T10:31:43+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa0ZubEkzbkNYb203alI1SDRDTzBOZ05WRU1GbkcyZk5xZ3JaNzhKdzAyZk1vTFlfcWRYSzB5ZlJtbEtZZmdFUk9IWENaQnMxN0JSeERLaXJ5V2VUSXQ0bFFqaWVBUlE1eXRKOFJNUkVlalNLMnJwejBBbGw5RUhfR245cmxNQ2U1R3dxQXRreUFDcEdvX3hrdVhwRzdXREJpdlE?oc=5",
    "summary": ""
   },
   {
@@ -130,14 +138,6 @@
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "S-Ketamine Matches Dex for Postoperative Delirium",
-   "source": "Medscape",
-   "date": "2026-12-23T09:15:04-05:00",
-   "link": "https://www.medscape.com/viewarticle/s-ketamine-non-inferior-dexmedetomidine-preventing-2026a1001dv7?src=rss",
-   "summary": "Subanesthetic S-ketamine is noninferior to dexmedetomidine for the incidence of postoperative delirium in older patients undergoing thoracic surgery, a trial shows. Medscape Medical News"
-  },
-  {
    "tag": "Drug safety",
    "title": "FDA Recalls and Warnings: Ibuprofen and Blood Pressure Drug May Contain Metal; Sterility Issues With Compounded GLP-1s",
    "source": "MedShadow Foundation",
@@ -146,11 +146,19 @@
    "summary": ""
   },
   {
+   "tag": "Family medicine",
+   "title": "Could Taking GLP-1s Benefit the Environment?",
+   "source": "Medscape",
+   "date": "2026-12-24T05:27:27-05:00",
+   "link": "https://www.medscape.com/viewarticle/could-taking-glp-1s-benefit-environment-2026a1001dxx?src=rss",
+   "summary": "GLP-1s’ climate impact depends on diet. Pairing treatment with healthy-eating advice gave the largest emissions cut. Medscape Medical News"
+  },
+  {
    "tag": "Middle East",
-   "title": "UAE healthcare licensing: Professionals must not have practice gaps exceeding three years",
-   "source": "Gulf News",
-   "date": "2026-12-22T10:04:07+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS1gwMnI4Q2QzaVBXME9PQXVSRW5OamNUcHNoSnU0cHFfa3F2UHZxUFdaOEFJbjNRU3o5R1FJVnJ3UlFVUE9zNGNKMHhzS3A3ZmRYdHZvNm9NcWpIVi04S2FweUdWb0ZzMEEwTjlvb0FhM0hpNDVHak9oS3oxVVltYlpBRVFVNHlUMXJvYVVEeC12alduazFCWXl1M3dfaVhlbkxvUEVlbE5JaVA3dlc2MVd4cFJTZWxFMlJKZ2M1M0hzZnNjNHQ0eENQMWnSAd8BQVVfeXFMTnpWT3BXNllpbW5uc0F4MGRUMjJxR28za2JoVV9qeDloX3YzSjljRndNS09aMC1HVlUyUTBwTkp3MkE2cElrZmdXS2haeE16emw1Rmw4SGdyZjVuNERaOURNQmVEbnQ5LWhqMUduRmRGSlJVV2UwZ1dWOFpGNEpRcmxoamQ3T1BfbFExZFZLR0FkS2F5Znh3QjFLU2tqU0tfN1VWenIxbU45VklPMnl3Wk5Jd0FmT0ZhZWhxMDVpZUZGeEtNdnhZTDNMeE9DV2VCNGh4cUp4NG1INzV4N1d5WQ?oc=5",
+   "title": "Saudi Ministry of Health and Sanofi partner on Live Well winter campaign",
+   "source": "Zawya",
+   "date": "2026-12-22T10:15:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWhpQ010bk0ycHZhVU9IMF9aNHlxTm81LVlreXpOYllzelVhdXdBVTJva1VSb1FEWnMzRkhCSGo3Q1ZycVV0LUJmZlExbzc2d2JFWWN6MGx4eFRiR2JHV0xHTW9ENkd4c3FzZUZlUExMaC1XNDZlZHhFWVJ6SkJKSWRNM3FfQzVTV01wRGFtUDd1djlwMXd6VWZRVGFZX1UxUWxxTC02bW05eXF1OFpJUGF1WG1SUTloRzVJOXVtWnc0Q1FiVFFuX0dxY0ZqYTg?oc=5",
    "summary": ""
   },
   {
@@ -179,18 +187,18 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Greater Recovery Room Pain Linked to Worse Stent Symptoms",
+   "title": "Can Aging Egg Cells Be Rejuvenated?",
    "source": "Medscape",
-   "date": "2026-12-23T07:21:08-05:00",
-   "link": "https://www.medscape.com/viewarticle/higher-pain-recovery-room-linked-worse-stent-associated-pain-2026a1001duh?src=rss",
-   "summary": "Moderate or severe pain in the postanesthesia care unit after ureteroscopy with stent placement for kidney or ureteral stones is linked to higher pain intensity and pain interference than no pain. Medscape Medical News"
+   "date": "2026-12-24T05:00:18-05:00",
+   "link": "https://www.medscape.com/viewarticle/can-aging-egg-cells-be-rejuvenated-2026a1001dxi?src=rss",
+   "summary": "Age-related loss of chromosome cohesion can undermine egg quality and IVF outcomes; researchers are testing experimental ways to stabilize chromosomes in aging oocytes. Medscape News Europe"
   },
   {
    "tag": "Middle East",
-   "title": "Qatar Charity opens health centre for Yemeni refugees in Djibouti | Gulf Times",
-   "source": "Gulf Times",
-   "date": "2026-12-21T21:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUZGSjh5TkpjZFNaU2VNdFNDRmVpc0lFTDNGMEZyajBvanE3QXFTMHlYM2w1TkNGZ2NUdTExQnZ3VTRRM1FDclk0bWFXQllzRkRwUFZiV0FYN3Z4TlM1UWlZV3dnWDBkX3BmNjVuR29mc2x3eXhTQ3RGbXd5MkgtWUZXNW9sdHVpbjRxQ3pBSjRsckZzZ2g4OWFKSnVqc0NBQ0lTT0dyUURwWHZybXpFSk05WdIBuAFBVV95cUxONWRXZDhnXzA4MWFEOGgzdVN1M0lKRllmUHlHVEJaa3lkaExsdzBfV2ljeVYwX0VWZzBsNlpBOTFVaFZvQUphVHhkSllWR1lwZTQ5RWgzVUxiaERHTXdRZzhYQ0lNSWI2RVZtb01XT2RkcGF2bzJUQzY0bVdGT2JtUDIyTzRCVUI5Q1RiUUUtY0tsRGxBNTFIaGVqMEZHenhMdVBaN3V2TEEyUElhTHhPb0l5ampWTXFC?oc=5",
+   "title": "UAE healthcare licensing: Professionals must not have practice gaps exceeding three years",
+   "source": "Gulf News",
+   "date": "2026-12-22T10:04:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS1gwMnI4Q2QzaVBXME9PQXVSRW5OamNUcHNoSnU0cHFfa3F2UHZxUFdaOEFJbjNRU3o5R1FJVnJ3UlFVUE9zNGNKMHhzS3A3ZmRYdHZvNm9NcWpIVi04S2FweUdWb0ZzMEEwTjlvb0FhM0hpNDVHak9oS3oxVVltYlpBRVFVNHlUMXJvYVVEeC12alduazFCWXl1M3dfaVhlbkxvUEVlbE5JaVA3dlc2MVd4cFJTZWxFMlJKZ2M1M0hzZnNjNHQ0eENQMWnSAd8BQVVfeXFMTnpWT3BXNllpbW5uc0F4MGRUMjJxR28za2JoVV9qeDloX3YzSjljRndNS09aMC1HVlUyUTBwTkp3MkE2cElrZmdXS2haeE16emw1Rmw4SGdyZjVuNERaOURNQmVEbnQ5LWhqMUduRmRGSlJVV2UwZ1dWOFpGNEpRcmxoamQ3T1BfbFExZFZLR0FkS2F5Znh3QjFLU2tqU0tfN1VWenIxbU45VklPMnl3Wk5Jd0FmT0ZhZWhxMDVpZUZGeEtNdnhZTDNMeE9DV2VCNGh4cUp4NG1INzV4N1d5WQ?oc=5",
    "summary": ""
   },
   {
@@ -203,10 +211,10 @@
   },
   {
    "tag": "Guidelines",
-   "title": "New stroke guidelines urge faster hospital response for intracerebral hemorrhage",
-   "source": "News-Medical",
-   "date": "2026-12-17T18:29:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5",
+   "title": "New AHA/ASA Stroke Guidelines Call for Faster Brain Bleed Treatment",
+   "source": "Patient Care Online",
+   "date": "2026-12-18T02:07:17+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0h4T3gzSm1relhzRV9mc183VWkyNndWREsxLTlSSjlpdG96Y3JOU25pUHZESWxKaGlUWmdUMy1TS3NIWXpCajhFRWRjRTNxMkZBMDROMUlyVFlEZkFyaTNFcF9RNG9aOGVJVkZnY1dYNVNCemNKM3Uwa2xkYUo1S05hdGpaZXpoOE54bzQ0cmoybmNpMWVrQ3RySGhrcWFiU0ZFQWxOaXdBQQ?oc=5",
    "summary": ""
   },
   {
@@ -219,11 +227,11 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Trial Therapy Improves Bone Health in Kids With Rare Disease",
+   "title": "Can Menstruation Exacerbate Mental Health Disorders?",
    "source": "Medscape",
-   "date": "2026-12-23T07:06:49-05:00",
-   "link": "https://www.medscape.com/viewarticle/efzimfotase-alfa-every-2-weeks-improves-rickets-and-motor-2026a1001dub?src=rss",
-   "summary": "An investigational enzyme replacement therapy with efzimfotase alfa, injected every 2 weeks, improves bone healing in children with hypophosphatasia, a phase 3 trial finds. Medscape Medical News"
+   "date": "2026-12-24T04:47:31-05:00",
+   "link": "https://www.medscape.com/viewarticle/can-menstruation-exacerbate-mental-health-disorders-2026a1001dyb?src=rss",
+   "summary": "Symptoms may intensify at different points in the cycle, raising questions about suicide risk, treatment planning, and how clinicians can tailor care. Medscape News Europe"
   },
   {
    "tag": "Middle East",
@@ -243,10 +251,10 @@
   },
   {
    "tag": "Guidelines",
-   "title": "Vera Health Integrates American Society of Clinical Oncology Guidelines -",
-   "source": "HIT Consultant",
-   "date": "2026-12-16T21:55:51+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGlhVF9Ub1ZXNmNTdnpiZUVqSUl6dU1DTTNITDRIeVdSVk5UbVFjZEE3VUx5UEQwYXpveGNsbmpDTWYxdW9TUHBHbDZYSE5hRHdxVmhRc01TekdaN0hSaUg5NkVHOXloZm1SaldPcFZmQ1ZGRV9WX2hnRGdqRWZnNGFkZnJFbmVpOExaM0RmeDN0STJldzBsLWNCUmYwcGpJWUtqWC11M3pmdjg?oc=5",
+   "title": "New stroke guidelines urge faster hospital response for intracerebral hemorrhage",
+   "source": "News-Medical",
+   "date": "2026-12-17T18:29:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5",
    "summary": ""
   },
   {
@@ -256,14 +264,6 @@
    "date": "2026-12-09T08:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUThaYmdYQ0dZU3kyamR4a284cmtveDdoXzBfM3IzSW9sRng0LUN1eVNJbWhqY1J2MWJJSkQxMWgxSXI2LUJFZnVhR0c2WEZfUDVSMEkzMHNNMk80MzVQVXZmMmRQRXVtVjVBYVRKY0NxOWZkbXB1NU5WUGxCak5sc19ZZDNqd0Z5M190aDJOT0NLWWFZQmJiWmgtcDdzODlaYktuSHM0bUMtQ0ktZHpaVm1DV3lFMGFBTVcyVg?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Bedside Test May Flag Breathing Problems in Preterm Infants",
-   "source": "Medscape",
-   "date": "2026-12-23T07:00:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/respiratory-reactance-36-weeks-postmenstrual-age-linked-2026a1001di2?src=rss",
-   "summary": "A bedside lung function test at a postmenstrual age of 36 weeks may help identify very preterm infants at risk for respiratory complications during early childhood. Medscape UK"
   }
  ]
 }
