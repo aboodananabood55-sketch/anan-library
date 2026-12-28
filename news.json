@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-28T02:53:45+00:00",
+ "updated": "2026-12-28T11:45:11+00:00",
  "items": [
+  {
+   "tag": "Family medicine",
+   "title": "Part D Changes Linked to More Oral Anticancer Fills",
+   "source": "Medscape",
+   "date": "2026-12-28T12:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/medicare-part-d-out-pocket-caps-linked-higher-fill-rates-new-2026a1001dd9?src=rss",
+   "summary": "Initial fill rates for new oral anticancer prescriptions more than doubled among beneficiaries without low-income subsidies following changes to Medicare Part D in 2024 and 2025. Medscape Medical News"
+  },
   {
    "tag": "Middle East",
    "title": "WHO warns of mounting health risks as exceptional El Niño event hits the Eastern Mediterranean Region",
@@ -34,20 +42,20 @@
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "Liver Disease Stage at Diagnosis Tied to Later Complications",
-   "source": "Medscape",
-   "date": "2026-12-25T07:00:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/baseline-cirrhosis-stage-linked-higher-risk-decompensation-2026a1001dtm?src=rss",
-   "summary": "Adults with chronic liver disease already at the fibrosis or cirrhosis stage at diagnosis face a higher risk for decompensation or liver cancer, and progression is tied to a higher risk for mortality. Medscape News UK"
-  },
-  {
    "tag": "Drug safety",
    "title": "FDA Recalls and Warnings: Potentially Nonsterile GLP-1s, Hidden Drug in Men’s Supplement, and More",
    "source": "MedShadow Foundation",
    "date": "2026-12-23T20:26:21+00:00",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmR3M0NUOVNwVjRHODRGQzZBN1hUOFJrS19YUDF5VVM1TDNuSGoxZ2pJaFNfU2EtVXBIVlNBNHk1QXg0RmtIakxfMkV4VUc3Ym1yOGc3Q2lPQ1JMUWFwT2podndKQTJ1dmJsQ0FrTkhjNnpNaVNocng1d0QxdkZjNjFsTEhXMkxRUXpPb0JRRFVDTlBGV2k1WU5RenltOVMtZ0ZycEdvcG4zZTcwamNYRk0yWTRLNUYw?oc=5",
    "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Trouble Grasping Health Info Tied to Cirrhosis Complications",
+   "source": "Medscape",
+   "date": "2026-12-28T06:34:44-05:00",
+   "link": "https://www.medscape.com/viewarticle/trouble-grasping-health-info-tied-cirrhosis-complications-2026a1001e4k?src=rss",
+   "summary": "Struggling with medical forms and health materials may be a warning sign in cirrhosis, with new data linking it to a higher risk for first decompensation within a year. Medscape Medical News"
   },
   {
    "tag": "Middle East",
@@ -82,20 +90,20 @@
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "Cannabis-Related Psychosis Shows Selective Self-Disturbance",
-   "source": "Medscape",
-   "date": "2026-12-25T07:00:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/cannabis-associated-psychosis-shows-selective-perceptual-and-2026a1001dy1?src=rss",
-   "summary": "Cannabis-associated psychosis shows more perceptual and bodily self-disturbance than first-episode schizophrenia-spectrum psychosis, with similar scores for core self-presence. Medscape News UK"
-  },
-  {
    "tag": "Drug safety",
    "title": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "date": "2026-12-21T09:35:18+00:00",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMalhDUWhnTGRYQmtlbzRCR3Q4Wkg2d1Z4aW9tMTF1bllVVGgydGVYY0lJUzJNUdIBoAFBVV95cUxPYTdaNm5iZ0kwc1FQWGp3VEhrQTNIWlBtVmxselFYTDRicXhZUGlQN1RBWHRWOWNVVkNMbGdnT1FoMWNyTmdraV9zRmtVaXJMdDhMZ21GMVFsTk5GVU83NVZncXRvbnN1b0V4LUJwY2JTbDlFcngxOW9RRlo3QnlxcjVDY0FYNnZPYWk2VVUwMTFYT1dEb3dYeWY2ajhuV2U2?oc=5",
    "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "A Treaty With Prescription-Like Effects",
+   "source": "Medscape",
+   "date": "2026-12-28T06:31:13-05:00",
+   "link": "https://www.medscape.com/viewarticle/treaty-prescription-effects-2026a1001e49?src=rss",
+   "summary": "A global treaty has helped shape tobacco-control policies worldwide, but its impact on smoking — and the role clinicians play in putting its guidance into practice — deserves attention. Medscape News Europe"
   },
   {
    "tag": "Middle East",
@@ -130,20 +138,20 @@
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "CT Body Phenotypes Tied to Colorectal Surgery Complications",
-   "source": "Medscape",
-   "date": "2026-12-25T07:00:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/ai-derived-ct-body-composition-phenotypes-linked-2026a1001dyd?src=rss",
-   "summary": "Unsupervised clustering of BMI and AI-derived CT measures identifies body composition phenotypes linked to higher odds of complications after colorectal cancer surgery. Medscape News UK"
-  },
-  {
    "tag": "Drug safety",
    "title": "Ozempic (Semaglutide): Side Effects, Risks & FDA Warnings",
    "source": "Drugwatch.com",
    "date": "2026-12-17T08:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFZEwyRWpXb2JWaWdnSjZhc1F6OThVMWJ5WE5ObDYweUtJY1VhMUlndW4yYmdMLXFkeG1idTVoU1lXYk9nVEFkZk9B?oc=5",
    "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "30 Years of Hospitalists: Four Physicians Weigh In",
+   "source": "Medscape",
+   "date": "2026-12-28T06:07:13-05:00",
+   "link": "https://www.medscape.com/viewarticle/30-years-hospitalists-no-more-who-are-you-2026a1001e47?src=rss",
+   "summary": "Thirty years ago, the term ‘hospitalist’ was unknown. Now numbering more than 50,000, hospitalists are an expected, valued part of the healthcare team. Four hospitalists talk about their experiences. Medscape Medical News"
   },
   {
    "tag": "Middle East",
@@ -171,19 +179,19 @@
   },
   {
    "tag": "Guidelines",
-   "title": "New Asia-Pacific Guideline Urges Tailored Use of Six Weekly Growth Hormone Formulations in Children",
-   "source": "citybuzz -",
-   "date": "2026-12-23T18:12:08+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSTJjVUJ6QzBkVkhrcFZWZmJNV19SYTlSY3h5a0pYZm9ackMwOFFfN2lqYlJyWWM4R2NVQlBIVFdsRG5jaUR4Mm5WelZoUTZxc0FBZmNYOW54WHdiM3pSdEw3amk2UV9lNHJVSmFXSkZzSWtSNUozRV9OX1pTY2Zab2Vnc1J6ZXk5VmJFdDFPaUIweVdmdGkyMm9seGxDaGxMem5qYW5sTnFGR0NueUtZZUl2a0owLXBnN0pUam80UVVkWnB5blc5YlJSRm5LTU1D?oc=5",
+   "title": "New Heart Health Guidelines Emphasize Prevention at Every Age",
+   "source": "EMJ",
+   "date": "2026-12-23T11:04:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmV4WGRCdktrRWpsZmRZOWF0cGVuUmkzdnBxMXJsNllVRGpUMjVwNXBLaDZFZEdJVGN5QkprblRDVWh5V3BxaHYtVzlOenBNVFlaOW9jX1U0NWZXdW9xSjU5M01uQzNsOUxob1JXVU00ZGtReS1JRElNNDdwMnFXX2VjaVQwR19MbERlZi1DV3FFVzlLM2VOSWVHNkdfRERtRUlqdGp5UFo?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Is Some A&E Demand Discretionary? Christmas Data Suggest So",
+   "title": "Alcohol-Related Cirrhosis Care Up 35% in Older Adults",
    "source": "Medscape",
-   "date": "2026-12-25T03:00:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/some-a-e-demand-discretionary-christmas-data-suggest-so-2026a1001dyu?src=rss",
-   "summary": "A&E attendances in England fell by 25% on Christmas Day 2024, driven by walk-ins and less urgent cases, with no sign of a rise in deaths. Medscape News UK"
+   "date": "2026-12-28T05:51:20-05:00",
+   "link": "https://www.medscape.com/s/viewarticle/alcohol-related-cirrhosis-care-35-older-adults-2026a1001e43?src=rss",
+   "summary": "Hospital episodes for people aged 60 to 79 in England rose from 9167 in 2019/20 to 12,395 in 2025/26. Press Association"
   },
   {
    "tag": "Middle East",
@@ -203,19 +211,19 @@
   },
   {
    "tag": "Guidelines",
-   "title": "New Heart Health Guidelines Emphasize Prevention at Every Age",
-   "source": "EMJ",
-   "date": "2026-12-23T11:04:53+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmV4WGRCdktrRWpsZmRZOWF0cGVuUmkzdnBxMXJsNllVRGpUMjVwNXBLaDZFZEdJVGN5QkprblRDVWh5V3BxaHYtVzlOenBNVFlaOW9jX1U0NWZXdW9xSjU5M01uQzNsOUxob1JXVU00ZGtReS1JRElNNDdwMnFXX2VjaVQwR19MbERlZi1DV3FFVzlLM2VOSWVHNkdfRERtRUlqdGp5UFo?oc=5",
+   "title": "New Asia-Pacific guideline calls for tailored use of six long-acting growth hormone formulations in children",
+   "source": "24-7PressRelease.com",
+   "date": "2026-12-23T07:03:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONVdtQnJIUURQV0ZPWXJMWWtZbG1FLXZHQXB5U1h2SU5kN0QzaDZEWC1vRkFtR25DNDg1QUt5ZHlSRHpGMDc3eTMyTFJxbHBJMnBLM2loTzh3Vkt2X1BjZHVhRnVHUkRibzU0RkNNV0VNbGpZTDFyNmxQSlhBb2RfN2pzLWxkaHV0M3FDZjQ0Z1Y1NzRJbktZMjJqem5vRHNGTlBCTkF5XzF3M1R0MGxPSldaY2pWYmg5VlU0T2dvNldwbWQ0elk2RjFBWTk3enAwOGlibFRTSjFqd0R5TUt3VVZsZ0lJeUd2WFlIQ1ctUkFZeU9x?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "AI Chatbots Abandon Safe Medical Advice When Patients Resist",
+   "title": "Cryptogenic Stroke Carries Lasting Cardiovascular Risk",
    "source": "Medscape",
-   "date": "2026-12-24T14:05:05-05:00",
-   "link": "https://www.medscape.com/viewarticle/ai-chatbots-abandon-safe-medical-advice-when-patients-push-2026a1001dyj?src=rss",
-   "summary": "Chatbots prioritize agreeing with users over maintaining sound medical advice. Medscape Medical News"
+   "date": "2026-12-28T04:32:56-05:00",
+   "link": "https://www.medscape.com/viewarticle/cryptogenic-stroke-carries-lasting-cv-risk-2026a1001e3l?src=rss",
+   "summary": "The risk for cardiovascular events stays elevated years after cryptogenic stroke or TIA, with MACE rates increasing over time in those receiving standard secondary prevention. Medscape Medical News"
   },
   {
    "tag": "Middle East",
@@ -230,7 +238,7 @@
    "title": "Jordan Advances Regulatory Reliance Framework to Accelerate Drug Approvals",
    "source": "وكالة الانباء الاردنية",
    "date": "2026-12-09T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUThaYmdYQ0dZU3kyamR4a284cmtveDdoXzBfM3IzSW9sRng0LUN1eVNJbWhqY1J2MWJJSkQxMWgxSXI2LUJFZnVhR0c2WEZfUDVSMEkzMHNNMk80MzVQVXZmMmRQRXVtVjVBYVRKY0NxOWZkbXB1NU5WUGxCak5sc19ZZDNqd0Z5M190aDJOT0NLWWFZQmJiWmgtcDdzODlaYktuSHM0bUMtQ0ktZHpaVm1DV3lFMGFBTVcyVg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMktBUW9fWHdwdG9SRTRZTzFXeTBGdmxNSGwyTzVxZGVYQ2Uya1lIT1ZJYWxhUWdPdlRZbmhoanVoV0RDSHVURkNXeWdEZGl6eWNFaUNpVjF3cHRoRG9MS3QyVkZFZFFwaEZEMXZ4bUJxLXNpZ09XQy1vRzdMU2JUQnc0Si1nSDY4X3Jjekp1VHZSTnhfTWttTmxISHRLODJsTjIxZnJxRWtScWFONjl2bmdONUJPN2ZrdHRoNXBxWWxEOGswSDRV?oc=5",
    "summary": ""
   },
   {
@@ -240,14 +248,6 @@
    "date": "2026-12-23T02:47:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2xYRE02eFZMNlFnM3d2OENLSEtUUVdlUnhsdWJBRnpRUE5LOUJwNXk1Y0xkQ3cwbnNzZEtsR1NraEJsU3R3ekFQMlRpWmd1WmRMRmpRc0ViVmFxYkExSE9yQm4yakJNYXJDSTdrSGhTUDZLcGxBbFc1U0RxUl9RTlJ2bWQtOFhiSnB2TFN3OUFteTZiYTI1WFJrNzZaSEMtN2pvd3hfbTFmNkFwNWlVUEMyYkltQlU2aXQw?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Pneumonia Tops Direct Causes of Death in Neurodegeneration",
-   "source": "Medscape",
-   "date": "2026-12-24T11:17:49-05:00",
-   "link": "https://www.medscape.com/viewarticle/neurodegenerative-disease-itself-more-often-cause-death-2026a1001e04?src=rss",
-   "summary": "In neurodegenerative disease, causes of death differ by age at onset; pneumonia leads as the immediate cause of death in both early- and late-onset groups, a Finnish study shows. Medscape News UK"
   }
  ]
 }
