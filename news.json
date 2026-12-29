@@ -1,20 +1,28 @@
 {
- "updated": "2026-12-28T22:36:44+00:00",
+ "updated": "2026-12-29T04:40:59+00:00",
  "items": [
   {
+   "tag": "Guidelines",
+   "title": "Indian clinical practice consensus guidelines for... : Cancer Research, Statistics, and Treatment",
+   "source": "Ovid",
+   "date": "2026-12-29T00:16:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1Q1Mmc0NlNhOF9aTW44djlLbXFjQkttUjh0Tlgxd0U4czR2ZGVEb0ZVTFFqdmpicGRLR0NGSk00c2kwaDJWaGIzWXV0ME5UbFhiOG9MLWVCQ0o0RmRraW5HY1FSSFZRbnZvdUwweVZIa2hwdVpwdUtaVXlBM0c1akdxUzktcFc2VFhQOHptUUMyTy1ZSFpYQnhpT2xnWDg4RHVSLW5YRV9MdU1kSWQ3OWVkTUhTYS1WUGc?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Family medicine",
-   "title": "Methotrexate Monitoring Rarely Detects Notable Abnormalities",
+   "title": "Do You Know the Four Ms of COPD?",
    "source": "Medscape",
-   "date": "2026-12-28T11:10:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/low-dose-methotrexate-lab-monitoring-rarely-detects-2026a1001e50?src=rss",
-   "summary": "Routine laboratory monitoring for low-dose methotrexate in adults with immune-mediated inflammatory disease rarely detects clinically significant abnormalities or end-organ injury, per a cohort study. Medscape Medical News"
+   "date": "2026-12-28T23:30:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/do-you-know-four-ms-copd-2026a1001e7t?src=rss",
+   "summary": "Expert shares a four-domain framework for patient-centered care in older adults. Medscape Medical News"
   },
   {
    "tag": "Middle East",
-   "title": "WHO warns of mounting health risks as exceptional El Niño event hits the Eastern Mediterranean Region",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-12-27T03:52:21+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc3RRSC1pbTU2MW1tcjUzYUVTaE4xSHEyS1BmdFJWLVUwS3ZWdm5FMkVYOE56UHc4Um1sUUdONXNhSDNBUThIbFVqQ3FVLVdJR3NvQkstcVJTd0Fpbm4zYWdab0ZLSUFJU3BFdjRpZmFQcldzVXREOUJ6OUhQVl9wMVV5N0V5aDhWUDAxNHE0TlB4MVpBa1RjZEcxaEszbGdGdFRBV0JnNWp3aFZCaTdzQWJpWUkxQVk3ckJTZlozOWJpSTdMVFFaZVB2QUpNdmJqTHBzclh1bjIwZw?oc=5",
+   "title": "Lives at stake as health funds fall in the Eastern Mediterranean Region",
+   "source": "The Tanzania Times",
+   "date": "2026-12-28T22:59:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0h3MW9ZLTVyV0ZWMmd2R3NtWEp6M3pFdGpjMVFhMUpzZmNmM20zVG5mcWxfbU9EbnNGNWZvVTR2SXRXRXdyNVZGSDdLQ3Bnd0RtT19nOFp1VHRxV19DQURlT0xRdnVqVVBFYkZmdXRjVllYa1ZHcW9ReDhXMGk5ekQ1aEVXQ2d1eS1pbGNiNy1jeFVwcE9UQk1nUUFEdUV3ZTFzZnBIRlhaaGp2ZEdCZHdoaS0?oc=5",
    "summary": ""
   },
   {
@@ -34,14 +42,6 @@
    "summary": ""
   },
   {
-   "tag": "Guidelines",
-   "title": "The biggest men's health challenges have persisted for years. New tools and guidelines offer hope for progress",
-   "source": "PhillyVoice",
-   "date": "2026-12-25T10:01:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmlTYndZSVpKa1hYdVROZ0ZSQmVJZDEtc25ENzRsNl9IWU94Wk9hVnZob3VoMEZLM2hlVE5WaE92dy1VQ0FtSEQzUkdoMHFQb2FMQlNVQncwdXpOcnJ2QXNIUUN3a1hIb25sMThlMkFfLTN6dlVoMFJHR2h4OUp6c1QwMUV3ZVhUQkFIa1dzM1UyTXNXNWQ1VGdxWGV4N28yOFE?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "Drug safety",
    "title": "FDA Recalls and Warnings: Potentially Nonsterile GLP-1s, Hidden Drug in Men’s Supplement, and More",
    "source": "MedShadow Foundation",
@@ -50,19 +50,27 @@
    "summary": ""
   },
   {
+   "tag": "Guidelines",
+   "title": "Gene tests should be routine for the most common fatty sarcoma, new guideline says",
+   "source": "EurekAlert!",
+   "date": "2026-12-28T21:20:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vcXlHOTFUOGhTVmhsLTJnZnl2S3JlRzV6OVZZREoxd3NPMGFzczE0NzhlWndBQjVrNVdFWXlJUExyZzc3VXJ5cDdUVlFDaVBiaEJ1cmhqM0JSSjhi?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Family medicine",
-   "title": "Household Air Pollutants Tied to Childhood Asthma, Wheeze",
+   "title": "Produce Prescriptions Promising, but Will Patients Use It?",
    "source": "Medscape",
-   "date": "2026-12-28T11:10:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/dampness-and-mold-secondhand-smoke-and-vocs-linked-childhood-2026a1001e5w?src=rss",
-   "summary": "Household pollutants such as dampness and mold, secondhand smoke, and volatile organic compounds are linked to a higher risk for childhood asthma and wheeze, a meta-analysis of 287 studies finds. Medscape Medical News"
+   "date": "2026-12-28T22:32:32-05:00",
+   "link": "https://www.medscape.com/viewarticle/produce-prescriptions-promising-will-patients-use-it-2026a1001e7s?src=rss",
+   "summary": "Programs that subsidize fruit and vegetable purchasing show promise for people with diet-sensitive medical conditions and food insecurity, but more data needed and implementation barriers remain. Medscape Medical News"
   },
   {
    "tag": "Middle East",
-   "title": "Ministry Of Health Saudi Arabia",
-   "source": "وزارة الصحة السعودية",
-   "date": "2026-12-26T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWwwdXB0dzRoSkVQMTdLS2p2U3I1ZWI5cjU5WUw0NzZxSWwwd2o1YlgyUlllbE9Kcm5JeGt0SjlJU2FaVWJEMGNKRVVPOFJOSWhRMEVBVEd0VU9yTndMUjktcVEzbjJZcEtqMlFvSTdtbUIyX21oNnlOREFicmQ2aUY0MlhxanZtUjJ4OFNLbkdEcUwxMGY2Zlg1bXYtMmE3Z3ExZi1B?oc=5",
+   "title": "WHO Regional Office highlights frontline role of field epidemiologists in Middle East",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-12-25T10:57:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdlFNNzVSQ0xhWkJFTFlvb3lxbUlfYTdvNlM0N1luOXZpMGxBcWRyRzBkNnVfTDY0UWw4U3RCRkdwOUhQdWlncXNNOHdmVG45aGowLXJPM2hfMHNtS3hMaUJfeDNfQzN3M3E0QVVsUHljOUEycEVhQmlUMjhaOUxtYXNVdzJGWklKM2dmbVcyQ2JvZ2RCSHZRVThraEdVZU9DbUx1SlR5enJoU3hBank4a2tTTnFPellTc0ZnVHozdWVKa0FCYVlZ?oc=5",
    "summary": ""
   },
   {
@@ -82,14 +90,6 @@
    "summary": ""
   },
   {
-   "tag": "Guidelines",
-   "title": "Why new US menopause guidelines back hormone therapy for hot flashes & why it matters for India",
-   "source": "ThePrint",
-   "date": "2026-12-25T08:48:39+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZF82RmdGSk9JN1FzNWJFOVV2THBrYk5oUHNpQVhfYkdBeWtpM3pPbncwNEw4ZlJQVXcyWm1kbkZnM1NWaWxVSXJWV0NaZFNfdV81V3VSdldXSHFiclROYzdiYVlYdVI0OXRfNzR0RUxRR0lZZFZlbU5sOTdNXzhtVFpPY1RuV1R6VGpLeFRzREN2M21NMk1UV2dKWnByZXdhREYxY3dEWUNMNG83NlJ3MlZDeUR3bGEzS2NZTWVONlNjanJVYUxudNIBzgFBVV95cUxONkdkWFR3SkxRV3pGN2lrblBDakRBeTB1UkdqX1d5MG1ndk9IcFU1R3ZKLVQ3SWsyU2I4S09RMm1YOHlaT1FqQ3FrRW40ZExsTFZodW1xaUtKeXU0OUdrelVTM24wYVJDSjA3WXhLRS15SU4tRXNOUVZ2b1VyZzZRSFRjcnJCdTJaNkJUbDFnX3JzTURkaW52bGE0ajJ5RTBCUWluMHV2X2huSktnRDhXeUpXNFdOeDRDOFl6V05YMThwSWoyWXNPSEw2bVVDUQ?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "Drug safety",
    "title": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition",
    "source": "ABC News - Breaking News, Latest News and Videos",
@@ -98,19 +98,27 @@
    "summary": ""
   },
   {
+   "tag": "Guidelines",
+   "title": "The biggest men's health challenges have persisted for years. New tools and guidelines offer hope for progress",
+   "source": "PhillyVoice",
+   "date": "2026-12-25T10:01:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmlTYndZSVpKa1hYdVROZ0ZSQmVJZDEtc25ENzRsNl9IWU94Wk9hVnZob3VoMEZLM2hlVE5WaE92dy1VQ0FtSEQzUkdoMHFQb2FMQlNVQncwdXpOcnJ2QXNIUUN3a1hIb25sMThlMkFfLTN6dlVoMFJHR2h4OUp6c1QwMUV3ZVhUQkFIa1dzM1UyTXNXNWQ1VGdxWGV4N28yOFE?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Family medicine",
-   "title": "Autoimmune Disease Tied to Posttransplant Skin Cancer",
+   "title": "Methotrexate Monitoring Rarely Detects Notable Abnormalities",
    "source": "Medscape",
-   "date": "2026-12-28T09:55:08-05:00",
-   "link": "https://www.medscape.com/viewarticle/autoimmune-disease-linked-higher-risk-skin-cancer-transplant-2026a1001e61?src=rss",
-   "summary": "Transplant recipients with autoimmune disease have a higher skin cancer risk, but whether long-term hydroxychloroquine changes that risk remains unclear. Medscape Medical News"
+   "date": "2026-12-28T11:10:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/low-dose-methotrexate-lab-monitoring-rarely-detects-2026a1001e50?src=rss",
+   "summary": "Routine laboratory monitoring for low-dose methotrexate in adults with immune-mediated inflammatory disease rarely detects clinically significant abnormalities or end-organ injury, per a cohort study. Medscape Medical News"
   },
   {
    "tag": "Middle East",
-   "title": "WHO Regional Office highlights frontline role of field epidemiologists in Middle East",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-12-25T10:57:35+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdlFNNzVSQ0xhWkJFTFlvb3lxbUlfYTdvNlM0N1luOXZpMGxBcWRyRzBkNnVfTDY0UWw4U3RCRkdwOUhQdWlncXNNOHdmVG45aGowLXJPM2hfMHNtS3hMaUJfeDNfQzN3M3E0QVVsUHljOUEycEVhQmlUMjhaOUxtYXNVdzJGWklKM2dmbVcyQ2JvZ2RCSHZRVThraEdVZU9DbUx1SlR5enJoU3hBank4a2tTTnFPellTc0ZnVHozdWVKa0FCYVlZ?oc=5",
+   "title": "WHO warns of rising disease outbreaks as El Niño intensifies in Eastern Mediterranean",
+   "source": "Premium Times Nigeria",
+   "date": "2026-12-23T21:22:34+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ0NLMHJSaUNFV3RTNzgtdkpDdUF6bWJFdVN4SDk5dW9zNjNfdWViMURmRG9JZnNIYXA0Qmw4V3JfV0J3UXBzMXBsTzlaZEFDN1E5aV8tTlBMUXluOXNWRW0tcnp2T2toZUwzSkNUbGFxREtrcTlYWnJ4THBidVlNR2d1aE5ScDg0OTBLcEIzd25aQmVLVmlnV2tXY2lIdl9PT2M2XzNFU3ZQWElXTkFfa0p3TWpVcWszV0hCT1hEQW5oekk3MTRpNVU2amhlVkExYzc1NnFpUXNtWi1PVU1MZg?oc=5",
    "summary": ""
   },
   {
@@ -130,14 +138,6 @@
    "summary": ""
   },
   {
-   "tag": "Guidelines",
-   "title": "New guideline on bilateral vestibular hypofunction rehabilitation",
-   "source": "EurekAlert!",
-   "date": "2026-12-24T18:38:36+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82WWQ2SVdoWGxQcUNzRzhrbVNWel82Vl9yaEJoeHhSeW44cExtTFVMdmRJXzJVLUFMX1RfNjRHRTlURVFfckRHTnpqcHdfSXdMYWdLbi1PLUZNVnRO?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "Drug safety",
    "title": "Ozempic (Semaglutide): Side Effects, Risks & FDA Warnings",
    "source": "Drugwatch.com",
@@ -146,19 +146,27 @@
    "summary": ""
   },
   {
+   "tag": "Guidelines",
+   "title": "New guideline on bilateral vestibular hypofunction rehabilitation",
+   "source": "EurekAlert!",
+   "date": "2026-12-24T18:38:36+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82WWQ2SVdoWGxQcUNzRzhrbVNWel82Vl9yaEJoeHhSeW44cExtTFVMdmRJXzJVLUFMX1RfNjRHRTlURVFfckRHTnpqcHdfSXdMYWdLbi1PLUZNVnRO?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Family medicine",
-   "title": "Hailey-Hailey Disease Carries a Heavy Patient Burden",
+   "title": "Household Air Pollutants Tied to Childhood Asthma, Wheeze",
    "source": "Medscape",
-   "date": "2026-12-28T08:38:32-05:00",
-   "link": "https://www.medscape.com/viewarticle/hailey-hailey-disease-carries-heavy-patient-burden-and-unmet-2026a1001e5f?src=rss",
-   "summary": "Pain, itch, infections, and distress are common in Hailey-Hailey disease, and few patients report satisfaction with treatment, an international survey finds. Medscape Medical News"
+   "date": "2026-12-28T11:10:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/dampness-and-mold-secondhand-smoke-and-vocs-linked-childhood-2026a1001e5w?src=rss",
+   "summary": "Household pollutants such as dampness and mold, secondhand smoke, and volatile organic compounds are linked to a higher risk for childhood asthma and wheeze, a meta-analysis of 287 studies finds. Medscape Medical News"
   },
   {
    "tag": "Middle East",
-   "title": "Sayed Hamid Behbehani Submits $276.3M Lowest Bid for Kuwait Cancer Center Works",
-   "source": "Saudi Gulf Projects",
-   "date": "2026-12-24T15:05:35+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFh3MFc2S3I0c1k2Wm9EQWhNZTdkM19CZFV4cHpWNUgxalVLNzFnUFpPOU5YMDc0Z0RocUx4TE85RWFlYU83VGJMX0JBdUVIdDN2eTNRYlFoemlpMkJ2dEVwb1NJSk9hcC0xZ1p5YjgxV0piTmxTYnlDUGlwNzNVMEd0cWx0YzNFdS10MmVSTEhuSjMxTkQ0YkZLTUJqLWhwTVZGMDlvc1ZFdGJlSkR4Tm42SHZxV3h5VERqWVRYQWZFUTdpRkR6REozR2k?oc=5",
+   "title": "Saudi Ministry of Health and Sanofi partner on Live Well winter campaign to raise awareness of meningitis prevention among pilgrims ahead of peak Umrah season",
+   "source": "Saudi Gazette",
+   "date": "2026-12-21T15:59:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNVWhQUG4zMUxUcGYweGVGeE9wYTlJbnlUQmxXSl9uYWRzc0RBZDBzVzZRNjhEUmZRZWVQMGpFcXlQRU5NcElOLVdRUGtucDNqeEh3Y1ZEMHgwelF4ZmpPSkkya1JRaDJOdURoOVZYb3NYZi1XNUpGR1RTUTV2ZXhuTW9LTzk4TVN1V2gyV2dQUG5rTl8tX2hVLTFKUlNWdmZBaGhFZWFtSm52MFdHUzUybDRZaEo2UjFicUg3VFJoOE52NThldFNfcGd6TlhES0RkV0d5cGJJT0pOV3pOWFB5TE5jUWlqTFZHRzctazlwR20tcnBPRnZPMHZUQ1Bmc0NLaW8yTEhyemJIRkxobkN1eUxMSzZicmktdV9OYk1kelVFVmZNOEo2am9YT1k2QkJSczIweA?oc=5",
    "summary": ""
   },
   {
@@ -179,18 +187,18 @@
   },
   {
    "tag": "Family medicine",
-   "title": "The Mental Health Care Gap Persists Across the Arab World",
+   "title": "Autoimmune Disease Tied to Posttransplant Skin Cancer",
    "source": "Medscape",
-   "date": "2026-12-28T08:07:28-05:00",
-   "link": "https://www.medscape.com/viewarticle/mental-health-care-gap-persists-across-arab-world-2026a1001e5b?src=rss",
-   "summary": "Workforce shortages, financial hardship, social stigma, and armed conflicts leave millions of people across the Arab world without adequate mental health care. Medscape News Middle East"
+   "date": "2026-12-28T09:55:08-05:00",
+   "link": "https://www.medscape.com/viewarticle/autoimmune-disease-linked-higher-risk-skin-cancer-transplant-2026a1001e61?src=rss",
+   "summary": "Transplant recipients with autoimmune disease have a higher skin cancer risk, but whether long-term hydroxychloroquine changes that risk remains unclear. Medscape Medical News"
   },
   {
    "tag": "Middle East",
-   "title": "UAE hypertension screening campaign exceeds target by 56%",
-   "source": "Gulf News",
-   "date": "2026-12-24T11:21:43+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHppQnh1ZDFRbzdqT2owU3Zid0NJV05FaTNTMVc0ME94Q3pkcVd1ampqbVBvZFduOGFSZDVWSEd2VDRPUnNxZlktZE5YaGxpWngzRnVHeXRZWTNKYlZCQncwbHI3SFpHUHR2ejNQdDlSY1BQbEVqWnJrOUMyMzRuM3RjOElRODFDZDVGUkIya180UGFhZUpubGFJSE5kVHhyWEpSdmhB0gG4AUFVX3lxTE1sWG51elI5cXNtM0VkbEpQWGFTVFdPNnE4Xzg0cTlZdzFRc29XNG15QWVJYmY5OUhjMnpTSU92OVBVcU1SYjNRSlVQZjBfWG4zYmxnRFp4cE80d2w5djlMWFQtRnd0bGV0QUx4a0lLTm1aWXhDV1N0MEViX1lvdHBEYnkwQXFvZkdRUEl6YmJoV3BLSnRSZEJNdk5leWhyNE1QT3hSRFBGUkNwX0RRb2dpcDdrMXpuUGU?oc=5",
+   "title": "Syria signs Saudi-backed deal to rehabilitate cardiac hospital in Deir Ezzor",
+   "source": "سانا",
+   "date": "2026-12-21T13:49:38+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5EMGhtdl8zUWhDNGVpdWxHb1ZHNHhHX2VkekNjRjk5VmlKdEg1WDR5OGJKQm54X3dvTVV4cVdxeXlEN2g2ZEpuRmJB?oc=5",
    "summary": ""
   },
   {
@@ -211,18 +219,18 @@
   },
   {
    "tag": "Family medicine",
-   "title": "Alcohol Use May Reduce Immunotherapy Efficacy in Lung Cancer",
+   "title": "Hailey-Hailey Disease Carries a Heavy Patient Burden",
    "source": "Medscape",
-   "date": "2026-12-28T07:07:51-05:00",
-   "link": "https://www.medscape.com/viewarticle/alcohol-use-may-reduce-immunotherapy-efficacy-patients-lung-2026a1001e4t?src=rss",
-   "summary": "In a retrospective study, researchers have found evidence of a link between alcohol use and reduced survival in patients receiving immunotherapy, though more research is needed to confirm this. Medscape Medical News"
+   "date": "2026-12-28T08:38:32-05:00",
+   "link": "https://www.medscape.com/viewarticle/hailey-hailey-disease-carries-heavy-patient-burden-and-unmet-2026a1001e5f?src=rss",
+   "summary": "Pain, itch, infections, and distress are common in Hailey-Hailey disease, and few patients report satisfaction with treatment, an international survey finds. Medscape Medical News"
   },
   {
    "tag": "Middle East",
-   "title": "Oil Fields of Alkebulan with Juanita SALLAH: Egypt's medical promise",
-   "source": "Business & Financial Times",
-   "date": "2026-12-23T10:31:43+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa0ZubEkzbkNYb203alI1SDRDTzBOZ05WRU1GbkcyZk5xZ3JaNzhKdzAyZk1vTFlfcWRYSzB5ZlJtbEtZZmdFUk9IWENaQnMxN0JSeERLaXJ5V2VUSXQ0bFFqaWVBUlE1eXRKOFJNUkVlalNLMnJwejBBbGw5RUhfR245cmxNQ2U1R3dxQXRreUFDcEdvX3hrdVhwRzdXREJpdlE?oc=5",
+   "title": "'Live Well,' YouTube Launch Health Initiative in Arabic to Promote Access to Reliable Information",
+   "source": "وكالة الأنباء السعودية",
+   "date": "2026-12-19T21:05:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2ckJRTWdtcmt4VGdnU0FlUUFhYzNLWmNCY1BZdl9heW5YckRSUmJLQ25HMDFBX21aZHpsaUs0LVJ3OVJqZTNqRER3?oc=5",
    "summary": ""
   },
   {
@@ -231,14 +239,6 @@
    "source": "وكالة الانباء الاردنية",
    "date": "2026-12-09T08:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMktBUW9fWHdwdG9SRTRZTzFXeTBGdmxNSGwyTzVxZGVYQ2Uya1lIT1ZJYWxhUWdPdlRZbmhoanVoV0RDSHVURkNXeWdEZGl6eWNFaUNpVjF3cHRoRG9MS3QyVkZFZFFwaEZEMXZ4bUJxLXNpZ09XQy1vRzdMU2JUQnc0Si1nSDY4X3Jjekp1VHZSTnhfTWttTmxISHRLODJsTjIxZnJxRWtScWFONjl2bmdONUJPN2ZrdHRoNXBxWWxEOGswSDRV?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "New guidelines standardize pathological assessment of pancreatic cancer",
-   "source": "News-Medical",
-   "date": "2026-12-23T02:47:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2xYRE02eFZMNlFnM3d2OENLSEtUUVdlUnhsdWJBRnpRUE5LOUJwNXk1Y0xkQ3cwbnNzZEtsR1NraEJsU3R3ekFQMlRpWmd1WmRMRmpRc0ViVmFxYkExSE9yQm4yakJNYXJDSTdrSGhTUDZLcGxBbFc1U0RxUl9RTlJ2bWQtOFhiSnB2TFN3OUFteTZiYTI1WFJrNzZaSEMtN2pvd3hfbTFmNkFwNWlVUEMyYkltQlU2aXQw?oc=5",
    "summary": ""
   }
  ]
