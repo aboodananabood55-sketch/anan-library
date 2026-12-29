@@ -1,28 +1,76 @@
 {
- "updated": "2026-12-29T04:40:59+00:00",
+ "updated": "2026-12-29T13:38:26+00:00",
  "items": [
   {
+   "tag": "Family medicine",
+   "title": "Hydroxyurea in Pregnancy With CML: No Malformations Seen",
+   "source": "Medscape",
+   "date": "2026-12-29T12:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/hydroxyurea-exposure-pregnant-women-cml-linked-live-births-2026a1001dvd?src=rss",
+   "summary": "Long avoided in early gestation, a cytoreductive drug is given to women with leukemia across 20 pregnancies. What happens to the newborns, and to the mothers afterward? Medscape Medical News"
+  },
+  {
+   "tag": "Middle East",
+   "title": "The Saudi regime is also striking health services in Yemen · Near East News",
+   "source": "Yakın Doğu Haber",
+   "date": "2026-12-29T10:31:16+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE1EdEozR3hKMWM0WWJHakREZmVMTXM0dUpGMUZiVDU0M0h4d1k2UDh4N2Z6Z2c5UXoxVURBekxzcTRiQnkxa0pWWHI4blhwa0dRM21MU2tfaEhBcDJEY3h6NUZYTlpmLVQ4LWFyZzRHWUlkUHRWeGFtYjZSdTl3bTFMRGJDSzFEU3FlazFTMWRZdw?oc=5",
+   "summary": ""
+  },
+  {
    "tag": "Guidelines",
-   "title": "Indian clinical practice consensus guidelines for... : Cancer Research, Statistics, and Treatment",
-   "source": "Ovid",
-   "date": "2026-12-29T00:16:15+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1Q1Mmc0NlNhOF9aTW44djlLbXFjQkttUjh0Tlgxd0U4czR2ZGVEb0ZVTFFqdmpicGRLR0NGSk00c2kwaDJWaGIzWXV0ME5UbFhiOG9MLWVCQ0o0RmRraW5HY1FSSFZRbnZvdUwweVZIa2hwdVpwdUtaVXlBM0c1akdxUzktcFc2VFhQOHptUUMyTy1ZSFpYQnhpT2xnWDg4RHVSLW5YRV9MdU1kSWQ3OWVkTUhTYS1WUGc?oc=5",
+   "title": "Primary aldosteronism: Interpreting the New Guideline Updates",
+   "source": "Cleveland Clinic",
+   "date": "2026-12-29T06:13:54+00:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaHlEVkp3MUxmZTNHQjNsZExNTlBNOGpaYmlRekd2NjVsWFhRYTF2YVJ5aXVXTm53VTdJQnRBV3U5Z2p5R1dnRldtRUVXd1RkSjdPMnptdlVRWmM3d25XYm5ZUXJxRHdFSFFBV3hXR0FtZkNoUXZUM2NCRHZ5YnhJMjhjX1BfU3J2b1g4NFI0aWM1VDV2MUFOelNFRTFEUQ?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "WHO",
+   "title": "World Health Organisation News and Updates",
+   "source": "Adgully",
+   "date": "2026-12-29T05:14:11+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9VZmlvSUVOQlpSNFhKRWtqdUZrZmpGMzF4VWxpcG9TbXFSbjdzX2tLcjQ1Um0yWHZVQmRzRWlFVVFjTi0zM1ZHVw?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Jordan",
+   "title": "Jordanian medical team treats 3 complex brain cases using Gamma Knife",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-12-28T17:56:46+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTklrOFZCQXRUXy1EelF0MWZIelJwdWxLQXBnbnBKeER6U3Y1b1FQay1qRnoxOHZaYWRueUwzbU1OZzR0b0M2VmZNeVJLS1RYRUIwd2NFSC1oM2VQU3QzcTJCQVRyV05sSmVKbG52b1F5WmhrbEdkMklOeEFtYnFGbVY1dkRCc0pwUk96Y2FJSzJ1RmI0VmxtSWxPTE1uX0RLZGlLcms4dXhjVnZkYm9xMEhDUERrNHp5c2c?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Drug safety",
+   "title": "FDA Recalls and Warnings: Potentially Nonsterile GLP-1s, Hidden Drug in Men’s Supplement, and More",
+   "source": "MedShadow Foundation",
+   "date": "2026-12-23T20:26:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmR3M0NUOVNwVjRHODRGQzZBN1hUOFJrS19YUDF5VVM1TDNuSGoxZ2pJaFNfU2EtVXBIVlNBNHk1QXg0RmtIakxfMkV4VUc3Ym1yOGc3Q2lPQ1JMUWFwT2podndKQTJ1dmJsQ0FrTkhjNnpNaVNocng1d0QxdkZjNjFsTEhXMkxRUXpPb0JRRFVDTlBGV2k1WU5RenltOVMtZ0ZycEdvcG4zZTcwamNYRk0yWTRLNUYw?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Do You Know the Four Ms of COPD?",
+   "title": "Anemia May Alter Effect of Complete Revascularization Timing",
    "source": "Medscape",
-   "date": "2026-12-28T23:30:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/do-you-know-four-ms-copd-2026a1001e7t?src=rss",
-   "summary": "Expert shares a four-domain framework for patient-centered care in older adults. Medscape Medical News"
+   "date": "2026-12-29T08:08:14-05:00",
+   "link": "https://www.medscape.com/viewarticle/immediate-complete-revascularization-linked-higher-1-year-2026a1001e9p?src=rss",
+   "summary": "Among patients with STEMI and multivessel disease, anemia status may separate those who tolerate immediate treatment of nonculprit lesions from those who do not. Medscape Medical News"
   },
   {
    "tag": "Middle East",
-   "title": "Lives at stake as health funds fall in the Eastern Mediterranean Region",
-   "source": "The Tanzania Times",
-   "date": "2026-12-28T22:59:56+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0h3MW9ZLTVyV0ZWMmd2R3NtWEp6M3pFdGpjMVFhMUpzZmNmM20zVG5mcWxfbU9EbnNGNWZvVTR2SXRXRXdyNVZGSDdLQ3Bnd0RtT19nOFp1VHRxV19DQURlT0xRdnVqVVBFYkZmdXRjVllYa1ZHcW9ReDhXMGk5ekQ1aEVXQ2d1eS1pbGNiNy1jeFVwcE9UQk1nUUFEdUV3ZTFzZnBIRlhaaGp2ZEdCZHdoaS0?oc=5",
+   "title": "2027: UAE and region at the forefront of a new era in healthcare",
+   "source": "Gulf News",
+   "date": "2026-12-29T01:04:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDUtQkJFX0R2anhObXd4R3FnbFBxZGhfdHNvYVBKbzd3OUloVUpLZW9hUXhhcXdxQWtSZjU3QjlnSmhFZGNtMEJYZ1hjNEtSRlFwMVRHc3U3bExQWUVxcE1MXzAxY29UeXBnUDdRRi1CZXQ5clVXN1M1REhZcGxOSXhLbXI4R3B3T2c2RWp3ZmVZckhuMVdSTWJnY09adnRPZkR5TE11SXRMbGx5Rjd4VNIBwwFBVV95cUxPeDRwWTBCVmphUVgyYTNoOFJiVlJDSU1TbkNLNVF2Rk5WX21yX1RjRmoxeEh4X0Fma2tRN3h6UjFfSUU2Wm41NFM4dzIwSEdHSks0eG9tRTJuMUhiNnpNZUUtcUVnekNnWTBXVklnY29QTTRueFFKRVR3VUZiVmJnQ3QyakI0THhzXzh0OEl2Nlpzelh5SS0yUWNybE41WUMxUG0zZVc5eEFxaVF6TGRfTTVFNjNyTng2VzlHenYxSTNGc1k?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "Gene tests should be routine for the most common fatty sarcoma, new guideline says",
+   "source": "EurekAlert!",
+   "date": "2026-12-28T21:20:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vcXlHOTFUOGhTVmhsLTJnZnl2S3JlRzV6OVZZREoxd3NPMGFzczE0NzhlWndBQjVrNVdFWXlJUExyZzc3VXJ5cDdUVlFDaVBiaEJ1cmhqM0JSSjhi?oc=5",
    "summary": ""
   },
   {
@@ -35,6 +83,54 @@
   },
   {
    "tag": "Jordan",
+   "title": "Jordan enacts updated regulations for biosimilar drug registration",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-12-27T10:49:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNU9sUHNKWUM3dTJzNWkzUFJ3WTJwdUpRS0dkRTVpTXRTZzNuRFcxZ2FMTnpoc2RTYU0ta3BEZFNUc0JvQUk0MDhteHNieWpiN0tVMFdmYzBYNHptSXVRRFVIX3ZBbElXb2pFQ29qTkFVYnZFRk5XZE9YR01vMDNnckxyM3E5aW9qQS1RUzNwY1hHWVZfaEFKQ2VmRGVHbXlqUTFLX0g5eWtPSkZBaV9hT0o0WQ?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Drug safety",
+   "title": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "date": "2026-12-21T09:35:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMalhDUWhnTGRYQmtlbzRCR3Q4Wkg2d1Z4aW9tMTF1bllVVGgydGVYY0lJUzJNUdIBoAFBVV95cUxPYTdaNm5iZ0kwc1FQWGp3VEhrQTNIWlBtVmxselFYTDRicXhZUGlQN1RBWHRWOWNVVkNMbGdnT1FoMWNyTmdraV9zRmtVaXJMdDhMZ21GMVFsTk5GVU83NVZncXRvbnN1b0V4LUJwY2JTbDlFcngxOW9RRlo3QnlxcjVDY0FYNnZPYWk2VVUwMTFYT1dEb3dYeWY2ajhuV2U2?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "First-Trimester Scan Tied to Fewer Terminations at 20+ Weeks",
+   "source": "Medscape",
+   "date": "2026-12-29T07:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/first-trimester-anomaly-scan-shifts-referral-patterns-and-2026a1001dzb?src=rss",
+   "summary": "Introducing a first-trimester anomaly scan changes which scan prompts referral for foetal abnormalities and is linked to fewer pregnancy terminations at or after 20 weeks Medscape UK"
+  },
+  {
+   "tag": "Middle East",
+   "title": "Lives on the line as health funding falls short across the Eastern Mediterranean Region",
+   "source": "The Tanzania Times",
+   "date": "2026-12-28T22:59:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0h3MW9ZLTVyV0ZWMmd2R3NtWEp6M3pFdGpjMVFhMUpzZmNmM20zVG5mcWxfbU9EbnNGNWZvVTR2SXRXRXdyNVZGSDdLQ3Bnd0RtT19nOFp1VHRxV19DQURlT0xRdnVqVVBFYkZmdXRjVllYa1ZHcW9ReDhXMGk5ekQ1aEVXQ2d1eS1pbGNiNy1jeFVwcE9UQk1nUUFEdUV3ZTFzZnBIRlhaaGp2ZEdCZHdoaS0?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "The biggest men's health challenges have persisted for years. New tools and guidelines offer hope for progress",
+   "source": "PhillyVoice",
+   "date": "2026-12-25T10:01:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmlTYndZSVpKa1hYdVROZ0ZSQmVJZDEtc25ENzRsNl9IWU94Wk9hVnZob3VoMEZLM2hlVE5WaE92dy1VQ0FtSEQzUkdoMHFQb2FMQlNVQncwdXpOcnJ2QXNIUUN3a1hIb25sMThlMkFfLTN6dlVoMFJHR2h4OUp6c1QwMUV3ZVhUQkFIa1dzM1UyTXNXNWQ1VGdxWGV4N28yOFE?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "WHO",
+   "title": "Building a healthier Nepal: Reflecting on a year of progress with WHO and partners",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-12-24T10:19:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa0tsdEJPOWNzWEZRVFBvTVd2UmNja0JNOGhIQWR2RDhHRkFQNXdXVmw2ZjctOFZxaFBSSWNXalZza1hsQVRDcmlXZUZnRjJMSklvbnE5S3VXdG9PeTVsTHQ2cFh0YUxFM1BjWlUwZ21Cd3p4QlJ0MHp4UDk4aFY1RHJ0bGpYTU4yaXdQZTUyMGRjckRlT0pKMnhYcWRLazFDc1lLdEVtSlg3R2RpTHZPTEJiN0xEOFRKTDBQaFprdm5MOXlkZGMtQnhJOA?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Jordan",
    "title": "JFDA Shuts Down Unlicensed Cosmetic Clinic in Amman Gym",
    "source": "وكالة الانباء الاردنية",
    "date": "2026-12-25T11:51:14+00:00",
@@ -43,34 +139,34 @@
   },
   {
    "tag": "Drug safety",
-   "title": "FDA Recalls and Warnings: Potentially Nonsterile GLP-1s, Hidden Drug in Men’s Supplement, and More",
-   "source": "MedShadow Foundation",
-   "date": "2026-12-23T20:26:21+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmR3M0NUOVNwVjRHODRGQzZBN1hUOFJrS19YUDF5VVM1TDNuSGoxZ2pJaFNfU2EtVXBIVlNBNHk1QXg0RmtIakxfMkV4VUc3Ym1yOGc3Q2lPQ1JMUWFwT2podndKQTJ1dmJsQ0FrTkhjNnpNaVNocng1d0QxdkZjNjFsTEhXMkxRUXpPb0JRRFVDTlBGV2k1WU5RenltOVMtZ0ZycEdvcG4zZTcwamNYRk0yWTRLNUYw?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "Gene tests should be routine for the most common fatty sarcoma, new guideline says",
-   "source": "EurekAlert!",
-   "date": "2026-12-28T21:20:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vcXlHOTFUOGhTVmhsLTJnZnl2S3JlRzV6OVZZREoxd3NPMGFzczE0NzhlWndBQjVrNVdFWXlJUExyZzc3VXJ5cDdUVlFDaVBiaEJ1cmhqM0JSSjhi?oc=5",
+   "title": "Ozempic (Semaglutide): Side Effects, Risks & FDA Warnings",
+   "source": "Drugwatch.com",
+   "date": "2026-12-17T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFZEwyRWpXb2JWaWdnSjZhc1F6OThVMWJ5WE5ObDYweUtJY1VhMUlndW4yYmdMLXFkeG1idTVoU1lXYk9nVEFkZk9B?oc=5",
    "summary": ""
   },
   {
    "tag": "Family medicine",
-   "title": "Produce Prescriptions Promising, but Will Patients Use It?",
+   "title": "PPI Use After PCI Extends Beyond Dual Antiplatelet Therapy",
    "source": "Medscape",
-   "date": "2026-12-28T22:32:32-05:00",
-   "link": "https://www.medscape.com/viewarticle/produce-prescriptions-promising-will-patients-use-it-2026a1001e7s?src=rss",
-   "summary": "Programs that subsidize fruit and vegetable purchasing show promise for people with diet-sensitive medical conditions and food insecurity, but more data needed and implementation barriers remain. Medscape Medical News"
+   "date": "2026-12-29T07:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/over-half-patients-starting-prophylactic-ppis-after-first-2026a1001dzf?src=rss",
+   "summary": "Most patients who start a proton pump inhibitor after percutaneous coronary intervention continue taking it beyond the usual dual antiplatelet therapy period. Medscape News UK"
   },
   {
    "tag": "Middle East",
-   "title": "WHO Regional Office highlights frontline role of field epidemiologists in Middle East",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-12-25T10:57:35+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdlFNNzVSQ0xhWkJFTFlvb3lxbUlfYTdvNlM0N1luOXZpMGxBcWRyRzBkNnVfTDY0UWw4U3RCRkdwOUhQdWlncXNNOHdmVG45aGowLXJPM2hfMHNtS3hMaUJfeDNfQzN3M3E0QVVsUHljOUEycEVhQmlUMjhaOUxtYXNVdzJGWklKM2dmbVcyQ2JvZ2RCSHZRVThraEdVZU9DbUx1SlR5enJoU3hBank4a2tTTnFPellTc0ZnVHozdWVKa0FCYVlZ?oc=5",
+   "title": "WHO warns of mounting health risks as exceptional El Niño event hits the Eastern Mediterranean Region",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-12-27T03:52:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc3RRSC1pbTU2MW1tcjUzYUVTaE4xSHEyS1BmdFJWLVUwS3ZWdm5FMkVYOE56UHc4Um1sUUdONXNhSDNBUThIbFVqQ3FVLVdJR3NvQkstcVJTd0Fpbm4zYWdab0ZLSUFJU3BFdjRpZmFQcldzVXREOUJ6OUhQVl9wMVV5N0V5aDhWUDAxNHE0TlB4MVpBa1RjZEcxaEszbGdGdFRBV0JnNWp3aFZCaTdzQWJpWUkxQVk3ckJTZlozOWJpSTdMVFFaZVB2QUpNdmJqTHBzclh1bjIwZw?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Guidelines",
+   "title": "New guideline on bilateral vestibular hypofunction rehabilitation",
+   "source": "EurekAlert!",
+   "date": "2026-12-24T18:38:36+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82WWQ2SVdoWGxQcUNzRzhrbVNWel82Vl9yaEJoeHhSeW44cExtTFVMdmRJXzJVLUFMX1RfNjRHRTlURVFfckRHTnpqcHdfSXdMYWdLbi1PLUZNVnRO?oc=5",
    "summary": ""
   },
   {
@@ -83,98 +179,26 @@
   },
   {
    "tag": "Jordan",
-   "title": "Jordan's Medical Sector Established Regional Reputation: Official - The Jordan News Agency",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-12-25T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0lILWx5U2wzWldNdHJDaFRSNEhleTFzcnR2SHdTOURKSllMNGJZM1lqa2gxVzFjc25walZZcU9QcFExMEF4VWctSXBpVWxTcUpFaEVPYW14M2tpQlY1UnhpRWVFdVNJdWhibmtoaldydWJCWWlqV3llSWtPSWF4QThZdjludnVfYk90NWRSQjhOemF6ajdnb09HeThHdjFpQkpUZzA4N256Zw?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Drug safety",
-   "title": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "date": "2026-12-21T09:35:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMalhDUWhnTGRYQmtlbzRCR3Q4Wkg2d1Z4aW9tMTF1bllVVGgydGVYY0lJUzJNUdIBoAFBVV95cUxPYTdaNm5iZ0kwc1FQWGp3VEhrQTNIWlBtVmxselFYTDRicXhZUGlQN1RBWHRWOWNVVkNMbGdnT1FoMWNyTmdraV9zRmtVaXJMdDhMZ21GMVFsTk5GVU83NVZncXRvbnN1b0V4LUJwY2JTbDlFcngxOW9RRlo3QnlxcjVDY0FYNnZPYWk2VVUwMTFYT1dEb3dYeWY2ajhuV2U2?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "The biggest men's health challenges have persisted for years. New tools and guidelines offer hope for progress",
-   "source": "PhillyVoice",
-   "date": "2026-12-25T10:01:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmlTYndZSVpKa1hYdVROZ0ZSQmVJZDEtc25ENzRsNl9IWU94Wk9hVnZob3VoMEZLM2hlVE5WaE92dy1VQ0FtSEQzUkdoMHFQb2FMQlNVQncwdXpOcnJ2QXNIUUN3a1hIb25sMThlMkFfLTN6dlVoMFJHR2h4OUp6c1QwMUV3ZVhUQkFIa1dzM1UyTXNXNWQ1VGdxWGV4N28yOFE?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Methotrexate Monitoring Rarely Detects Notable Abnormalities",
-   "source": "Medscape",
-   "date": "2026-12-28T11:10:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/low-dose-methotrexate-lab-monitoring-rarely-detects-2026a1001e50?src=rss",
-   "summary": "Routine laboratory monitoring for low-dose methotrexate in adults with immune-mediated inflammatory disease rarely detects clinically significant abnormalities or end-organ injury, per a cohort study. Medscape Medical News"
-  },
-  {
-   "tag": "Middle East",
-   "title": "WHO warns of rising disease outbreaks as El Niño intensifies in Eastern Mediterranean",
-   "source": "Premium Times Nigeria",
-   "date": "2026-12-23T21:22:34+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ0NLMHJSaUNFV3RTNzgtdkpDdUF6bWJFdVN4SDk5dW9zNjNfdWViMURmRG9JZnNIYXA0Qmw4V3JfV0J3UXBzMXBsTzlaZEFDN1E5aV8tTlBMUXluOXNWRW0tcnp2T2toZUwzSkNUbGFxREtrcTlYWnJ4THBidVlNR2d1aE5ScDg0OTBLcEIzd25aQmVLVmlnV2tXY2lIdl9PT2M2XzNFU3ZQWElXTkFfa0p3TWpVcWszV0hCT1hEQW5oekk3MTRpNVU2amhlVkExYzc1NnFpUXNtWi1PVU1MZg?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "WHO",
-   "title": "Following health tips can take up to 22 hours daily. Who has that?",
-   "source": "Science News",
-   "date": "2026-12-21T16:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IRlBISmlLUnNNMHppUzJ0WlRaM3NzSVlkeFYxWkk4ajBSRnlmbEJXZ1ZBVmNWQy1wM0ExQVY1bmEwVVNvWG96d2l1Q1VLX3hLcTNLY2xmdTBRY2hXTVo4Y1BQYVY3aFdrdVAtUnNOeHRoVGZWcERSR3BHYkdhYUk?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
-   "title": "Algerian delegation examines Jordan’s drug registration and oversight systems",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-12-24T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnVSR0lJVHVOUXZWWmE0T3FsZjE2TFF0cnZKOG1FM2ZIX3ZtX0MwSURwNlRrS0lUVC1ETjQtenpjUHVQSVFhSDgxcWJPaHU0X3pCcGZuQTNHaWVGSy1aUnpLSEFzczVyc2pHbkhobG9SRlZpSEViOE9uWDR2a00zRnJfTFV2dEZTNkZLck42akxoTWlUeFhJQWxQZWpxSk9BeVdFUkRIMVZ3THJSX25TOTVwMFdXdXM0UnJr?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Drug safety",
-   "title": "Ozempic (Semaglutide): Side Effects, Risks & FDA Warnings",
-   "source": "Drugwatch.com",
-   "date": "2026-12-17T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFZEwyRWpXb2JWaWdnSjZhc1F6OThVMWJ5WE5ObDYweUtJY1VhMUlndW4yYmdMLXFkeG1idTVoU1lXYk9nVEFkZk9B?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Guidelines",
-   "title": "New guideline on bilateral vestibular hypofunction rehabilitation",
-   "source": "EurekAlert!",
-   "date": "2026-12-24T18:38:36+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82WWQ2SVdoWGxQcUNzRzhrbVNWel82Vl9yaEJoeHhSeW44cExtTFVMdmRJXzJVLUFMX1RfNjRHRTlURVFfckRHTnpqcHdfSXdMYWdLbi1PLUZNVnRO?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Household Air Pollutants Tied to Childhood Asthma, Wheeze",
-   "source": "Medscape",
-   "date": "2026-12-28T11:10:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/dampness-and-mold-secondhand-smoke-and-vocs-linked-childhood-2026a1001e5w?src=rss",
-   "summary": "Household pollutants such as dampness and mold, secondhand smoke, and volatile organic compounds are linked to a higher risk for childhood asthma and wheeze, a meta-analysis of 287 studies finds. Medscape Medical News"
-  },
-  {
-   "tag": "Middle East",
-   "title": "Saudi Ministry of Health and Sanofi partner on Live Well winter campaign to raise awareness of meningitis prevention among pilgrims ahead of peak Umrah season",
-   "source": "Saudi Gazette",
-   "date": "2026-12-21T15:59:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNVWhQUG4zMUxUcGYweGVGeE9wYTlJbnlUQmxXSl9uYWRzc0RBZDBzVzZRNjhEUmZRZWVQMGpFcXlQRU5NcElOLVdRUGtucDNqeEh3Y1ZEMHgwelF4ZmpPSkkya1JRaDJOdURoOVZYb3NYZi1XNUpGR1RTUTV2ZXhuTW9LTzk4TVN1V2gyV2dQUG5rTl8tX2hVLTFKUlNWdmZBaGhFZWFtSm52MFdHUzUybDRZaEo2UjFicUg3VFJoOE52NThldFNfcGd6TlhES0RkV0d5cGJJT0pOV3pOWFB5TE5jUWlqTFZHRzctazlwR20tcnBPRnZPMHZUQ1Bmc0NLaW8yTEhyemJIRkxobkN1eUxMSzZicmktdV9OYk1kelVFVmZNOEo2am9YT1k2QkJSczIweA?oc=5",
-   "summary": ""
-  },
-  {
-   "tag": "Jordan",
    "title": "In Video...... Zain Jordan Continues to Strengthen Its Impact Across the Health, Education, and Environment Sectors.",
    "source": "العراب نيوز",
    "date": "2026-12-23T15:01:25+00:00",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rY1pRUjJfZTVYMEYyb0ZMYnZQd3hjVE5iX3UtMGRaalk0Q3JSNDZQcEkweDI1SzY0Sm9iX0pRUUVCM2FibWNIYzN6Y1dMQmM?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Pituitary Hormone Deficiency Common in Primary Empty Sella",
+   "source": "Medscape",
+   "date": "2026-12-29T07:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/primary-empty-sella-pituitary-deficiency-less-frequent-when-2026a1001e3p?src=rss",
+   "summary": "A Danish study finds nearly 1 in 5 patients with primary empty sella have at least one pituitary hormone deficiency. Medscape News UK"
+  },
+  {
+   "tag": "Middle East",
+   "title": "WHO Regional Office highlights frontline role of field epidemiologists in Middle East",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-12-25T10:57:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdlFNNzVSQ0xhWkJFTFlvb3lxbUlfYTdvNlM0N1luOXZpMGxBcWRyRzBkNnVfTDY0UWw4U3RCRkdwOUhQdWlncXNNOHdmVG45aGowLXJPM2hfMHNtS3hMaUJfeDNfQzN3M3E0QVVsUHljOUEycEVhQmlUMjhaOUxtYXNVdzJGWklKM2dmbVcyQ2JvZ2RCSHZRVThraEdVZU9DbUx1SlR5enJoU3hBank4a2tTTnFPellTc0ZnVHozdWVKa0FCYVlZ?oc=5",
    "summary": ""
   },
   {
@@ -186,27 +210,35 @@
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "Autoimmune Disease Tied to Posttransplant Skin Cancer",
-   "source": "Medscape",
-   "date": "2026-12-28T09:55:08-05:00",
-   "link": "https://www.medscape.com/viewarticle/autoimmune-disease-linked-higher-risk-skin-cancer-transplant-2026a1001e61?src=rss",
-   "summary": "Transplant recipients with autoimmune disease have a higher skin cancer risk, but whether long-term hydroxychloroquine changes that risk remains unclear. Medscape Medical News"
-  },
-  {
-   "tag": "Middle East",
-   "title": "Syria signs Saudi-backed deal to rehabilitate cardiac hospital in Deir Ezzor",
-   "source": "سانا",
-   "date": "2026-12-21T13:49:38+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5EMGhtdl8zUWhDNGVpdWxHb1ZHNHhHX2VkekNjRjk5VmlKdEg1WDR5OGJKQm54X3dvTVV4cVdxeXlEN2g2ZEpuRmJB?oc=5",
+   "tag": "WHO",
+   "title": "WHO updates dementia guide",
+   "source": "theageingagenda.com.au",
+   "date": "2026-12-22T04:27:02+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPazlTRDh1WFJNSEM5dlQzamozbHBwcElBT0VXc1RDMDRpQ3dSMHN4SVZtY3VNMWppZWc3ejV3VWNrZllncVJGUDNCSFBtRTk0cFotalU2RkY4YjdfNFd5OExkZGx2Z0pYRkxHQzZnbDFfSFJVaE1zY0ZuWDI3aWNXenROQjZ0S3FuN2ljam5Qc3FMZw?oc=5",
    "summary": ""
   },
   {
    "tag": "Jordan",
-   "title": "Dr. Jordan Green on the Future of Spine Surgery and Regenerative Medicine",
-   "source": "MedicalResearch.com",
-   "date": "2026-12-18T17:18:40+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSGtBaTBEdHNkMmpkTGxuRTJ3UzU1RU9QejlJRF9JTXJXMUcwS05hMWtXZl9sa2pXVTk0VVB2WkpzeFhtQmQxal9Fak5yTThERm5jU091NDV0VWY0cFFTTGRyQmszRFU0cjUtUV83TE9JalI5UVBReTk2VUZOZ1Vxd2xIY0ZFRGZEMUd0YWtESnRpYUxvWnN2RENMMGtTbmVsTUJv?oc=5",
+   "title": "Jordan Field Hospital in Gaza Performs 12 Specialized Surgeries",
+   "source": "وكالة الانباء الاردنية",
+   "date": "2026-12-23T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTG5yZkZwSjhlN3pNUlJLLU9YU2wtWEJ6dy1aQkJRRUFuQ1RYcTVqeklTS1hIeThTc2dyU3ZCTUNtSXlCR05meERQNlZCeXNWdTFCekV1R2RLRmFfcGQ0cHpMQ3lHNnplVm9DcjUxdktKTTBsVld4MHQ3d0tYbHV3c1pKdlJHdDlFRlJWU3hqb19IZ0l2aWlNdUkxcDQ2MWdzd3A5RDM5S0FCUQ?oc=5",
+   "summary": ""
+  },
+  {
+   "tag": "Family medicine",
+   "title": "Cancer Patients Waiting Months for NHS Mental Health Support",
+   "source": "Medscape",
+   "date": "2026-12-29T06:52:03-05:00",
+   "link": "https://www.medscape.com/s/viewarticle/cancer-patients-waiting-months-nhs-mental-health-support-2026a1001e9n?src=rss",
+   "summary": "Maggie's found cancer patients wait 16 weeks on average for psychological support in England. Press Association"
+  },
+  {
+   "tag": "Middle East",
+   "title": "UAE hypertension screening campaign exceeds target by 56%",
+   "source": "Gulf News",
+   "date": "2026-12-24T11:21:43+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHppQnh1ZDFRbzdqT2owU3Zid0NJV05FaTNTMVc0ME94Q3pkcVd1ampqbVBvZFduOGFSZDVWSEd2VDRPUnNxZlktZE5YaGxpWngzRnVHeXRZWTNKYlZCQncwbHI3SFpHUHR2ejNQdDlSY1BQbEVqWnJrOUMyMzRuM3RjOElRODFDZDVGUkIya180UGFhZUpubGFJSE5kVHhyWEpSdmhB0gG4AUFVX3lxTE1sWG51elI5cXNtM0VkbEpQWGFTVFdPNnE4Xzg0cTlZdzFRc29XNG15QWVJYmY5OUhjMnpTSU92OVBVcU1SYjNRSlVQZjBfWG4zYmxnRFp4cE80d2w5djlMWFQtRnd0bGV0QUx4a0lLTm1aWXhDV1N0MEViX1lvdHBEYnkwQXFvZkdRUEl6YmJoV3BLSnRSZEJNdk5leWhyNE1QT3hSRFBGUkNwX0RRb2dpcDdrMXpuUGU?oc=5",
    "summary": ""
   },
   {
@@ -218,27 +250,19 @@
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "Hailey-Hailey Disease Carries a Heavy Patient Burden",
-   "source": "Medscape",
-   "date": "2026-12-28T08:38:32-05:00",
-   "link": "https://www.medscape.com/viewarticle/hailey-hailey-disease-carries-heavy-patient-burden-and-unmet-2026a1001e5f?src=rss",
-   "summary": "Pain, itch, infections, and distress are common in Hailey-Hailey disease, and few patients report satisfaction with treatment, an international survey finds. Medscape Medical News"
-  },
-  {
-   "tag": "Middle East",
-   "title": "'Live Well,' YouTube Launch Health Initiative in Arabic to Promote Access to Reliable Information",
-   "source": "وكالة الأنباء السعودية",
-   "date": "2026-12-19T21:05:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2ckJRTWdtcmt4VGdnU0FlUUFhYzNLWmNCY1BZdl9heW5YckRSUmJLQ25HMDFBX21aZHpsaUs0LVJ3OVJqZTNqRER3?oc=5",
+   "tag": "WHO",
+   "title": "Following health tips can take up to 22 hours daily. Who has that?",
+   "source": "Science News",
+   "date": "2026-12-21T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IRlBISmlLUnNNMHppUzJ0WlRaM3NzSVlkeFYxWkk4ajBSRnlmbEJXZ1ZBVmNWQy1wM0ExQVY1bmEwVVNvWG96d2l1Q1VLX3hLcTNLY2xmdTBRY2hXTVo4Y1BQYVY3aFdrdVAtUnNOeHRoVGZWcERSR3BHYkdhYUk?oc=5",
    "summary": ""
   },
   {
    "tag": "Jordan",
-   "title": "Jordan Advances Regulatory Reliance Framework to Accelerate Drug Approvals",
-   "source": "وكالة الانباء الاردنية",
-   "date": "2026-12-09T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMktBUW9fWHdwdG9SRTRZTzFXeTBGdmxNSGwyTzVxZGVYQ2Uya1lIT1ZJYWxhUWdPdlRZbmhoanVoV0RDSHVURkNXeWdEZGl6eWNFaUNpVjF3cHRoRG9MS3QyVkZFZFFwaEZEMXZ4bUJxLXNpZ09XQy1vRzdMU2JUQnc0Si1nSDY4X3Jjekp1VHZSTnhfTWttTmxISHRLODJsTjIxZnJxRWtScWFONjl2bmdONUJPN2ZrdHRoNXBxWWxEOGswSDRV?oc=5",
+   "title": "Dr. Jordan Green on the Future of Spine Surgery and Regenerative Medicine",
+   "source": "MedicalResearch.com",
+   "date": "2026-12-18T17:18:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSGtBaTBEdHNkMmpkTGxuRTJ3UzU1RU9QejlJRF9JTXJXMUcwS05hMWtXZl9sa2pXVTk0VVB2WkpzeFhtQmQxal9Fak5yTThERm5jU091NDV0VWY0cFFTTGRyQmszRFU0cjUtUV83TE9JalI5UVBReTk2VUZOZ1Vxd2xIY0ZFRGZEMUd0YWtESnRpYUxvWnN2RENMMGtTbmVsTUJv?oc=5",
    "summary": ""
   }
  ]
