@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-31T15:22:59+00:00",
+ "updated": "2026-12-31T21:54:33+00:00",
  "items": [
+  {
+   "tag": "Family medicine",
+   "title": "ADHD and Comorbid SUD: Can One Approach Treat Both?",
+   "source": "Medscape",
+   "date": "2026-12-31T14:29:43-05:00",
+   "link": "https://www.medscape.com/viewarticle/adhd-and-comorbid-substance-use-disorder-can-one-approach-2026a1001ehv?src=rss",
+   "summary": "ADHD medications modestly improved ADHD symptoms, but their impact on comorbid substance use disorder remains uncertain. Medscape Medical News"
+  },
+  {
+   "tag": "WHO",
+   "title": "Report: Only one in five children in Poland gets daily physical activity amount recommended by WHO",
+   "source": "Science in Poland",
+   "date": "2026-12-31T13:56:44+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcDYtTm55NkM5VkhNX1JQMVRJdVZ1SjdJVG9LOEd5R242VWxhUXB2VTcyTjc1STJHZ3RXdzlpODVETUJISlRYRWpVZ0tXdmIwLVdpRW1tUTRPd3RzZ0h1ODNtdWo2dDFPR3Vsd2VfYnQxM2Y0bGNZY3hiOUowWUV2X1duM3VVZ1FrVGxnb2VEQU14bEo4b29pYVd0dm5FR0YwTmRLeFBFU1drS0RWNDBTemVJaXlucGp4V21fX0xUMHk?oc=5",
+   "summary": ""
+  },
   {
    "tag": "Middle East",
    "title": "UAE health in 2026: AI push, nine No 1 global ranks and new prevention plan",
@@ -8,14 +24,6 @@
    "date": "2026-12-31T13:50:08+00:00",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSklEUTQ0QlpqNTlRMEFCcldxQk5zdjN2cEVUM0ljRWNaVngxb0NUU05VaWpRMmRXTDNOSkNVSllmN0lWM1RYV0wyZ3pfV1I4X1VGbTNDYjl2VlBhSG1qRWtqSUhpdFVNTnFacFU0OElQc0lPZ3dZMHY3N3B5dlhBWlk5djNLTzV0V0VucGxXWExpaVZjOUJ4MTEtczN3TUNEU05GNmtPZExLSGwxY0RB0gG_AUFVX3lxTE9QSDlGblpsV0xwaWp4YXZZaFFTV1pqbldMQThjX29UeW95Vms1eUdQV0VIRmlYeHVxRUhYdVd5Q28zWl9VLWkxTDJ2djV1bVE2V3BiQUNVVm5BVzRTa3lDTTVEUXVteFdnLVBsT285aWxRV0UwOHRVWVJPX1llOTlsTTlzYlhXb1dWa3d1V0lzSUhFalltMUpSd05zU1J3QXZfOUVUcFNwdnVXRUd5dG5Ud2dUODNSS1JJdGx5dGJj?oc=5",
    "summary": ""
-  },
-  {
-   "tag": "Family medicine",
-   "title": "Modernizing Primary Care for Gen Z and Millennials",
-   "source": "Medscape",
-   "date": "2026-12-31T07:02:40-05:00",
-   "link": "https://www.medscape.com/viewarticle/modernizing-primary-care-gen-z-and-millennials-2026a1001egp?src=rss",
-   "summary": "Strong majorities of younger patients turn to AI before seeking professional care. Here’s how you can get them back to complete care. Medscape Medical News"
   },
   {
    "tag": "Jordan",
@@ -34,14 +42,6 @@
    "summary": ""
   },
   {
-   "tag": "WHO",
-   "title": "WHO Recommends LP.8.1 Antigen for COVID-19 Vaccines",
-   "source": "Sada Elbalad English",
-   "date": "2026-12-25T21:41:58+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZUWhUdTlscnRmRzhlM0VCLXNKdmRtSXNiU2M1dW4zRzB1ZFQxOFFCWTVJSjV6eHI1WWt5eGxaX0RHZldtdjV0QlUzc3EzeW5oRlpOdmtJLUhPR0llMGQwTHVVTkxOcmVqMk4wTHJSUjEydnpG?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "Drug safety",
    "title": "FDA Recalls and Warnings: Potentially Nonsterile GLP-1s, Hidden Drug in Men’s Supplement, and More",
    "source": "MedShadow Foundation",
@@ -50,20 +50,28 @@
    "summary": ""
   },
   {
-   "tag": "Middle East",
-   "title": "Arab League backs regional health aid for Palestine, Sudan, Yemen",
-   "source": "Howl.Link",
-   "date": "2026-12-30T20:56:14+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE53cllTQnZneUNmRnNTNmxYU0VaNklFSENINjZvUGRrZzZ3aUZVcjNLU283aERCbnRwWnNz?oc=5",
+   "tag": "Family medicine",
+   "title": "Newly Diagnosed IBD: What to Say First",
+   "source": "Medscape",
+   "date": "2026-12-31T11:59:28-05:00",
+   "link": "https://www.medscape.com/viewarticle/newly-diagnosed-ibd-what-say-first-2026a1001ehn?src=rss",
+   "summary": "Relief. Grief. Fear of what's next. Your newly diagnosed IBD patient may feel all three. Here's how to get that first conversation right. Medscape Medical News"
+  },
+  {
+   "tag": "WHO",
+   "title": "World Health Organisation News and Updates",
+   "source": "Adgully",
+   "date": "2026-12-29T05:14:11+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9VZmlvSUVOQlpSNFhKRWtqdUZrZmpGMzF4VWxpcG9TbXFSbjdzX2tLcjQ1Um0yWHZVQmRzRWlFVVFjTi0zM1ZHVw?oc=5",
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "Early Graft Failure Is Tied to Mortality in Older Kidney Transplant Recipients",
-   "source": "Medscape",
-   "date": "2026-12-31T07:00:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/early-graft-failure-linked-higher-first-year-mortality-2026a1001e9f?src=rss",
-   "summary": "Among adults aged 70 years or older who receive their first kidney transplant from a deceased donor, early graft failure is independently tied to mortality within the first year after transplant. Medscape News UK"
+   "tag": "Middle East",
+   "title": "Protecting children from violence: Eastern Mediterranean countries strengthen commitments to prevention and care",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-12-31T08:37:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa2MxV3JtRnZkUW1iUmQzckpZS2N4VWdDRXQ1YUpQTzNIUWZwdkMtd05CYWpuMnNwU0VOeTdLSmtfUC01VHY5RTRZVlJMWno2MXh3MWdHd2V0d3NacEhEZEtNVjFmT0RRQUVLRnFRRHBYWTJ1UlB1Qm9fZW9xeHBzNXFDSWgyVzVIOU5IYkdwdl9vRVlqY2VxX1laRklhNnF4WWhVQTFXT0J1c3p5X19KWU9OYWwxUDlJWENFNnlwZlQ1N2gyVmZ3QUkzRlJkeXJDV0lSSGoxc2FGWG82dVlodWQtY3ZodUU?oc=5",
+   "summary": ""
   },
   {
    "tag": "Jordan",
@@ -82,14 +90,6 @@
    "summary": ""
   },
   {
-   "tag": "WHO",
-   "title": "Following health tips can take up to 22 hours daily. Who has that?",
-   "source": "Science News",
-   "date": "2026-12-21T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IRlBISmlLUnNNMHppUzJ0WlRaM3NzSVlkeFYxWkk4ajBSRnlmbEJXZ1ZBVmNWQy1wM0ExQVY1bmEwVVNvWG96d2l1Q1VLX3hLcTNLY2xmdTBRY2hXTVo4Y1BQYVY3aFdrdVAtUnNOeHRoVGZWcERSR3BHYkdhYUk?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "Drug safety",
    "title": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition",
    "source": "ABC News - Breaking News, Latest News and Videos",
@@ -98,20 +98,28 @@
    "summary": ""
   },
   {
-   "tag": "Middle East",
-   "title": "UAE parents face fines of up to Dh20,000 for skipping children's mandatory vaccines",
-   "source": "Gulf News",
-   "date": "2026-12-30T07:51:11+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTi1KSFdlME04dHJxRHdjaGZiNFA2bFZHRDI2aTBVX3hRX2ViSzNrc1E5cGluSVJ0V1lqajB5Um1TbFZDMUZaSmVGMmh0SGdhS0ZXNFJrT3gtMWg0MW1TRk14a0hlaUgwN3NocU9zSlotRS1wRjc2d1RTREZVQzZNQmZLODc5SGtGM3lqcUVkNmxqTUw4MjRhMGFydjlIVzVMYUM2TWVSSzVPYUgtVVRjdUVWWHoxemtuX0FkTmZRTzNXNmF1UElGbUNFWEVSQmZwT1g4QlI5LUp1eWJZRU0yREFn0gH0AUFVX3lxTFBFTlNPTmFxR2xvOFU0SzhJSjY3bWJ1OTNsZXJZVEJTcFhDMlMteWlZMkdDOFd5cjVYeHRmeFNjR2ttMFh1QTZydjlBVXYzdUZLcXM2SGZyU2x2TWNWZkp2NFVRdEhudndZb0c3SjhxU0NaZDlNZjIwRl9QM1dRTTlsZWdiWUNVNWJQX1dWUVFaTk41WmRLSkpxaWhkd1h0MmJBbUdSZ2hWMHJoWWxNN1NqUTIwWV8xaWRuVC05T01oRnpqUThxaEdGWDlkRFUweGIxZHVBWkhBMnFPOTRjWVlGY2dqSGxMRnVvb1hHLUEzSXpreEk?oc=5",
+   "tag": "Family medicine",
+   "title": "Modernizing Primary Care for Gen Z and Millennials",
+   "source": "Medscape",
+   "date": "2026-12-31T07:02:40-05:00",
+   "link": "https://www.medscape.com/viewarticle/modernizing-primary-care-gen-z-and-millennials-2026a1001egp?src=rss",
+   "summary": "Strong majorities of younger patients turn to AI before seeking professional care. Here’s how you can get them back to complete care. Medscape Medical News"
+  },
+  {
+   "tag": "WHO",
+   "title": "Building a healthier Nepal: Reflecting on a year of progress with WHO and partners",
+   "source": "World Health Organization (WHO)",
+   "date": "2026-12-24T10:19:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa0tsdEJPOWNzWEZRVFBvTVd2UmNja0JNOGhIQWR2RDhHRkFQNXdXVmw2ZjctOFZxaFBSSWNXalZza1hsQVRDcmlXZUZnRjJMSklvbnE5S3VXdG9PeTVsTHQ2cFh0YUxFM1BjWlUwZ21Cd3p4QlJ0MHp4UDk4aFY1RHJ0bGpYTU4yaXdQZTUyMGRjckRlT0pKMnhYcWRLazFDc1lLdEVtSlg3R2RpTHZPTEJiN0xEOFRKTDBQaFprdm5MOXlkZGMtQnhJOA?oc=5",
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "Longer Sleep Tied to Better Next-Day Glucose Control in T1D",
-   "source": "Medscape",
-   "date": "2026-12-31T07:00:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/longer-total-sleep-time-linked-higher-next-day-time-range-2026a1001e9q?src=rss",
-   "summary": "Children and adolescents with type 1 diabetes who sleep longer tend to have better glucose control the next day. Medscape News UK"
+   "tag": "Middle East",
+   "title": "Arab League backs regional health aid for Palestine, Sudan, Yemen",
+   "source": "Howl.Link",
+   "date": "2026-12-30T20:56:14+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE53cllTQnZneUNmRnNTNmxYU0VaNklFSENINjZvUGRrZzZ3aUZVcjNLU283aERCbnRwWnNz?oc=5",
+   "summary": ""
   },
   {
    "tag": "Jordan",
@@ -130,14 +138,6 @@
    "summary": ""
   },
   {
-   "tag": "WHO",
-   "title": "Mpox in Toronto: How Serious Is It and What Does the WHO Require?",
-   "source": "Diplomacy and Law",
-   "date": "2026-12-08T08:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvWlFtOVMxLWFURi14NExmMU92S0FBMS1sazl1c1VXaEYwRFFNNlVlcTBFQlFURmpmOGlsazJsUWZiMV9URDlnZFN0Q0k1Rk00QjViRGplY3o0YV9aRFdmYy1B?oc=5",
-   "summary": ""
-  },
-  {
    "tag": "Drug safety",
    "title": "Ozempic (Semaglutide): Side Effects, Risks & FDA Warnings",
    "source": "Drugwatch.com",
@@ -146,20 +146,28 @@
    "summary": ""
   },
   {
-   "tag": "Middle East",
-   "title": "MoPH opens electronic portal of health research regulation dept | Gulf Times",
-   "source": "Gulf Times",
-   "date": "2026-12-29T21:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQejRjdHJ6RTJYSHhVbU9oc0lOcmRZMUJxY2lIZlVUUWJsc3QySWp5cmx1d2NvdUFWdnhVeTlLbVJhYUFoOC1oM0RWVkJ0MjlBdUxIcTFYYnhvNVltVXdxaVpjVWxrS19naXlfcUcwRTBLS3E2dmNwMDFmTFo0Z21tOVJtZEd1OTNiZWt0RjNEaWg4TTZMTlh3QlBzOXJDdmdSZ205Qk5Ga3ZYM3BmYnlPbNIBtgFBVV95cUxNNEhPTnJSUzRwcnh6dXZZTXdUNjctY3RRclplWUVITGZYVUxRckxLVTUyTE5vTkFhaTMxNXUzbDVLZWR4Y2lTd0JpeEhCTmFjUnRnUkwwbExsV29hal9XanJNMUNKc0NpMjlEbHRiVlZSQzJPdHNnMnJZSnZrZ19HX1plUUN2RW9qN3lmSHFTYmF6UV91ZmlNSWJuOUUxdmJCSG5sTlZQRFQtdG53Z0Y1amVNeWs2UQ?oc=5",
+   "tag": "Family medicine",
+   "title": "Early Graft Failure Is Tied to Mortality in Older Kidney Transplant Recipients",
+   "source": "Medscape",
+   "date": "2026-12-31T07:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/early-graft-failure-linked-higher-first-year-mortality-2026a1001e9f?src=rss",
+   "summary": "Among adults aged 70 years or older who receive their first kidney transplant from a deceased donor, early graft failure is independently tied to mortality within the first year after transplant. Medscape News UK"
+  },
+  {
+   "tag": "WHO",
+   "title": "WHO announces good news for people who have been vaccinated against Covid-19.",
+   "source": "Vietnam.vn",
+   "date": "2026-12-24T05:02:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSGY1VHM5QTVXajJYeGl5dEd3X2JQN3JGcXRxNDA4bHpkbC1Oa0huVnNYZzY0aUEyOG1abnFOS0x2ZnhEck1oLXEzYUlVVXVyNjZJUFJEdXlUNkswcHdTVjdCVkRYTE16MUItWERSd3pHRlEwcnhreERFOERhMUktLWZDamtzc0l0RXc?oc=5",
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "No Excess Serious Risk With Biologics in Bullous Pemphigoid",
-   "source": "Medscape",
-   "date": "2026-12-31T07:00:00-05:00",
-   "link": "https://www.medscape.com/viewarticle/biologic-therapies-not-linked-more-severe-complications-than-2026a1001edm?src=rss",
-   "summary": "Biologics are not linked to more severe complications than conventional steroid-sparing agents in adults with bullous pemphigoid, a cohort study shows. Medscape News UK"
+   "tag": "Middle East",
+   "title": "UAE parents face fines of up to Dh20,000 for skipping children's mandatory vaccines",
+   "source": "Gulf News",
+   "date": "2026-12-30T07:51:11+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTi1KSFdlME04dHJxRHdjaGZiNFA2bFZHRDI2aTBVX3hRX2ViSzNrc1E5cGluSVJ0V1lqajB5Um1TbFZDMUZaSmVGMmh0SGdhS0ZXNFJrT3gtMWg0MW1TRk14a0hlaUgwN3NocU9zSlotRS1wRjc2d1RTREZVQzZNQmZLODc5SGtGM3lqcUVkNmxqTUw4MjRhMGFydjlIVzVMYUM2TWVSSzVPYUgtVVRjdUVWWHoxemtuX0FkTmZRTzNXNmF1UElGbUNFWEVSQmZwT1g4QlI5LUp1eWJZRU0yREFn0gH0AUFVX3lxTFBFTlNPTmFxR2xvOFU0SzhJSjY3bWJ1OTNsZXJZVEJTcFhDMlMteWlZMkdDOFd5cjVYeHRmeFNjR2ttMFh1QTZydjlBVXYzdUZLcXM2SGZyU2x2TWNWZkp2NFVRdEhudndZb0c3SjhxU0NaZDlNZjIwRl9QM1dRTTlsZWdiWUNVNWJQX1dWUVFaTk41WmRLSkpxaWhkd1h0MmJBbUdSZ2hWMHJoWWxNN1NqUTIwWV8xaWRuVC05T01oRnpqUThxaEdGWDlkRFUweGIxZHVBWkhBMnFPOTRjWVlGY2dqSGxMRnVvb1hHLUEzSXpreEk?oc=5",
+   "summary": ""
   },
   {
    "tag": "Jordan",
@@ -178,20 +186,28 @@
    "summary": ""
   },
   {
-   "tag": "Middle East",
-   "title": "Saudi Health Sector Caps 2026 with String of International Achievements",
-   "source": "وكالة الأنباء السعودية",
-   "date": "2026-12-29T19:05:35+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0ZUxHQ3NrSUw4Yi1QWFdxeTMzZGI1SXA1WHh5SDhVb2JGcFVQMlQzTTVCTk51bXgtU2g0Z0RXY2ZSSndXVElBb3RR?oc=5",
+   "tag": "Family medicine",
+   "title": "Longer Sleep Tied to Better Next-Day Glucose Control in T1D",
+   "source": "Medscape",
+   "date": "2026-12-31T07:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/longer-total-sleep-time-linked-higher-next-day-time-range-2026a1001e9q?src=rss",
+   "summary": "Children and adolescents with type 1 diabetes who sleep longer tend to have better glucose control the next day. Medscape News UK"
+  },
+  {
+   "tag": "WHO",
+   "title": "WHO issues fresh COVID-19 vaccine recommendation amid new variants",
+   "source": "People Daily",
+   "date": "2026-12-23T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZEtOZ1RwMnpZa1JOemxEWUE1UGR6eUp1ejFBWkdMODFOWlU2VkZhOHo0TzItWHNrdnpNVlY4U2ZsMm5mU3hOOFJHYkgwNVRGT3hsSFNITGJXU1pPR0h0RmdZSllTYkFtQ1lzbWNSeVVBSkF5STNMYmtlb0t1U2pnakdCa01kdVd1Rlo1T24ta1dkZVdOMnBxY0dxclhMVlBf?oc=5",
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "Prolonged ED Boarding Linked to Higher Inpatient Mortality",
-   "source": "Medscape",
-   "date": "2026-12-31T06:36:30-05:00",
-   "link": "https://www.medscape.com/viewarticle/emergency-department-boarding-%E2%89%A524-hours-linked-2026a1001egr?src=rss",
-   "summary": "Adults boarding in the emergency department for 24 hours or longer have longer hospital stays and higher risks for inpatient mortality and 30-day readmission. Medscape Medical News"
+   "tag": "Middle East",
+   "title": "MoPH opens electronic portal of health research regulation dept | Gulf Times",
+   "source": "Gulf Times",
+   "date": "2026-12-29T21:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQejRjdHJ6RTJYSHhVbU9oc0lOcmRZMUJxY2lIZlVUUWJsc3QySWp5cmx1d2NvdUFWdnhVeTlLbVJhYUFoOC1oM0RWVkJ0MjlBdUxIcTFYYnhvNVltVXdxaVpjVWxrS19naXlfcUcwRTBLS3E2dmNwMDFmTFo0Z21tOVJtZEd1OTNiZWt0RjNEaWg4TTZMTlh3QlBzOXJDdmdSZ205Qk5Ga3ZYM3BmYnlPbNIBtgFBVV95cUxNNEhPTnJSUzRwcnh6dXZZTXdUNjctY3RRclplWUVITGZYVUxRckxLVTUyTE5vTkFhaTMxNXUzbDVLZWR4Y2lTd0JpeEhCTmFjUnRnUkwwbExsV29hal9XanJNMUNKc0NpMjlEbHRiVlZSQzJPdHNnMnJZSnZrZ19HX1plUUN2RW9qN3lmSHFTYmF6UV91ZmlNSWJuOUUxdmJCSG5sTlZQRFQtdG53Z0Y1amVNeWs2UQ?oc=5",
+   "summary": ""
   },
   {
    "tag": "Jordan",
@@ -210,20 +226,28 @@
    "summary": ""
   },
   {
-   "tag": "Middle East",
-   "title": "UAE launches 2027–2029 health strategy, targeting universal health coverage by 2029",
-   "source": "Gulf News",
-   "date": "2026-12-29T12:11:44+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc3lTWkhYQUFaR2ZiVDRDRzR4U2hzWlV4Rmc5ZTBCT2l4XzF4RENGSGhqNVR2LVhMdVY3ZGdLUDk1YVh5bmNHZkFMdGZJTVNVanFMYm1DZGV1UkE3dzVVdXE3eEN5V2hVTnV2dURmN1hUWUhkUmlBbEhRNWhkNzB2QmlrNGNtWGVfblVjM21uTWNKOWRaOE9QcW9jSUo5QnFWcnIxWnBWYXpFMzdackRZVXVpTXBPVUpZSTlTQTF5ZnJfaTTSAdYBQVVfeXFMUEVyZDB6OHZGVy1YdTRVMzhhSl9RZEo0blpoRnZwdHVSVjJpZWUtakh4aGs0cXozZHFjNURLNlJ4bnFDODlIWlFTNFdoczJabGkwbVVVYk5sQnkwcE9XYVI4QnFuakFjZkpXZWg3VHRBSUdxSXFITl9wYTZyMGxaOHN0RmF4RnZaNnN4X2R0SGM5MGhJZ1hHSnNXcURNeWVJbHAtbldYRW9RRzlCa0x1ZkJ1Y2pJSTRtUjB2Ym9Uby0zbFlnOGUyWXcxdEdPLWFybWxQbWl0dw?oc=5",
+   "tag": "Family medicine",
+   "title": "No Excess Serious Risk With Biologics in Bullous Pemphigoid",
+   "source": "Medscape",
+   "date": "2026-12-31T07:00:00-05:00",
+   "link": "https://www.medscape.com/viewarticle/biologic-therapies-not-linked-more-severe-complications-than-2026a1001edm?src=rss",
+   "summary": "Biologics are not linked to more severe complications than conventional steroid-sparing agents in adults with bullous pemphigoid, a cohort study shows. Medscape News UK"
+  },
+  {
+   "tag": "WHO",
+   "title": "Following health tips can take up to 22 hours daily. Who has that?",
+   "source": "Science News",
+   "date": "2026-12-21T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IRlBISmlLUnNNMHppUzJ0WlRaM3NzSVlkeFYxWkk4ajBSRnlmbEJXZ1ZBVmNWQy1wM0ExQVY1bmEwVVNvWG96d2l1Q1VLX3hLcTNLY2xmdTBRY2hXTVo4Y1BQYVY3aFdrdVAtUnNOeHRoVGZWcERSR3BHYkdhYUk?oc=5",
    "summary": ""
   },
   {
-   "tag": "Family medicine",
-   "title": "Deucravacitinib Eases Cutaneous Lupus in Phase 2 Trial",
-   "source": "Medscape",
-   "date": "2026-12-31T06:29:06-05:00",
-   "link": "https://www.medscape.com/viewarticle/deucravacitinib-improves-skin-disease-activity-discoid-and-2026a1001efn?src=rss",
-   "summary": "Oral deucravacitinib treatment improves skin disease activity vs placebo in patients with discoid or subacute cutaneous lupus, with or without systemic lupus erythematosus, in a phase 2 trial. Medscape Medical News"
+   "tag": "Middle East",
+   "title": "Saudi Health Sector Caps 2026 with String of International Achievements",
+   "source": "وكالة الأنباء السعودية",
+   "date": "2026-12-29T19:05:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0ZUxHQ3NrSUw4Yi1QWFdxeTMzZGI1SXA1WHh5SDhVb2JGcFVQMlQzTTVCTk51bXgtU2g0Z0RXY2ZSSndXVElBb3RR?oc=5",
+   "summary": ""
   },
   {
    "tag": "Jordan",
